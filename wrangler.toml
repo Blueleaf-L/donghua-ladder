@@ -1,0 +1,20 @@
+# wrangler.toml —— 部署天梯站到 Cloudflare Worker「broken-tree-ebd4」
+#
+# 主域名 donghuasite.top 绑在这个 Worker 上（自定义域名），不归 Pages 管。
+# 账号里唯一的 Pages 项目 donghuasite-top 是另一个站（国产动画资料库），别用它。
+#
+# 两个参数是照线上现有行为填的，改了会导致 URL 行为变化：
+#   html_handling = "auto-trailing-slash"  →  /audit.html 返回 307 跳到 /audit（线上实测）
+#   not_found_handling = "none"            →  不存在的路径返回 404，没有 SPA 兜底（线上实测）
+#
+# 用法（在本目录执行）：
+#   python tools/deploy.py     # 先把要上线的文件打进 dist/
+#   npx wrangler deploy        # 上传 dist/ 覆盖线上
+
+name = "broken-tree-ebd4"
+compatibility_date = "2026-12-04"
+
+[assets]
+directory = "./dist"
+html_handling = "auto-trailing-slash"
+not_found_handling = "none"

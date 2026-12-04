@@ -1,0 +1,5738 @@
+{
+ "meta": {
+  "schema": 1
+ },
+ "covers": {
+  "W2024-016": {
+   "poster": "https://static.myani.org/subjects/491930/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/491930/cover/thumb",
+   "sid": 491930,
+   "air": "2024-10-02",
+   "name": "伍六七之记忆碎片",
+   "src": "animeko-exact"
+  },
+  "W2024-031": {
+   "poster": "https://static.myani.org/subjects/405274/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405274/cover/thumb",
+   "sid": 405274,
+   "air": "2024-08-29",
+   "name": "戏精宿舍",
+   "src": "animeko-exact"
+  },
+  "W2024-032": {
+   "poster": "https://static.myani.org/subjects/405223/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405223/cover/thumb",
+   "sid": 405223,
+   "air": "2024-08-05",
+   "name": "怪想售",
+   "src": "animeko-exact"
+  },
+  "W2024-033": {
+   "poster": "https://static.myani.org/subjects/345870/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345870/cover/thumb",
+   "sid": 345870,
+   "air": "2024-11-03",
+   "name": "标准规格战士",
+   "src": "animeko-exact"
+  },
+  "W2024-034": {
+   "poster": "https://static.myani.org/subjects/395463/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/395463/cover/thumb",
+   "sid": 395463,
+   "air": "2024-01-17",
+   "name": "云中居三子",
+   "src": "animeko-exact"
+  },
+  "W2024-036": {
+   "poster": "https://static.myani.org/subjects/345867/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345867/cover/thumb",
+   "sid": 345867,
+   "air": "2024-10-03",
+   "name": "缉妖录之启程篇",
+   "src": "animeko-exact"
+  },
+  "W2024-039": {
+   "poster": "https://static.myani.org/subjects/521958/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/521958/cover/thumb",
+   "sid": 521958,
+   "air": "2024-10-29",
+   "name": "真真难为",
+   "src": "animeko-exact"
+  },
+  "W2024-047": {
+   "poster": "https://static.myani.org/subjects/456157/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456157/cover/thumb",
+   "sid": 456157,
+   "air": "2024-10-05",
+   "name": "虎鹤妖师录",
+   "src": "animeko-exact"
+  },
+  "W2024-057": {
+   "poster": "https://static.myani.org/subjects/345831/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345831/cover/thumb",
+   "sid": 345831,
+   "air": "2024-02-28",
+   "name": "狂王",
+   "src": "animeko-exact"
+  },
+  "W2024-075": {
+   "poster": "https://static.myani.org/subjects/458932/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/458932/cover/thumb",
+   "sid": 458932,
+   "air": "2024-09-15",
+   "name": "仙武传 第三季",
+   "src": "animeko-exact"
+  },
+  "W2024-076": {
+   "poster": "https://static.myani.org/subjects/343182/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/343182/cover/thumb",
+   "sid": 343182,
+   "air": "2024-07-14",
+   "name": "我的三体 第四季",
+   "src": "animeko-exact"
+  },
+  "W2024-077": {
+   "poster": "https://static.myani.org/subjects/501710/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/501710/cover/thumb",
+   "sid": 501710,
+   "air": "2024-07-21",
+   "name": "茶啊二中第五季",
+   "src": "animeko-exact"
+  },
+  "W2024-083": {
+   "poster": "https://static.myani.org/subjects/345817/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345817/cover/thumb",
+   "sid": 345817,
+   "air": "2024-05-17",
+   "name": "风云变",
+   "src": "animeko-exact"
+  },
+  "W2024-084": {
+   "poster": "https://static.myani.org/subjects/403777/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/403777/cover/thumb",
+   "sid": 403777,
+   "air": "2024-06-10",
+   "name": "金蚕往事",
+   "src": "animeko-exact"
+  },
+  "W2024-085": {
+   "poster": "https://static.myani.org/subjects/434798/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434798/cover/thumb",
+   "sid": 434798,
+   "air": "2024-03-03",
+   "name": "百家诀之江湖诡事录",
+   "src": "animeko-exact"
+  },
+  "W2024-086": {
+   "poster": "https://static.myani.org/subjects/458933/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/458933/cover/thumb",
+   "sid": 458933,
+   "air": "2024-11-11",
+   "name": "山海伏魔录",
+   "src": "animeko-exact"
+  },
+  "W2024-087": {
+   "poster": "https://static.myani.org/subjects/456297/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456297/cover/thumb",
+   "sid": 456297,
+   "air": "2024-11-14",
+   "name": "暂停！智序重组",
+   "src": "animeko-exact"
+  },
+  "W2024-091": {
+   "poster": "https://static.myani.org/subjects/405275/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405275/cover/thumb",
+   "sid": 405275,
+   "air": "2024-04-10",
+   "name": "虚无边境",
+   "src": "animeko-exact"
+  },
+  "W2024-092": {
+   "poster": "https://static.myani.org/subjects/497030/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/497030/cover/thumb",
+   "sid": 497030,
+   "air": "2024-07-10",
+   "name": "我叫MT 第七季",
+   "src": "animeko-exact"
+  },
+  "W2024-093": {
+   "poster": "https://static.myani.org/subjects/395230/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/395230/cover/thumb",
+   "sid": 395230,
+   "air": "2024-09-21",
+   "name": "天影",
+   "src": "animeko-exact"
+  },
+  "W2024-094": {
+   "poster": "https://static.myani.org/subjects/345788/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345788/cover/thumb",
+   "sid": 345788,
+   "air": "2024-07-21",
+   "name": "风雨廊桥 昆仑摩勒",
+   "src": "animeko-exact"
+  },
+  "W2024-095": {
+   "poster": "https://static.myani.org/subjects/434425/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434425/cover/thumb",
+   "sid": 434425,
+   "air": "2024-07-21",
+   "name": "风雨廊桥 毗沙门天",
+   "src": "animeko-exact"
+  },
+  "W2024-096": {
+   "poster": "https://static.myani.org/subjects/311685/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/311685/cover/thumb",
+   "sid": 311685,
+   "air": "2024-07-14",
+   "name": "灯笼刀",
+   "src": "animeko-exact"
+  },
+  "W2024-097": {
+   "poster": "https://static.myani.org/subjects/345790/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345790/cover/thumb",
+   "sid": 345790,
+   "air": "2024-07-14",
+   "name": "救我",
+   "src": "animeko-exact"
+  },
+  "W2024-098": {
+   "poster": "https://static.myani.org/subjects/312346/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/312346/cover/thumb",
+   "sid": 312346,
+   "air": "2024-07-20",
+   "name": "侠鸣客栈",
+   "src": "animeko-exact"
+  },
+  "W2025-005": {
+   "poster": "https://static.myani.org/subjects/405233/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405233/cover/thumb",
+   "sid": 405233,
+   "air": "2025-07-09",
+   "name": "新·异常生物见闻录：序",
+   "src": "animeko-exact"
+  },
+  "W2025-006": {
+   "poster": "https://static.myani.org/subjects/453311/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/453311/cover/thumb",
+   "sid": 453311,
+   "air": "2025-10-31",
+   "name": "曾经有勇士",
+   "src": "animeko-exact"
+  },
+  "W2025-013": {
+   "poster": "https://static.myani.org/subjects/531515/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/531515/cover/thumb",
+   "sid": 531515,
+   "air": "2025-02-11",
+   "name": "那年那兔那些事儿 第七季",
+   "src": "animeko-exact"
+  },
+  "W2025-015": {
+   "poster": "https://static.myani.org/subjects/345759/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345759/cover/thumb",
+   "sid": 345759,
+   "air": "2025-11-02",
+   "name": "孤雄",
+   "src": "animeko-exact"
+  },
+  "W2025-019": {
+   "poster": "https://static.myani.org/subjects/497978/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/497978/cover/thumb",
+   "sid": 497978,
+   "air": "2025-01-10",
+   "name": "请吃红小豆吧！食物世界 第一季",
+   "src": "animeko-exact"
+  },
+  "W2025-020": {
+   "poster": "https://static.myani.org/subjects/616060/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/616060/cover/thumb",
+   "sid": 616060,
+   "air": "2025-12-21",
+   "name": "请吃红小豆吧！新年快乐",
+   "src": "animeko-exact"
+  },
+  "W2025-021": {
+   "poster": "https://static.myani.org/subjects/449365/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/449365/cover/thumb",
+   "sid": 449365,
+   "air": "2025-02-05",
+   "name": "失业魔王",
+   "src": "animeko-exact"
+  },
+  "W2025-022": {
+   "poster": "https://static.myani.org/subjects/449362/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/449362/cover/thumb",
+   "sid": 449362,
+   "air": "2025-12-21",
+   "name": "开局就有王者账号",
+   "src": "animeko-exact"
+  },
+  "W2025-024": {
+   "poster": "https://static.myani.org/subjects/434803/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434803/cover/thumb",
+   "sid": 434803,
+   "air": "2025-06-15",
+   "name": "魔天记",
+   "src": "animeko-exact"
+  },
+  "W2025-025": {
+   "poster": "https://static.myani.org/subjects/456301/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456301/cover/thumb",
+   "sid": 456301,
+   "air": "2025-04-15",
+   "name": "老马与小白",
+   "src": "animeko-exact"
+  },
+  "W2025-028": {
+   "poster": "https://static.myani.org/subjects/559631/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/559631/cover/thumb",
+   "sid": 559631,
+   "air": "2025-09-10",
+   "name": "这个年纪还能当大侠吗 第二季",
+   "src": "animeko-exact"
+  },
+  "W2025-035": {
+   "poster": "https://static.myani.org/subjects/542325/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/542325/cover/thumb",
+   "sid": 542325,
+   "air": "2025-07-11",
+   "name": "缔灵爱之默水玲珑",
+   "src": "animeko-exact"
+  },
+  "W2025-041": {
+   "poster": "https://static.myani.org/subjects/395223/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/395223/cover/thumb",
+   "sid": 395223,
+   "air": "2025-12-30",
+   "name": "仙剑奇侠传三",
+   "src": "animeko-exact"
+  },
+  "W2025-042": {
+   "poster": "https://static.myani.org/subjects/458937/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/458937/cover/thumb",
+   "sid": 458937,
+   "air": "2025-08-08",
+   "name": "神墓 年番",
+   "src": "animeko-exact"
+  },
+  "W2025-047": {
+   "poster": "https://static.myani.org/subjects/345830/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345830/cover/thumb",
+   "sid": 345830,
+   "air": "2025-06-02",
+   "name": "大猿魂",
+   "src": "animeko-exact"
+  },
+  "W2025-050": {
+   "poster": "https://static.myani.org/subjects/405231/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405231/cover/thumb",
+   "sid": 405231,
+   "air": "2025-02-12",
+   "name": "君子无疾",
+   "src": "animeko-exact"
+  },
+  "W2025-060": {
+   "poster": "https://static.myani.org/subjects/578095/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/578095/cover/thumb",
+   "sid": 578095,
+   "air": "2025-09-06",
+   "name": "仙武传 第四季",
+   "src": "animeko-exact"
+  },
+  "W2025-068": {
+   "poster": "https://static.myani.org/subjects/403740/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/403740/cover/thumb",
+   "sid": 403740,
+   "air": "2025-10-15",
+   "name": "天相",
+   "src": "animeko-exact"
+  },
+  "W2025-069": {
+   "poster": "https://static.myani.org/subjects/320243/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/320243/cover/thumb",
+   "sid": 320243,
+   "air": "2025-02-23",
+   "name": "长歌行",
+   "src": "animeko-exact"
+  },
+  "W2025-070": {
+   "poster": "https://static.myani.org/subjects/536157/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/536157/cover/thumb",
+   "sid": 536157,
+   "air": "2025-01-27",
+   "name": "天都异录",
+   "src": "animeko-exact"
+  },
+  "W2025-071": {
+   "poster": "https://static.myani.org/subjects/345835/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345835/cover/thumb",
+   "sid": 345835,
+   "air": "2025-07-27",
+   "name": "在下“英台”",
+   "src": "animeko-exact"
+  },
+  "W2025-072": {
+   "poster": "https://static.myani.org/subjects/449371/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/449371/cover/thumb",
+   "sid": 449371,
+   "air": "2025-12-23",
+   "name": "超凡进化",
+   "src": "animeko-exact"
+  },
+  "W2025-073": {
+   "poster": "https://static.myani.org/subjects/434797/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434797/cover/thumb",
+   "sid": 434797,
+   "air": "2025-07-10",
+   "name": "我为刀宗",
+   "src": "animeko-exact"
+  },
+  "W2025-074": {
+   "poster": "https://static.myani.org/subjects/434800/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434800/cover/thumb",
+   "sid": 434800,
+   "air": "2025-01-25",
+   "name": "风物妖厨",
+   "src": "animeko-exact"
+  },
+  "W2025-076": {
+   "poster": "https://static.myani.org/subjects/456171/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456171/cover/thumb",
+   "sid": 456171,
+   "air": "2025-07-29",
+   "name": "开局地摊卖大力",
+   "src": "animeko-exact"
+  },
+  "W2025-082": {
+   "poster": "https://static.myani.org/subjects/516420/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/516420/cover/thumb",
+   "sid": 516420,
+   "air": "2025-01-13",
+   "name": "猫行东方",
+   "src": "animeko-exact"
+  },
+  "W2026-002": {
+   "poster": "https://static.myani.org/subjects/642666/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/642666/cover/thumb",
+   "sid": 642666,
+   "air": "2026-07-29",
+   "name": "李熊猫",
+   "src": "animeko-exact"
+  },
+  "W2026-004": {
+   "poster": "https://static.myani.org/subjects/607929/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/607929/cover/thumb",
+   "sid": 607929,
+   "air": "2026-07-03",
+   "name": "百日成王",
+   "src": "animeko-exact"
+  },
+  "W2026-006": {
+   "poster": "https://static.myani.org/subjects/358568/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/358568/cover/thumb",
+   "sid": 358568,
+   "air": "2026-08-02",
+   "name": "记忆管理局",
+   "src": "animeko-exact"
+  },
+  "W2026-010": {
+   "poster": "https://static.myani.org/subjects/434813/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434813/cover/thumb",
+   "sid": 434813,
+   "air": "2026-08-03",
+   "name": "成也萧河",
+   "src": "animeko-exact"
+  },
+  "W2026-012": {
+   "poster": "https://static.myani.org/subjects/456303/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456303/cover/thumb",
+   "sid": 456303,
+   "air": "2026-04-24",
+   "name": "开拍啦！怪兽大电影",
+   "src": "animeko-exact"
+  },
+  "W2026-017": {
+   "poster": "https://static.myani.org/subjects/449354/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/449354/cover/thumb",
+   "sid": 449354,
+   "air": "2026-07-04",
+   "name": "花仙子之魔法香对论",
+   "src": "animeko-exact"
+  },
+  "W2026-021": {
+   "poster": "https://static.myani.org/subjects/587516/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/587516/cover/thumb",
+   "sid": 587516,
+   "air": "2026-02-02",
+   "name": "汤直志异",
+   "src": "animeko-exact"
+  },
+  "W2026-022": {
+   "poster": "https://static.myani.org/subjects/345822/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345822/cover/thumb",
+   "sid": 345822,
+   "air": "2026-06-09",
+   "name": "城隍录",
+   "src": "animeko-exact"
+  },
+  "W2026-023": {
+   "poster": "https://static.myani.org/subjects/491576/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/491576/cover/thumb",
+   "sid": 491576,
+   "air": "2026-06-09",
+   "name": "万人之上",
+   "src": "animeko-exact"
+  },
+  "W2026-024": {
+   "poster": "https://static.myani.org/subjects/507780/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/507780/cover/thumb",
+   "sid": 507780,
+   "air": "2026-08-07",
+   "name": "谷雨街后巷",
+   "src": "animeko-exact"
+  },
+  "W2026-027": {
+   "poster": "https://static.myani.org/subjects/649548/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/649548/cover/thumb",
+   "sid": 649548,
+   "air": "2026-05-15",
+   "name": "茅山学宫",
+   "src": "animeko-exact"
+  },
+  "W2026-029": {
+   "poster": "https://static.myani.org/subjects/487522/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/487522/cover/thumb",
+   "sid": 487522,
+   "air": "2026-04-16",
+   "name": "逆天邪神 年番",
+   "src": "animeko-exact"
+  },
+  "W2026-031": {
+   "poster": "https://static.myani.org/subjects/676026/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/676026/cover/thumb",
+   "sid": 676026,
+   "air": "2026-08-07",
+   "name": "缔灵爱水心缠",
+   "src": "animeko-exact"
+  },
+  "W2026-033": {
+   "poster": "https://static.myani.org/subjects/507530/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/507530/cover/thumb",
+   "sid": 507530,
+   "air": "2026-09-03",
+   "name": "灵境行者",
+   "src": "animeko-exact"
+  },
+  "W2026-038": {
+   "poster": "https://static.myani.org/subjects/516426/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/516426/cover/thumb",
+   "sid": 516426,
+   "air": "2026-07-28",
+   "name": "一斩苍穹",
+   "src": "animeko-exact"
+  },
+  "W2026-043": {
+   "poster": "https://static.myani.org/subjects/592111/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/592111/cover/thumb",
+   "sid": 592111,
+   "air": "2026-07-16",
+   "name": "东大高武学院",
+   "src": "animeko-exact"
+  },
+  "W2026-045": {
+   "poster": "https://static.myani.org/subjects/406488/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/406488/cover/thumb",
+   "sid": 406488,
+   "air": "2026-04-23",
+   "name": "将夜",
+   "src": "animeko-exact"
+  },
+  "W2026-048": {
+   "poster": "https://static.myani.org/subjects/434759/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434759/cover/thumb",
+   "sid": 434759,
+   "air": "2026-03-25",
+   "name": "搜神记",
+   "src": "animeko-exact"
+  },
+  "W2026-049": {
+   "poster": "https://static.myani.org/subjects/395220/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/395220/cover/thumb",
+   "sid": 395220,
+   "air": "2026-04-30",
+   "name": "盘龙",
+   "src": "animeko-exact"
+  },
+  "W2026-050": {
+   "poster": "https://static.myani.org/subjects/491578/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/491578/cover/thumb",
+   "sid": 491578,
+   "air": "2026-07-18",
+   "name": "择日飞升",
+   "src": "animeko-exact"
+  },
+  "W2026-051": {
+   "poster": "https://static.myani.org/subjects/552778/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/552778/cover/thumb",
+   "sid": 552778,
+   "air": "2026-08-16",
+   "name": "财神窦占龙",
+   "src": "animeko-exact"
+  },
+  "W2026-052": {
+   "poster": "https://static.myani.org/subjects/491571/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/491571/cover/thumb",
+   "sid": 491571,
+   "air": "",
+   "name": "万相之王",
+   "src": "animeko-exact"
+  },
+  "W2026-053": {
+   "poster": "https://static.myani.org/subjects/613039/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/613039/cover/thumb",
+   "sid": 613039,
+   "air": "2026-07-26",
+   "name": "茶啊二中 第6季",
+   "src": "animeko-exact"
+  },
+  "W2026-058": {
+   "poster": "https://static.myani.org/subjects/423036/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/423036/cover/thumb",
+   "sid": 423036,
+   "air": "2026-01-01",
+   "name": "中国奇谭 第二季",
+   "src": "animeko-exact"
+  },
+  "W2024-001": {
+   "poster": "https://static.myani.org/subjects/244334/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/244334/cover/thumb",
+   "sid": 244334,
+   "name": "民调局异闻录",
+   "air": "2020-08-07",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-002": {
+   "poster": "https://static.myani.org/subjects/445375/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/445375/cover/thumb",
+   "sid": 445375,
+   "name": "一念永恒 第三季",
+   "air": "2024-07-03",
+   "src": "exact"
+  },
+  "W2024-003": {
+   "poster": "https://static.myani.org/subjects/405211/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405211/cover/thumb",
+   "sid": 405211,
+   "name": "百妖谱·司府篇",
+   "air": "2024-02-23",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-004": {
+   "poster": "https://static.myani.org/subjects/456165/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456165/cover/thumb",
+   "sid": 456165,
+   "name": "时光代理人 英都篇",
+   "air": "2024-12-27",
+   "src": "exact"
+  },
+  "W2024-005": {
+   "poster": "https://static.myani.org/subjects/456164/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456164/cover/thumb",
+   "sid": 456164,
+   "name": "食草老龙被冠以恶龙之名 第二季",
+   "air": "2024-10-02",
+   "src": "exact"
+  },
+  "W2024-006": {
+   "poster": "https://static.myani.org/subjects/432939/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/432939/cover/thumb",
+   "sid": 432939,
+   "name": "邂逅她的少女时代",
+   "air": "2024-05-23",
+   "src": "exact"
+  },
+  "W2024-007": {
+   "poster": "https://static.myani.org/subjects/449349/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/449349/cover/thumb",
+   "sid": 449349,
+   "name": "开局一座山 第2季",
+   "air": "2024-05-06",
+   "src": "season"
+  },
+  "W2024-008": {
+   "poster": "https://static.myani.org/subjects/345806/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345806/cover/thumb",
+   "sid": 345806,
+   "name": "全职高手 第三季",
+   "air": "2024-05-31",
+   "src": "exact"
+  },
+  "W2024-009": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98976-OkSpjfO79OHN.jpg",
+   "src": "old"
+  },
+  "W2024-010": {
+   "poster": "https://static.myani.org/subjects/345851/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345851/cover/thumb",
+   "sid": 345851,
+   "name": "哑舍",
+   "air": "2024-10-04",
+   "src": "exact"
+  },
+  "W2024-011": {
+   "poster": "https://static.myani.org/subjects/483871/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/483871/cover/thumb",
+   "sid": 483871,
+   "name": "小绿和小蓝 第五季",
+   "air": "2024-03-13",
+   "src": "exact"
+  },
+  "W2024-012": {
+   "poster": "https://static.myani.org/subjects/346429/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/346429/cover/thumb",
+   "sid": 346429,
+   "name": "白色闪电",
+   "air": "2024-07-20",
+   "src": "exact"
+  },
+  "W2024-013": {
+   "poster": "https://static.myani.org/subjects/456601/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456601/cover/thumb",
+   "sid": 456601,
+   "name": "镇魂街 第四季",
+   "air": "2024-11-22",
+   "src": "exact"
+  },
+  "W2024-014": {
+   "poster": "https://static.myani.org/subjects/405136/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405136/cover/thumb",
+   "sid": 405136,
+   "name": "汉化日记 第四季",
+   "air": "2024-03-10",
+   "src": "exact"
+  },
+  "W2024-015": {
+   "poster": "https://static.myani.org/subjects/506323/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/506323/cover/thumb",
+   "sid": 506323,
+   "name": "雪王之奇幻沙州",
+   "air": "2024-12-21",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-017": {
+   "poster": "https://static.myani.org/subjects/453308/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/453308/cover/thumb",
+   "sid": 453308,
+   "name": "有兽焉 第三季",
+   "air": "2024-05-17",
+   "src": "exact"
+  },
+  "W2024-018": {
+   "poster": "https://static.myani.org/subjects/479013/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/479013/cover/thumb",
+   "sid": 479013,
+   "name": "有兽焉 第四季",
+   "air": "2024-08-02",
+   "src": "exact"
+  },
+  "W2024-019": {
+   "poster": "https://static.myani.org/subjects/456162/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456162/cover/thumb",
+   "sid": 456162,
+   "name": "神之一脚",
+   "air": "2024-04-08",
+   "src": "exact"
+  },
+  "W2024-020": {
+   "poster": "https://static.myani.org/subjects/345774/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345774/cover/thumb",
+   "sid": 345774,
+   "name": "全球高武",
+   "air": "2024-12-21",
+   "src": "exact"
+  },
+  "W2024-021": {
+   "poster": "https://static.myani.org/subjects/405351/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405351/cover/thumb",
+   "sid": 405351,
+   "name": "今天的晚餐就是你",
+   "air": "2024-06-05",
+   "src": "exact"
+  },
+  "W2024-022": {
+   "poster": "https://static.myani.org/subjects/479011/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/479011/cover/thumb",
+   "sid": 479011,
+   "name": "是王者啊？ 第4季",
+   "air": "2024-12-27",
+   "src": "season"
+  },
+  "W2024-023": {
+   "poster": "https://static.myani.org/subjects/319751/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/319751/cover/thumb",
+   "sid": 319751,
+   "name": "恰同学少年",
+   "air": "2024-11-17",
+   "src": "exact"
+  },
+  "W2024-024": {
+   "poster": "https://static.myani.org/subjects/405226/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405226/cover/thumb",
+   "sid": 405226,
+   "name": "咸鱼哥 第二季",
+   "air": "2024-02-15",
+   "src": "exact"
+  },
+  "W2024-025": {
+   "poster": "https://static.myani.org/subjects/454033/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/454033/cover/thumb",
+   "sid": 454033,
+   "name": "风灵玉秀 第二章 特别篇",
+   "air": "2024-08-07",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-026": {
+   "poster": "https://static.myani.org/subjects/449339/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/449339/cover/thumb",
+   "sid": 449339,
+   "name": "全职法师特别篇之神秘委托",
+   "air": "2024-08-16",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-027": {
+   "poster": "https://static.myani.org/subjects/405272/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405272/cover/thumb",
+   "sid": 405272,
+   "name": "亏成首富从游戏开始",
+   "air": "2024-02-03",
+   "src": "exact"
+  },
+  "W2024-028": {
+   "poster": "https://static.myani.org/subjects/345820/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345820/cover/thumb",
+   "sid": 345820,
+   "name": "三国杀：太平天书",
+   "air": "2024-06-18",
+   "src": "exact"
+  },
+  "W2024-029": {
+   "poster": "https://static.myani.org/subjects/405224/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405224/cover/thumb",
+   "sid": 405224,
+   "name": "无聊就完结",
+   "air": "2024-07-05",
+   "src": "exact"
+  },
+  "W2024-030": {
+   "poster": "https://static.myani.org/subjects/432938/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/432938/cover/thumb",
+   "sid": 432938,
+   "name": "笼中人",
+   "air": "2024-08-06",
+   "src": "exact"
+  },
+  "W2024-035": {
+   "poster": "https://static.myani.org/subjects/433030/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/433030/cover/thumb",
+   "sid": 433030,
+   "name": "山山田田间 四季篇",
+   "air": "2024-10-17",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-037": {
+   "poster": "https://static.myani.org/subjects/464480/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/464480/cover/thumb",
+   "sid": 464480,
+   "name": "喜羊羊与灰太狼之心世界奇遇",
+   "air": "2024-01-19",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-038": {
+   "poster": "https://static.myani.org/subjects/496180/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/496180/cover/thumb",
+   "sid": 496180,
+   "name": "喜羊羊与灰太狼之疯狂超能营",
+   "air": "2024-07-05",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-040": {
+   "poster": "https://static.myani.org/subjects/421842/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/421842/cover/thumb",
+   "sid": 421842,
+   "name": "蜀山奇仙录 第2季",
+   "air": "2024-09-30",
+   "src": "season"
+  },
+  "W2024-041": {
+   "poster": "https://static.myani.org/subjects/505396/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/505396/cover/thumb",
+   "sid": 505396,
+   "name": "完美世界 第五季",
+   "air": "2024-10-04",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-042": {
+   "poster": "https://static.myani.org/subjects/358561/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/358561/cover/thumb",
+   "sid": 358561,
+   "name": "大宇宙时代",
+   "air": "2024-01-22",
+   "src": "exact"
+  },
+  "W2024-043": {
+   "poster": "https://static.myani.org/subjects/456161/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456161/cover/thumb",
+   "sid": 456161,
+   "name": "幻宠师",
+   "air": "2024-05-26",
+   "src": "exact"
+  },
+  "W2024-044": {
+   "poster": "https://static.myani.org/subjects/449353/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/449353/cover/thumb",
+   "sid": 449353,
+   "name": "斗破苍穹 年番3",
+   "air": "2024-08-04",
+   "src": "exact"
+  },
+  "W2024-045": {
+   "poster": "https://static.myani.org/subjects/345779/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345779/cover/thumb",
+   "sid": 345779,
+   "name": "小兵传奇",
+   "air": "2024-04-28",
+   "src": "exact"
+  },
+  "W2024-046": {
+   "poster": "https://static.myani.org/subjects/345826/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345826/cover/thumb",
+   "sid": 345826,
+   "name": "元尊",
+   "air": "2024-05-30",
+   "src": "exact"
+  },
+  "W2024-048": {
+   "poster": "https://static.myani.org/subjects/489334/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/489334/cover/thumb",
+   "sid": 489334,
+   "name": "遮天 第二季 初芒",
+   "air": "2024-04-24",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-049": {
+   "poster": "https://static.myani.org/subjects/458935/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/458935/cover/thumb",
+   "sid": 458935,
+   "name": "沧元图 第二季",
+   "air": "2024-12-06",
+   "src": "exact"
+  },
+  "W2024-050": {
+   "poster": "https://static.myani.org/subjects/398799/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/398799/cover/thumb",
+   "sid": 398799,
+   "name": "斩神之凡尘神域",
+   "air": "2024-07-31",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-051": {
+   "poster": "https://static.myani.org/subjects/415679/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/415679/cover/thumb",
+   "sid": 415679,
+   "name": "诛仙 第二季",
+   "air": "2024-03-30",
+   "src": "exact"
+  },
+  "W2024-052": {
+   "poster": "https://static.myani.org/subjects/312299/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/312299/cover/thumb",
+   "sid": 312299,
+   "name": "王者荣耀：荣耀之章 碎月篇",
+   "air": "2024-01-13",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-053": {
+   "poster": "https://static.myani.org/subjects/345825/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345825/cover/thumb",
+   "sid": 345825,
+   "name": "剑来",
+   "air": "2024-08-15",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-054": {
+   "poster": "https://static.myani.org/subjects/345810/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345810/cover/thumb",
+   "sid": 345810,
+   "name": "眷思量 第二季",
+   "air": "2024-06-01",
+   "src": "exact"
+  },
+  "W2024-055": {
+   "poster": "https://static.myani.org/subjects/440171/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/440171/cover/thumb",
+   "sid": 440171,
+   "name": "长生界",
+   "air": "2024-10-29",
+   "src": "exact"
+  },
+  "W2024-056": {
+   "poster": "https://static.myani.org/subjects/358764/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/358764/cover/thumb",
+   "sid": 358764,
+   "name": "反派初始化",
+   "air": "2024-04-16",
+   "src": "exact"
+  },
+  "W2024-058": {
+   "poster": "https://static.myani.org/subjects/405218/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405218/cover/thumb",
+   "sid": 405218,
+   "name": "异人君莫邪",
+   "air": "2024-01-24",
+   "src": "exact"
+  },
+  "W2024-059": {
+   "poster": "https://static.myani.org/subjects/405225/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405225/cover/thumb",
+   "sid": 405225,
+   "name": "一世之尊",
+   "air": "2024-02-18",
+   "src": "exact"
+  },
+  "W2024-060": {
+   "poster": "https://static.myani.org/subjects/405269/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405269/cover/thumb",
+   "sid": 405269,
+   "name": "回铭之烽火三月",
+   "air": "2024-05-02",
+   "src": "exact"
+  },
+  "W2024-061": {
+   "poster": "https://static.myani.org/subjects/405230/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405230/cover/thumb",
+   "sid": 405230,
+   "name": "从姑获鸟开始之龙城风云",
+   "air": "2024-06-08",
+   "src": "exact"
+  },
+  "W2024-062": {
+   "poster": "https://static.myani.org/subjects/403697/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/403697/cover/thumb",
+   "sid": 403697,
+   "name": "神墓 第二季",
+   "air": "2024-08-10",
+   "src": "exact"
+  },
+  "W2024-063": {
+   "poster": "https://static.myani.org/subjects/481211/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/481211/cover/thumb",
+   "sid": 481211,
+   "name": "仙逆 年番",
+   "air": "2024-02-26",
+   "src": "season"
+  },
+  "W2024-064": {
+   "poster": "https://static.myani.org/subjects/453314/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/453314/cover/thumb",
+   "sid": 453314,
+   "name": "永生 第三季",
+   "air": "2024-04-19",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-065": {
+   "poster": "https://static.myani.org/subjects/493609/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/493609/cover/thumb",
+   "sid": 493609,
+   "name": "永生 第四季",
+   "air": "2024-07-26",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-066": {
+   "poster": "https://static.myani.org/subjects/456166/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456166/cover/thumb",
+   "sid": 456166,
+   "name": "赘婿 龙蛇篇",
+   "air": "2024-07-28",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-067": {
+   "poster": "https://static.myani.org/subjects/434802/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434802/cover/thumb",
+   "sid": 434802,
+   "name": "念无双",
+   "air": "2024-08-07",
+   "src": "exact"
+  },
+  "W2024-068": {
+   "poster": "https://static.myani.org/subjects/286343/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/286343/cover/thumb",
+   "sid": 286343,
+   "name": "卡徒",
+   "air": "2024-11-30",
+   "src": "exact"
+  },
+  "W2024-069": {
+   "poster": "https://static.myani.org/subjects/339213/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/339213/cover/thumb",
+   "sid": 339213,
+   "name": "我是大神仙 第三季",
+   "air": "2024-10-28",
+   "src": "exact"
+  },
+  "W2024-070": {
+   "poster": "https://static.myani.org/subjects/449570/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/449570/cover/thumb",
+   "sid": 449570,
+   "name": "少年白马醉春风 第二季",
+   "air": "2024-07-17",
+   "src": "exact"
+  },
+  "W2024-071": {
+   "poster": "https://static.myani.org/subjects/434955/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434955/cover/thumb",
+   "sid": 434955,
+   "name": "金吾卫之风起金陵",
+   "air": "2024-05-18",
+   "src": "exact"
+  },
+  "W2024-072": {
+   "poster": "https://static.myani.org/subjects/405221/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405221/cover/thumb",
+   "sid": 405221,
+   "name": "大道朝天",
+   "air": "2024-10-10",
+   "src": "exact"
+  },
+  "W2024-073": {
+   "poster": "https://static.myani.org/subjects/358667/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/358667/cover/thumb",
+   "sid": 358667,
+   "name": "捕星司·源起",
+   "air": "2024-02-29",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-074": {
+   "poster": "https://static.myani.org/subjects/434801/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434801/cover/thumb",
+   "sid": 434801,
+   "name": "神武天尊",
+   "air": "2024-07-27",
+   "src": "exact"
+  },
+  "W2024-078": {
+   "poster": "https://static.myani.org/subjects/424557/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/424557/cover/thumb",
+   "sid": 424557,
+   "name": "吞噬星空 宇宙篇",
+   "air": "2023-10-03",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-079": {
+   "poster": "https://static.myani.org/subjects/428130/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/428130/cover/thumb",
+   "sid": 428130,
+   "name": "师兄啊师兄 第二季",
+   "air": "2023-12-14",
+   "src": "exact"
+  },
+  "W2024-080": {
+   "poster": "https://static.myani.org/subjects/497026/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/497026/cover/thumb",
+   "sid": 497026,
+   "name": "师兄啊师兄 年番",
+   "air": "2024-06-06",
+   "src": "season"
+  },
+  "W2024-081": {
+   "poster": "https://static.myani.org/subjects/345803/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345803/cover/thumb",
+   "sid": 345803,
+   "name": "斗罗大陆2绝世唐门",
+   "air": "2023-06-24",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-082": {
+   "poster": "https://static.myani.org/subjects/456159/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456159/cover/thumb",
+   "sid": 456159,
+   "name": "牧神记",
+   "air": "2024-10-27",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-088": {
+   "poster": "https://static.myani.org/subjects/313935/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/313935/cover/thumb",
+   "sid": 313935,
+   "name": "剑网3·侠肝义胆沈剑心 第三季（上卷）",
+   "air": "2022-07-08",
+   "src": "season"
+  },
+  "W2024-089": {
+   "poster": "https://static.myani.org/subjects/462295/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/462295/cover/thumb",
+   "sid": 462295,
+   "name": "是王者啊？ 第3季",
+   "air": "2024-06-13",
+   "src": "season"
+  },
+  "W2024-090": {
+   "poster": "https://static.myani.org/subjects/340263/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/340263/cover/thumb",
+   "sid": 340263,
+   "name": "成何体统",
+   "air": "2024-06-14",
+   "src": "exact",
+   "manual": true
+  },
+  "W2024-099": {
+   "poster": "https://static.myani.org/subjects/466296/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/466296/cover/thumb",
+   "sid": 466296,
+   "name": "胶囊计划 英雄",
+   "air": "2024-12-17",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-001": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx137667-xQxzQRAerw53.jpg",
+   "src": "old"
+  },
+  "W2025-002": {
+   "poster": "https://static.myani.org/subjects/423976/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/423976/cover/thumb",
+   "sid": 423976,
+   "name": "苍兰诀 第二季",
+   "air": "2025-07-18",
+   "src": "exact"
+  },
+  "W2025-003": {
+   "poster": "https://static.myani.org/subjects/408897/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/408897/cover/thumb",
+   "sid": 408897,
+   "name": "龙族Ⅱ 悼亡者之瞳",
+   "air": "2025-07-18",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-004": {
+   "poster": "https://static.myani.org/subjects/405212/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405212/cover/thumb",
+   "sid": 405212,
+   "name": "凸变英雄X",
+   "air": "2025-04-06",
+   "src": "exact"
+  },
+  "W2025-007": {
+   "poster": "https://static.myani.org/subjects/456167/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456167/cover/thumb",
+   "sid": 456167,
+   "name": "百妖谱·洛阳篇",
+   "air": "2025-08-08",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-008": {
+   "poster": "https://static.myani.org/subjects/434809/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434809/cover/thumb",
+   "sid": 434809,
+   "name": "仙宠",
+   "air": "2025-06-13",
+   "src": "exact"
+  },
+  "W2025-009": {
+   "poster": "https://static.myani.org/subjects/434807/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434807/cover/thumb",
+   "sid": 434807,
+   "name": "魔法公主的小烦恼",
+   "air": "2025-09-28",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-010": {
+   "poster": "https://static.myani.org/subjects/434816/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434816/cover/thumb",
+   "sid": 434816,
+   "name": "紫禁·御喵房",
+   "air": "2025-12-03",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-011": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx166442-JTkdzIQpgf8M.jpg",
+   "src": "old"
+  },
+  "W2025-012": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191974-1tqbmtbkCpJ1.jpg",
+   "src": "old"
+  },
+  "W2025-014": {
+   "poster": "https://static.myani.org/subjects/395217/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/395217/cover/thumb",
+   "sid": 395217,
+   "name": "三线轮洄",
+   "air": "2025-12-05",
+   "src": "exact"
+  },
+  "W2025-016": {
+   "poster": "https://static.myani.org/subjects/448677/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/448677/cover/thumb",
+   "sid": 448677,
+   "name": "非人哉 第三季",
+   "air": "2025-07-22",
+   "src": "exact"
+  },
+  "W2025-017": {
+   "poster": "https://static.myani.org/subjects/566079/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/566079/cover/thumb",
+   "sid": 566079,
+   "name": "是王者啊？ 第5季",
+   "air": "2025-07-24",
+   "src": "season"
+  },
+  "W2025-018": {
+   "poster": "https://static.myani.org/subjects/529875/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/529875/cover/thumb",
+   "sid": 529875,
+   "name": "仙王的日常生活 第五季",
+   "air": "2025-12-14",
+   "src": "exact"
+  },
+  "W2025-023": {
+   "poster": "https://static.myani.org/subjects/432932/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/432932/cover/thumb",
+   "sid": 432932,
+   "name": "谷围南亭",
+   "air": "2025-09-30",
+   "src": "exact"
+  },
+  "W2025-026": {
+   "poster": "https://static.myani.org/subjects/529532/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/529532/cover/thumb",
+   "sid": 529532,
+   "name": "喜羊羊与灰太狼之奇侠大营救",
+   "air": "2025-01-10",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-027": {
+   "poster": "https://static.myani.org/subjects/545938/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/545938/cover/thumb",
+   "sid": 545938,
+   "name": "喜羊羊与灰太狼之狂野新宇宙",
+   "air": "2025-07-04",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-029": {
+   "poster": "https://static.myani.org/subjects/345792/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345792/cover/thumb",
+   "sid": 345792,
+   "name": "深潜 强制倒带",
+   "air": "2025-11-05",
+   "src": "exact"
+  },
+  "W2025-030": {
+   "poster": "https://static.myani.org/subjects/448535/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/448535/cover/thumb",
+   "sid": 448535,
+   "name": "星辰变 第六季",
+   "air": "2025-01-30",
+   "src": "exact"
+  },
+  "W2025-031": {
+   "poster": "https://static.myani.org/subjects/577198/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/577198/cover/thumb",
+   "sid": 577198,
+   "name": "完美世界 第六季",
+   "air": "2025-10-03",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-032": {
+   "poster": "https://static.myani.org/subjects/562145/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/562145/cover/thumb",
+   "sid": 562145,
+   "name": "斗破苍穹 年番4",
+   "air": "2025-08-03",
+   "src": "exact"
+  },
+  "W2025-033": {
+   "poster": "https://static.myani.org/subjects/507613/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/507613/cover/thumb",
+   "sid": 507613,
+   "name": "武动乾坤 第五季",
+   "air": "2025-01-01",
+   "src": "exact"
+  },
+  "W2025-034": {
+   "poster": "https://static.myani.org/subjects/535075/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/535075/cover/thumb",
+   "sid": 535075,
+   "name": "武动乾坤 第6季",
+   "air": "2025-11-20",
+   "src": "season"
+  },
+  "W2025-036": {
+   "poster": "https://static.myani.org/subjects/518425/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/518425/cover/thumb",
+   "sid": 518425,
+   "name": "凡人修仙传 第四季",
+   "air": "2025-01-18",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-037": {
+   "poster": "https://static.myani.org/subjects/549614/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/549614/cover/thumb",
+   "sid": 549614,
+   "name": "遮天 第三季",
+   "air": "2025-04-30",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-038": {
+   "poster": "https://static.myani.org/subjects/474982/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/474982/cover/thumb",
+   "sid": 474982,
+   "name": "王者荣耀：荣耀之章 命运篇",
+   "air": "2025-05-31",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-039": {
+   "poster": "https://static.myani.org/subjects/395186/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/395186/cover/thumb",
+   "sid": 395186,
+   "name": "鬼吹灯之南海归墟",
+   "air": "2025-08-23",
+   "src": "exact"
+  },
+  "W2025-040": {
+   "poster": "https://static.myani.org/subjects/506325/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/506325/cover/thumb",
+   "sid": 506325,
+   "name": "诛仙 第三季",
+   "air": "2025-06-12",
+   "src": "exact"
+  },
+  "W2025-043": {
+   "poster": "https://static.myani.org/subjects/516423/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/516423/cover/thumb",
+   "sid": 516423,
+   "name": "云深不知梦",
+   "air": "2025-07-05",
+   "src": "exact"
+  },
+  "W2025-044": {
+   "poster": "https://static.myani.org/subjects/516414/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/516414/cover/thumb",
+   "sid": 516414,
+   "name": "百炼成神3",
+   "air": "2025-12-09",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-045": {
+   "poster": "https://static.myani.org/subjects/403747/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/403747/cover/thumb",
+   "sid": 403747,
+   "name": "克金玩家",
+   "air": "2025-06-10",
+   "src": "exact"
+  },
+  "W2025-046": {
+   "poster": "https://static.myani.org/subjects/403731/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/403731/cover/thumb",
+   "sid": 403731,
+   "name": "山海经密码",
+   "air": "2025-12-27",
+   "src": "exact"
+  },
+  "W2025-048": {
+   "poster": "https://static.myani.org/subjects/454975/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/454975/cover/thumb",
+   "sid": 454975,
+   "name": "大侠请上功",
+   "air": "2025-05-13",
+   "src": "exact"
+  },
+  "W2025-049": {
+   "poster": "https://static.myani.org/subjects/497973/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/497973/cover/thumb",
+   "sid": 497973,
+   "name": "玄界之门",
+   "air": "2025-11-26",
+   "src": "exact"
+  },
+  "W2025-051": {
+   "poster": "https://static.myani.org/subjects/449338/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/449338/cover/thumb",
+   "sid": 449338,
+   "name": "紫川 第二季",
+   "air": "2025-07-30",
+   "src": "exact"
+  },
+  "W2025-052": {
+   "poster": "https://static.myani.org/subjects/526970/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/526970/cover/thumb",
+   "sid": 526970,
+   "name": "仙逆 年番2",
+   "air": "2025-02-24",
+   "src": "exact"
+  },
+  "W2025-053": {
+   "poster": "https://static.myani.org/subjects/487853/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/487853/cover/thumb",
+   "sid": 487853,
+   "name": "永生 第五季",
+   "air": "2025-12-20",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-054": {
+   "poster": "https://static.myani.org/subjects/336268/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/336268/cover/thumb",
+   "sid": 336268,
+   "name": "灵笼 第二季",
+   "air": "2025-05-23",
+   "src": "exact"
+  },
+  "W2025-055": {
+   "poster": "https://static.myani.org/subjects/434814/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434814/cover/thumb",
+   "sid": 434814,
+   "name": "余烬行者",
+   "air": "2025-06-12",
+   "src": "exact"
+  },
+  "W2025-056": {
+   "poster": "https://static.myani.org/subjects/458978/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/458978/cover/thumb",
+   "sid": 458978,
+   "name": "少年歌行 血染天启篇",
+   "air": "2025-01-08",
+   "src": "exact"
+  },
+  "W2025-057": {
+   "poster": "https://static.myani.org/subjects/491586/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/491586/cover/thumb",
+   "sid": 491586,
+   "name": "神国之上",
+   "air": "2025-06-14",
+   "src": "exact"
+  },
+  "W2025-058": {
+   "poster": "https://static.myani.org/subjects/402358/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/402358/cover/thumb",
+   "sid": 402358,
+   "name": "君有云 第二季",
+   "air": "2025-05-28",
+   "src": "exact"
+  },
+  "W2025-059": {
+   "poster": "https://static.myani.org/subjects/434954/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/434954/cover/thumb",
+   "sid": 434954,
+   "name": "大唐乘风录",
+   "air": "2025-09-25",
+   "src": "exact"
+  },
+  "W2025-061": {
+   "poster": "https://static.myani.org/subjects/456163/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456163/cover/thumb",
+   "sid": 456163,
+   "name": "火凤燎原 第二季",
+   "air": "2025-01-16",
+   "src": "exact"
+  },
+  "W2025-062": {
+   "poster": "https://static.myani.org/subjects/456170/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456170/cover/thumb",
+   "sid": 456170,
+   "name": "仙帝归来",
+   "air": "2025-10-27",
+   "src": "exact"
+  },
+  "W2025-063": {
+   "poster": "https://static.myani.org/subjects/435075/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/435075/cover/thumb",
+   "sid": 435075,
+   "name": "画江湖之不良人第七季：九幽玄天",
+   "air": "2025-03-27",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-064": {
+   "poster": "https://static.myani.org/subjects/424557/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/424557/cover/thumb",
+   "sid": 424557,
+   "name": "吞噬星空 宇宙篇",
+   "air": "2023-10-03",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-065": {
+   "poster": "https://static.myani.org/subjects/516416/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/516416/cover/thumb",
+   "sid": 516416,
+   "name": "师兄啊师兄 年番2",
+   "air": "2025-06-05",
+   "src": "exact"
+  },
+  "W2025-066": {
+   "poster": "https://static.myani.org/subjects/345803/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345803/cover/thumb",
+   "sid": 345803,
+   "name": "斗罗大陆2绝世唐门",
+   "air": "2023-06-24",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-067": {
+   "poster": "https://static.myani.org/subjects/535077/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/535077/cover/thumb",
+   "sid": 535077,
+   "name": "牧神记2",
+   "air": "2025-04-20",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-075": {
+   "poster": "https://static.myani.org/subjects/311687/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/311687/cover/thumb",
+   "sid": 311687,
+   "name": "荒神录之玲珑山",
+   "air": "2025-05-02",
+   "src": "exact"
+  },
+  "W2025-077": {
+   "poster": "https://static.myani.org/subjects/473671/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/473671/cover/thumb",
+   "sid": 473671,
+   "name": "为喵人生",
+   "air": "2025-11-11",
+   "src": "exact"
+  },
+  "W2025-078": {
+   "poster": "https://static.myani.org/subjects/432776/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/432776/cover/thumb",
+   "sid": 432776,
+   "name": "枕刀歌3：孤城闭雪",
+   "air": "2025-09-19",
+   "src": "exact",
+   "manual": true
+  },
+  "W2025-079": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx166438-V1ZejY2nwKna.jpg",
+   "src": "old"
+  },
+  "W2025-080": {
+   "poster": "https://static.myani.org/subjects/456336/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456336/cover/thumb",
+   "sid": 456336,
+   "name": "通灵妃 第二季",
+   "air": "2025-07-17",
+   "src": "exact"
+  },
+  "W2025-081": {
+   "poster": "https://static.myani.org/subjects/528159/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/528159/cover/thumb",
+   "sid": 528159,
+   "name": "剑网3·沈剑心的365天",
+   "air": "2025-11-08",
+   "src": "exact",
+   "manual": true
+  },
+  "W2026-001": {
+   "poster": "https://static.myani.org/subjects/572768/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/572768/cover/thumb",
+   "sid": 572768,
+   "name": "一念永恒 完结季",
+   "air": "2026-07-22",
+   "src": "exact",
+   "manual": true
+  },
+  "W2026-003": {
+   "poster": "https://static.myani.org/subjects/555710/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/555710/cover/thumb",
+   "sid": 555710,
+   "name": "时光代理人 第三季 Part 1",
+   "air": "2026-08-14",
+   "src": "season"
+  },
+  "W2026-005": {
+   "poster": "https://static.myani.org/subjects/507819/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/507819/cover/thumb",
+   "sid": 507819,
+   "name": "一人之下 第六季",
+   "air": "2026-01-02",
+   "src": "exact"
+  },
+  "W2026-007": {
+   "poster": "https://static.myani.org/subjects/250224/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/250224/cover/thumb",
+   "sid": 250224,
+   "name": "放开那个女巫",
+   "air": "2026-03-02",
+   "src": "exact"
+  },
+  "W2026-008": {
+   "poster": "https://static.myani.org/subjects/449343/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/449343/cover/thumb",
+   "sid": 449343,
+   "name": "镖人 第2季",
+   "air": "2026-06-11",
+   "src": "season"
+  },
+  "W2026-009": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98976-OkSpjfO79OHN.jpg",
+   "src": "old"
+  },
+  "W2026-011": {
+   "poster": "https://static.myani.org/subjects/507820/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/507820/cover/thumb",
+   "sid": 507820,
+   "name": "大王饶命 第三季",
+   "air": "2026-10-03",
+   "src": "exact"
+  },
+  "W2026-013": {
+   "poster": "https://static.myani.org/subjects/449346/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/449346/cover/thumb",
+   "sid": 449346,
+   "name": "大理寺日志 第三季",
+   "air": "2026-10-15",
+   "src": "exact"
+  },
+  "W2026-014": {
+   "poster": "https://static.myani.org/subjects/467711/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/467711/cover/thumb",
+   "sid": 467711,
+   "name": "乐乐便利店",
+   "air": "2026-02-04",
+   "src": "exact"
+  },
+  "W2026-015": {
+   "poster": "https://static.myani.org/subjects/549506/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/549506/cover/thumb",
+   "sid": 549506,
+   "name": "有兽焉 第五季",
+   "air": "2026-02-20",
+   "src": "exact"
+  },
+  "W2026-016": {
+   "poster": "https://static.myani.org/subjects/593863/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/593863/cover/thumb",
+   "sid": 593863,
+   "name": "罗小黑战记 学前篇",
+   "air": "2026-10-30",
+   "src": "exact",
+   "manual": true
+  },
+  "W2026-018": {
+   "poster": "https://static.myani.org/subjects/456169/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/456169/cover/thumb",
+   "sid": 456169,
+   "name": "驭灵师",
+   "air": "2026-02-26",
+   "src": "exact"
+  },
+  "W2026-019": {
+   "poster": "https://static.myani.org/subjects/574794/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/574794/cover/thumb",
+   "sid": 574794,
+   "name": "是王者啊？ 第6季",
+   "air": "2026-07-23",
+   "src": "season"
+  },
+  "W2026-020": {
+   "poster": "https://static.myani.org/subjects/507822/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/507822/cover/thumb",
+   "sid": 507822,
+   "name": "全职法师 第七季",
+   "air": "2026-05-13",
+   "src": "exact"
+  },
+  "W2026-025": {
+   "poster": "https://static.myani.org/subjects/545972/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/545972/cover/thumb",
+   "sid": 545972,
+   "name": "喜羊羊与灰太狼之古古怪界有古怪",
+   "air": "2026-01-23",
+   "src": "exact",
+   "manual": true
+  },
+  "W2026-026": {
+   "poster": "https://static.myani.org/subjects/624691/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/624691/cover/thumb",
+   "sid": 624691,
+   "name": "喜羊羊与灰太狼之破界山海诀",
+   "air": "2026-07-10",
+   "src": "exact",
+   "manual": true
+  },
+  "W2026-028": {
+   "poster": "https://static.myani.org/subjects/576731/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/576731/cover/thumb",
+   "sid": 576731,
+   "name": "星辰变 最终季",
+   "air": "2026-05-07",
+   "src": "exact",
+   "manual": true
+  },
+  "W2026-030": {
+   "poster": "https://static.myani.org/subjects/491775/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/491775/cover/thumb",
+   "sid": 491775,
+   "name": "大主宰 年番2",
+   "air": "2026-01-09",
+   "src": "season"
+  },
+  "W2026-032": {
+   "poster": "https://static.myani.org/subjects/493777/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/493777/cover/thumb",
+   "sid": 493777,
+   "name": "深空彼岸",
+   "air": "2026-01-16",
+   "src": "exact"
+  },
+  "W2026-034": {
+   "poster": "https://static.myani.org/subjects/607915/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/607915/cover/thumb",
+   "sid": 607915,
+   "name": "凡人修仙传 第五季",
+   "air": "2026-06-13",
+   "src": "exact",
+   "manual": true
+  },
+  "W2026-035": {
+   "poster": "https://static.myani.org/subjects/575244/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/575244/cover/thumb",
+   "sid": 575244,
+   "name": "沧元图 第三季",
+   "air": "2026-04-03",
+   "src": "exact"
+  },
+  "W2026-036": {
+   "poster": "https://static.myani.org/subjects/520299/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/520299/cover/thumb",
+   "sid": 520299,
+   "name": "斩神之凡尘神域 第2季",
+   "air": "2026-06-25",
+   "src": "season"
+  },
+  "W2026-037": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/101409-ZD0EylMhydPc.jpg",
+   "src": "old"
+  },
+  "W2026-039": {
+   "poster": "https://static.myani.org/subjects/577143/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/577143/cover/thumb",
+   "sid": 577143,
+   "name": "诛仙 最终季",
+   "air": "2026-08-21",
+   "src": "exact",
+   "manual": true
+  },
+  "W2026-040": {
+   "poster": "https://static.myani.org/subjects/520300/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/520300/cover/thumb",
+   "sid": 520300,
+   "name": "剑来 第二季",
+   "air": "2025-12-25",
+   "src": "exact"
+  },
+  "W2026-041": {
+   "poster": "https://static.myani.org/subjects/458926/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/458926/cover/thumb",
+   "sid": 458926,
+   "name": "光阴之外",
+   "air": "2025-12-28",
+   "src": "exact",
+   "manual": true
+  },
+  "W2026-042": {
+   "poster": "https://static.myani.org/subjects/646611/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/646611/cover/thumb",
+   "sid": 646611,
+   "name": "光阴之外 第二季",
+   "air": "2026-06-21",
+   "src": "exact",
+   "manual": true
+  },
+  "W2026-044": {
+   "poster": "https://static.myani.org/subjects/405232/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405232/cover/thumb",
+   "sid": 405232,
+   "name": "大道独行之蝶龙变",
+   "air": "2026-04-06",
+   "src": "exact"
+  },
+  "W2026-046": {
+   "poster": "https://static.myani.org/subjects/630676/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/630676/cover/thumb",
+   "sid": 630676,
+   "name": "仙逆 年番3",
+   "air": "2026-02-23",
+   "src": "exact"
+  },
+  "W2026-047": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b115864-jvHvY79DPMig.png",
+   "src": "old"
+  },
+  "W2026-054": {
+   "poster": "https://static.myani.org/subjects/424557/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/424557/cover/thumb",
+   "sid": 424557,
+   "name": "吞噬星空 宇宙篇",
+   "air": "2023-10-03",
+   "src": "exact",
+   "manual": true
+  },
+  "W2026-055": {
+   "poster": "https://static.myani.org/subjects/542324/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/542324/cover/thumb",
+   "sid": 542324,
+   "name": "修罗武神 第2季",
+   "air": "2026-02-24",
+   "src": "season"
+  },
+  "W2026-056": {
+   "poster": "https://static.myani.org/subjects/521431/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/521431/cover/thumb",
+   "sid": 521431,
+   "name": "成何体统 第二季",
+   "air": "2026-01-25",
+   "src": "exact"
+  },
+  "W2026-057": {
+   "poster": "https://static.myani.org/subjects/500458/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/500458/cover/thumb",
+   "sid": 500458,
+   "name": "胶囊计划 奇迹",
+   "air": "2026-07-08",
+   "src": "exact",
+   "manual": true
+  },
+  "W2015-001": {
+   "poster": "https://static.myani.org/subjects/158043/cover/thumb",
+   "sid": 158043,
+   "name": "爱神巧克力",
+   "air": "2015-12-02",
+   "src": "exact"
+  },
+  "W2015-002": {
+   "poster": "https://static.myani.org/subjects/121596/cover/thumb",
+   "sid": 121596,
+   "name": "巴啦啦小魔仙之梦幻旋律",
+   "air": "2015-01-26",
+   "src": "exact"
+  },
+  "W2015-003": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98976-OkSpjfO79OHN.jpg",
+   "src": "old"
+  },
+  "W2015-004": {
+   "poster": "https://static.myani.org/subjects/112133/cover/thumb",
+   "sid": 112133,
+   "name": "雏蜂",
+   "air": "2015-07-23",
+   "src": "exact"
+  },
+  "W2015-005": {
+   "poster": "https://static.myani.org/subjects/137940/cover/thumb",
+   "sid": 137940,
+   "name": "灵域",
+   "air": "2015-10-22",
+   "src": "year"
+  },
+  "W2015-006": {
+   "poster": "https://static.myani.org/subjects/144967/cover/thumb",
+   "sid": 144967,
+   "name": "神明之胄",
+   "air": "2015-12-02",
+   "src": "exact"
+  },
+  "W2015-007": {
+   "poster": "https://static.myani.org/subjects/125899/cover/thumb",
+   "sid": 125899,
+   "name": "那年那兔那些事儿",
+   "air": "2015-03-05",
+   "src": "year"
+  },
+  "W2015-008": {
+   "poster": "https://static.myani.org/subjects/127166/cover/thumb",
+   "sid": 127166,
+   "name": "黑白无双",
+   "air": "2015-07-09",
+   "src": "year"
+  },
+  "W2015-009": {
+   "poster": "https://static.myani.org/subjects/160970/cover/thumb",
+   "sid": 160970,
+   "name": "京剧猫",
+   "air": "2015-12-28",
+   "src": "year"
+  },
+  "W2015-010": {
+   "poster": "https://static.myani.org/subjects/538224/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/538224/cover/thumb",
+   "sid": 538224,
+   "name": "大耳朵图图之彩色小世界",
+   "air": "2015-09-01",
+   "src": "exact",
+   "manual": true
+  },
+  "W2015-011": {
+   "poster": "https://static.myani.org/subjects/205220/cover/thumb",
+   "sid": 205220,
+   "name": "夺宝幸运星第四季",
+   "air": "",
+   "src": "exact"
+  },
+  "W2015-012": {
+   "poster": "https://static.myani.org/subjects/139825/cover/thumb",
+   "sid": 139825,
+   "name": "萌萌哒联盟",
+   "air": "2015-06-16",
+   "src": "exact"
+  },
+  "W2015-013": {
+   "poster": "https://static.myani.org/subjects/147706/cover/thumb",
+   "sid": 147706,
+   "name": "疯味英雄",
+   "air": "2015-09-16",
+   "src": "exact"
+  },
+  "W2015-014": {
+   "poster": "https://static.myani.org/subjects/130344/cover/thumb",
+   "sid": 130344,
+   "name": "超神学院 第三季 神与神",
+   "air": "2015-01-30",
+   "src": "exact"
+  },
+  "W2015-015": {
+   "poster": "https://static.myani.org/subjects/80913/cover/thumb",
+   "sid": 80913,
+   "name": "凹凸世界",
+   "air": "2015-11-13",
+   "src": "year"
+  },
+  "W2015-016": {
+   "poster": "https://static.myani.org/subjects/130364/cover/thumb",
+   "sid": 130364,
+   "name": "勇者大冒险",
+   "air": "2015-03-31",
+   "src": "year"
+  },
+  "W2015-017": {
+   "poster": "https://static.myani.org/subjects/148296/cover/thumb",
+   "sid": 148296,
+   "name": "茶啊二中第二季",
+   "air": "2015-08-17",
+   "src": "exact"
+  },
+  "W2015-018": {
+   "poster": "https://static.myani.org/subjects/177049/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/177049/cover/thumb",
+   "sid": 177049,
+   "name": "星学院",
+   "air": "2015-08-24",
+   "src": "exact",
+   "manual": true
+  },
+  "W2015-019": {
+   "poster": "https://static.myani.org/subjects/147274/cover/thumb",
+   "sid": 147274,
+   "name": "画江湖之灵主",
+   "air": "2015-10-08",
+   "src": "exact"
+  },
+  "W2015-020": {
+   "poster": "https://static.myani.org/subjects/147368/cover/thumb",
+   "sid": 147368,
+   "name": "爆蛋晶英",
+   "air": "2015-02-13",
+   "src": "exact"
+  },
+  "W2015-021": {
+   "poster": "https://static.myani.org/subjects/189936/cover/thumb",
+   "sid": 189936,
+   "name": "梦幻西游之化境飞升",
+   "air": "2015-04-30",
+   "src": "exact"
+  },
+  "W2015-022": {
+   "poster": "https://static.myani.org/subjects/367470/cover/thumb",
+   "sid": 367470,
+   "name": "熊出没之春日对对碰",
+   "air": "2014-11-27",
+   "src": "exact"
+  },
+  "W2015-023": {
+   "poster": "https://static.myani.org/subjects/367471/cover/thumb",
+   "sid": 367471,
+   "name": "熊出没之冬日乐翻天",
+   "air": "2015-07-10",
+   "src": "exact"
+  },
+  "W2015-024": {
+   "poster": "https://static.myani.org/subjects/139073/cover/thumb",
+   "sid": 139073,
+   "name": "英雄别闹",
+   "air": "2015-07-01",
+   "src": "exact"
+  },
+  "W2016-001": {
+   "poster": "https://static.myani.org/subjects/168227/cover/thumb",
+   "sid": 168227,
+   "name": "女娲成长日记",
+   "air": "2016-04-12",
+   "src": "exact"
+  },
+  "W2016-002": {
+   "poster": "https://static.myani.org/subjects/175462/cover/thumb",
+   "sid": 175462,
+   "name": "双生灵探",
+   "air": "2016-08-25",
+   "src": "exact"
+  },
+  "W2016-003": {
+   "poster": "https://static.myani.org/subjects/193870/cover/thumb",
+   "sid": 193870,
+   "name": "国民老公带回家",
+   "air": "2016-10-03",
+   "src": "exact"
+  },
+  "W2016-004": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98976-OkSpjfO79OHN.jpg",
+   "src": "old"
+  },
+  "W2016-005": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98976-OkSpjfO79OHN.jpg",
+   "src": "old"
+  },
+  "W2016-006": {
+   "poster": "https://static.myani.org/subjects/169700/cover/thumb",
+   "sid": 169700,
+   "name": "灵域 第二季",
+   "air": "2016-02-18",
+   "src": "exact"
+  },
+  "W2016-007": {
+   "poster": "https://static.myani.org/subjects/180174/cover/thumb",
+   "sid": 180174,
+   "name": "灵域 第三季",
+   "air": "2016-08-04",
+   "src": "exact"
+  },
+  "W2016-008": {
+   "poster": "https://static.myani.org/subjects/202148/cover/thumb",
+   "sid": 202148,
+   "name": "灵域 第四季",
+   "air": "2016-12-15",
+   "src": "exact"
+  },
+  "W2016-009": {
+   "poster": "https://static.myani.org/subjects/219768/cover/thumb",
+   "sid": 219768,
+   "name": "灵域 第五季",
+   "air": "2017-07-20",
+   "src": "exact"
+  },
+  "W2016-010": {
+   "poster": "https://static.myani.org/subjects/175460/cover/thumb",
+   "sid": 175460,
+   "name": "灵契",
+   "air": "2016-06-21",
+   "src": "year"
+  },
+  "W2016-011": {
+   "poster": "https://static.myani.org/subjects/175457/cover/thumb",
+   "sid": 175457,
+   "name": "一人之下",
+   "air": "2016-07-08",
+   "src": "year"
+  },
+  "W2016-012": {
+   "poster": "https://static.myani.org/subjects/146861/cover/thumb",
+   "sid": 146861,
+   "name": "从前有座灵剑山",
+   "air": "2016-01-08",
+   "src": "year"
+  },
+  "W2016-013": {
+   "poster": "https://static.myani.org/subjects/195820/cover/thumb",
+   "sid": 195820,
+   "name": "东郭小节",
+   "air": "2016-12-26",
+   "src": "exact"
+  },
+  "W2016-014": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx97591-sw6OKNV8zkM3.png",
+   "src": "old"
+  },
+  "W2016-015": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx97616-JgCHJDKyMGo1.jpg",
+   "src": "old"
+  },
+  "W2016-016": {
+   "poster": "https://static.myani.org/subjects/188050/cover/thumb",
+   "sid": 188050,
+   "name": "一课一练",
+   "air": "2016-10-04",
+   "src": "exact"
+  },
+  "W2016-017": {
+   "poster": "https://static.myani.org/subjects/185176/cover/thumb",
+   "sid": 185176,
+   "name": "麻神",
+   "air": "2016-06-29",
+   "src": "exact"
+  },
+  "W2016-018": {
+   "poster": "https://static.myani.org/subjects/168668/cover/thumb",
+   "sid": 168668,
+   "name": "一起来看流星雨",
+   "air": "2016-02-08",
+   "src": "exact"
+  },
+  "W2016-019": {
+   "poster": "https://static.myani.org/subjects/387931/cover/thumb",
+   "sid": 387931,
+   "name": "元气拯救队",
+   "air": "2016-05-09",
+   "src": "exact"
+  },
+  "W2016-020": {
+   "poster": "https://static.myani.org/subjects/156591/cover/thumb",
+   "sid": 156591,
+   "name": "镇魂街",
+   "air": "2016-04-28",
+   "src": "year"
+  },
+  "W2016-021": {
+   "poster": "https://static.myani.org/subjects/140217/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/140217/cover/thumb",
+   "sid": 140217,
+   "name": "择天记",
+   "air": "2015-07-15",
+   "src": "exact",
+   "manual": true
+  },
+  "W2016-022": {
+   "poster": "https://static.myani.org/subjects/177248/cover/thumb",
+   "sid": 177248,
+   "name": "择天记 第二季",
+   "air": "2016-07-20",
+   "src": "season"
+  },
+  "W2016-023": {
+   "poster": "https://static.myani.org/subjects/190111/cover/thumb",
+   "sid": 190111,
+   "name": "全职法师",
+   "air": "2016-09-02",
+   "src": "year"
+  },
+  "W2016-024": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx103334-1ciOecq6ywRw.jpg",
+   "src": "old"
+  },
+  "W2016-025": {
+   "poster": "https://static.myani.org/subjects/175451/cover/thumb",
+   "sid": 175451,
+   "name": "戒魔人",
+   "air": "2016-04-27",
+   "src": "exact"
+  },
+  "W2016-026": {
+   "poster": "https://static.myani.org/subjects/186514/cover/thumb",
+   "sid": 186514,
+   "name": "欢乐大联盟",
+   "air": "2016-07-01",
+   "src": "exact"
+  },
+  "W2016-027": {
+   "poster": "https://static.myani.org/subjects/187338/cover/thumb",
+   "sid": 187338,
+   "name": "狠西游",
+   "air": "2016-07-18",
+   "src": "exact"
+  },
+  "W2016-028": {
+   "poster": "https://static.myani.org/subjects/160219/cover/thumb",
+   "sid": 160219,
+   "name": "墓王之王 麒麟决",
+   "air": "2016-07-21",
+   "src": "exact"
+  },
+  "W2016-029": {
+   "poster": "https://static.myani.org/subjects/247786/cover/thumb",
+   "sid": 247786,
+   "name": "深海特攻队",
+   "air": "2016-08-18",
+   "src": "exact"
+  },
+  "W2016-030": {
+   "poster": "https://static.myani.org/subjects/161941/cover/thumb",
+   "sid": 161941,
+   "name": "纳米核心 抉择篇",
+   "air": "2016-04-08",
+   "src": "year"
+  },
+  "W2016-031": {
+   "poster": "https://static.myani.org/subjects/165589/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/165589/cover/thumb",
+   "sid": 165589,
+   "name": "超神学院 第四季 黑甲",
+   "air": "2016-04-22",
+   "src": "exact",
+   "manual": true
+  },
+  "W2016-032": {
+   "poster": "https://static.myani.org/subjects/167386/cover/thumb",
+   "sid": 167386,
+   "name": "勇者大冒险 第二季",
+   "air": "2016-03-25",
+   "src": "exact"
+  },
+  "W2016-033": {
+   "poster": "https://static.myani.org/subjects/175449/cover/thumb",
+   "sid": 175449,
+   "name": "生死回放",
+   "air": "2016-10-19",
+   "src": "exact"
+  },
+  "W2016-034": {
+   "poster": "https://static.myani.org/subjects/108742/cover/thumb",
+   "sid": 108742,
+   "name": "双月之城",
+   "air": "2016-03-30",
+   "src": "exact"
+  },
+  "W2016-035": {
+   "poster": "https://static.myani.org/subjects/221227/cover/thumb",
+   "sid": 221227,
+   "name": "我的三体 罗辑传",
+   "air": "2016-06-09",
+   "src": "exact"
+  },
+  "W2016-036": {
+   "poster": "https://static.myani.org/subjects/191336/cover/thumb",
+   "sid": 191336,
+   "name": "茶啊二中第三季",
+   "air": "2016-08-29",
+   "src": "exact"
+  },
+  "W2016-037": {
+   "poster": "https://static.myani.org/subjects/204642/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/204642/cover/thumb",
+   "sid": 204642,
+   "name": "星学院II之月灵手环",
+   "air": "2016-08-01",
+   "src": "exact",
+   "manual": true
+  },
+  "W2016-038": {
+   "poster": "https://static.myani.org/subjects/183747/cover/thumb",
+   "sid": 183747,
+   "name": "画江湖之不良人 第二季",
+   "air": "2016-07-21",
+   "src": "exact"
+  },
+  "W2016-039": {
+   "poster": "https://static.myani.org/subjects/185883/cover/thumb",
+   "sid": 185883,
+   "name": "画江湖之杯莫停",
+   "air": "2016-12-07",
+   "src": "exact"
+  },
+  "W2016-040": {
+   "poster": "https://static.myani.org/subjects/165960/cover/thumb",
+   "sid": 165960,
+   "name": "侠岚 决敌篇",
+   "air": "2016-01-22",
+   "src": "exact"
+  },
+  "W2016-041": {
+   "poster": "https://static.myani.org/subjects/127448/cover/thumb",
+   "sid": 127448,
+   "name": "天行九歌",
+   "air": "2016-03-10",
+   "src": "year"
+  },
+  "W2016-042": {
+   "poster": "https://static.myani.org/subjects/176509/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/176509/cover/thumb",
+   "sid": 176509,
+   "name": "武庚纪之逆天之决",
+   "air": "2016-06-24",
+   "src": "exact",
+   "manual": true
+  },
+  "W2016-043": {
+   "poster": "https://static.myani.org/subjects/189937/cover/thumb",
+   "sid": 189937,
+   "name": "梦幻西游之雷怒危机",
+   "air": "2016-08-12",
+   "src": "exact"
+  },
+  "W2016-044": {
+   "poster": "https://static.myani.org/subjects/193467/cover/thumb",
+   "sid": 193467,
+   "name": "梦幻西游之天命之战",
+   "air": "2016-09-23",
+   "src": "exact"
+  },
+  "W2016-045": {
+   "poster": "https://static.myani.org/subjects/367468/cover/thumb",
+   "sid": 367468,
+   "name": "熊出没之夏日连连看",
+   "air": "2016-02-13",
+   "src": "exact"
+  },
+  "W2016-046": {
+   "poster": "https://static.myani.org/subjects/367469/cover/thumb",
+   "sid": 367469,
+   "name": "熊出没之秋日团团转",
+   "air": "2016-06-09",
+   "src": "exact"
+  },
+  "W2016-047": {
+   "poster": "https://static.myani.org/subjects/162673/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/162673/cover/thumb",
+   "sid": 162673,
+   "name": "太乙仙魔录",
+   "air": "2016-03-08",
+   "src": "exact",
+   "manual": true
+  },
+  "W2016-048": {
+   "poster": "https://static.myani.org/subjects/187572/cover/thumb",
+   "sid": 187572,
+   "name": "战国FAN",
+   "air": "2016-07-20",
+   "src": "exact"
+  },
+  "W2017-001": {
+   "poster": "https://static.myani.org/subjects/153196/cover/thumb",
+   "sid": 153196,
+   "name": "全职高手",
+   "air": "2017-04-07",
+   "src": "year"
+  },
+  "W2017-002": {
+   "poster": "https://static.myani.org/subjects/220874/cover/thumb",
+   "sid": 220874,
+   "name": "酷跑英雄",
+   "air": "2017-09-02",
+   "src": "exact"
+  },
+  "W2017-003": {
+   "poster": "https://static.myani.org/subjects/146181/cover/thumb",
+   "sid": 146181,
+   "name": "妖怪名单 第二季",
+   "air": "2017-08-03",
+   "src": "exact"
+  },
+  "W2017-004": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98976-OkSpjfO79OHN.jpg",
+   "src": "old"
+  },
+  "W2017-005": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98976-OkSpjfO79OHN.jpg",
+   "src": "old"
+  },
+  "W2017-006": {
+   "poster": "https://static.myani.org/subjects/183282/cover/thumb",
+   "sid": 183282,
+   "name": "神明之胄 第二季",
+   "air": "2017-01-18",
+   "src": "exact"
+  },
+  "W2017-007": {
+   "poster": "https://static.myani.org/subjects/206925/cover/thumb",
+   "sid": 206925,
+   "name": "一人之下 第二季",
+   "air": "2017-10-27",
+   "src": "exact"
+  },
+  "W2017-008": {
+   "poster": "https://static.myani.org/subjects/175432/cover/thumb",
+   "sid": 175432,
+   "name": "从前有座灵剑山 第二季",
+   "air": "2017-01-06",
+   "src": "exact"
+  },
+  "W2017-009": {
+   "poster": "https://static.myani.org/subjects/173850/cover/thumb",
+   "sid": 173850,
+   "name": "银之守墓人",
+   "air": "2017-03-31",
+   "src": "year"
+  },
+  "W2017-010": {
+   "poster": "https://static.myani.org/subjects/213418/cover/thumb",
+   "sid": 213418,
+   "name": "万古仙穹",
+   "air": "2017-05-18",
+   "src": "year"
+  },
+  "W2017-011": {
+   "poster": "https://static.myani.org/subjects/195666/cover/thumb",
+   "sid": 195666,
+   "name": "降灵记",
+   "air": "2017-05-10",
+   "src": "exact"
+  },
+  "W2017-012": {
+   "poster": "https://static.myani.org/subjects/195713/cover/thumb",
+   "sid": 195713,
+   "name": "理想禁区",
+   "air": "2017-10-10",
+   "src": "exact"
+  },
+  "W2017-013": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx103340-v9VnUAQtd3XB.png",
+   "src": "old"
+  },
+  "W2017-014": {
+   "poster": "https://static.myani.org/subjects/217130/cover/thumb",
+   "sid": 217130,
+   "name": "蓝漠的花",
+   "air": "2017-04-19",
+   "src": "exact"
+  },
+  "W2017-015": {
+   "poster": "https://static.myani.org/subjects/224640/cover/thumb",
+   "sid": 224640,
+   "name": "我的天劫女友",
+   "air": "2017-09-20",
+   "src": "exact"
+  },
+  "W2017-016": {
+   "poster": "https://static.myani.org/subjects/193171/cover/thumb",
+   "sid": 193171,
+   "name": "黑白无双 第二季",
+   "air": "2017-08-05",
+   "src": "exact"
+  },
+  "W2017-017": {
+   "poster": "https://static.myani.org/subjects/223081/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/223081/cover/thumb",
+   "sid": 223081,
+   "name": "京剧猫之信念的冒险",
+   "air": "2017-07-10",
+   "src": "exact",
+   "manual": true
+  },
+  "W2017-018": {
+   "poster": "https://static.myani.org/subjects/227532/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/227532/cover/thumb",
+   "sid": 227532,
+   "name": "饮湖上初晴后雨",
+   "air": "2017-10-10",
+   "src": "exact",
+   "manual": true
+  },
+  "W2017-019": {
+   "poster": "https://static.myani.org/subjects/210811/cover/thumb",
+   "sid": 210811,
+   "name": "快把我哥带走",
+   "air": "2017-03-28",
+   "src": "year"
+  },
+  "W2017-020": {
+   "poster": "https://static.myani.org/subjects/219144/cover/thumb",
+   "sid": 219144,
+   "name": "择天记 第三季",
+   "air": "2017-07-26",
+   "src": "season"
+  },
+  "W2017-021": {
+   "poster": "https://static.myani.org/subjects/223146/cover/thumb",
+   "sid": 223146,
+   "name": "全职法师 第二季",
+   "air": "2017-09-15",
+   "src": "exact"
+  },
+  "W2017-022": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx103333-zq1uR28nk6ux.jpg",
+   "src": "old"
+  },
+  "W2017-023": {
+   "poster": "https://static.myani.org/subjects/204251/cover/thumb",
+   "sid": 204251,
+   "name": "超游世界",
+   "air": "2017-01-12",
+   "src": "exact"
+  },
+  "W2017-024": {
+   "poster": "https://static.myani.org/subjects/208408/cover/thumb",
+   "sid": 208408,
+   "name": "甜心格格 第三季",
+   "air": "2017-02-04",
+   "src": "exact"
+  },
+  "W2017-025": {
+   "poster": "https://static.myani.org/subjects/153197/cover/thumb",
+   "sid": 153197,
+   "name": "斗破苍穹",
+   "air": "2017-01-07",
+   "src": "year"
+  },
+  "W2017-026": {
+   "poster": "https://static.myani.org/subjects/165806/cover/thumb",
+   "sid": 165806,
+   "name": "少年锦衣卫",
+   "air": "2017-02-09",
+   "src": "year"
+  },
+  "W2017-027": {
+   "poster": "https://static.myani.org/subjects/214518/cover/thumb",
+   "sid": 214518,
+   "name": "少年锦衣卫 第二季",
+   "air": "2017-09-28",
+   "src": "exact"
+  },
+  "W2017-028": {
+   "poster": "https://static.myani.org/subjects/206052/cover/thumb",
+   "sid": 206052,
+   "name": "墓王之王 寒铁斗",
+   "air": "2017-05-11",
+   "src": "exact"
+  },
+  "W2017-029": {
+   "poster": "https://static.myani.org/subjects/226250/cover/thumb",
+   "sid": 226250,
+   "name": "墓王之王 悬棺寺",
+   "air": "2017-12-14",
+   "src": "exact"
+  },
+  "W2017-030": {
+   "poster": "https://static.myani.org/subjects/189780/cover/thumb",
+   "sid": 189780,
+   "name": "纳米核心 黄昏篇",
+   "air": "2017-08-02",
+   "src": "year"
+  },
+  "W2017-031": {
+   "poster": "https://static.myani.org/subjects/189923/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/189923/cover/thumb",
+   "sid": 189923,
+   "name": "雄兵连之天河战役",
+   "air": "2017-06-01",
+   "src": "exact",
+   "manual": true
+  },
+  "W2017-032": {
+   "poster": "https://static.myani.org/subjects/207866/cover/thumb",
+   "sid": 207866,
+   "name": "凹凸世界 第二季",
+   "air": "2017-10-08",
+   "src": "exact"
+  },
+  "W2017-033": {
+   "poster": "https://static.myani.org/subjects/247808/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/247808/cover/thumb",
+   "sid": 247808,
+   "name": "星学院III之潘朵拉秘境",
+   "air": "2017-12-26",
+   "src": "exact",
+   "manual": true
+  },
+  "W2017-034": {
+   "poster": "https://static.myani.org/subjects/222914/cover/thumb",
+   "sid": 222914,
+   "name": "画江湖之换世门生",
+   "air": "2017-09-14",
+   "src": "exact"
+  },
+  "W2017-035": {
+   "poster": "https://static.myani.org/subjects/223541/cover/thumb",
+   "sid": 223541,
+   "name": "武庚纪之天启",
+   "air": "2017-12-29",
+   "src": "year"
+  },
+  "W2017-036": {
+   "poster": "https://static.myani.org/subjects/213723/cover/thumb",
+   "sid": 213723,
+   "name": "天谕",
+   "air": "2017-04-26",
+   "src": "year"
+  },
+  "W2017-037": {
+   "poster": "https://static.myani.org/subjects/322347/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/322347/cover/thumb",
+   "sid": 322347,
+   "name": "果宝特攻4之铠之魂",
+   "air": "2017-09-12",
+   "src": "exact",
+   "manual": true
+  },
+  "W2017-038": {
+   "poster": "https://static.myani.org/subjects/231889/cover/thumb",
+   "sid": 231889,
+   "name": "熊出没之探险日记",
+   "air": "2017-11-28",
+   "src": "exact"
+  },
+  "W2017-039": {
+   "poster": "https://static.myani.org/subjects/210391/cover/thumb",
+   "sid": 210391,
+   "name": "太乙仙魔录之灵飞纪 第二季",
+   "air": "2017-04-25",
+   "src": "exact"
+  },
+  "W2017-040": {
+   "poster": "https://static.myani.org/subjects/226622/cover/thumb",
+   "sid": 226622,
+   "name": "神契幻奇谭",
+   "air": "2017-10-31",
+   "src": "exact"
+  },
+  "W2017-041": {
+   "poster": "https://static.myani.org/subjects/229182/cover/thumb",
+   "sid": 229182,
+   "name": "我是江小白",
+   "air": "2017-11-09",
+   "src": "year"
+  },
+  "W2018-001": {
+   "poster": "https://static.myani.org/subjects/199423/cover/thumb",
+   "sid": 199423,
+   "name": "魔道祖师 前尘篇",
+   "air": "2018-07-09",
+   "src": "exact"
+  },
+  "W2018-002": {
+   "poster": "https://static.myani.org/subjects/243484/cover/thumb",
+   "sid": 243484,
+   "name": "灵域 追忆篇",
+   "air": "2018-04-20",
+   "src": "year"
+  },
+  "W2018-003": {
+   "poster": "https://static.myani.org/subjects/233615/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/233615/cover/thumb",
+   "sid": 233615,
+   "name": "灵契-黄泉之契-",
+   "air": "2018-02-23",
+   "src": "exact",
+   "manual": true
+  },
+  "W2018-004": {
+   "poster": "https://static.myani.org/subjects/206924/cover/thumb",
+   "sid": 206924,
+   "name": "凸变英雄 LEAF",
+   "air": "2018-04-14",
+   "src": "exact"
+  },
+  "W2018-005": {
+   "poster": "https://static.myani.org/subjects/173850/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/173850/cover/thumb",
+   "sid": 173850,
+   "name": "银之守墓人",
+   "air": "2017-03-31",
+   "src": "exact",
+   "manual": true
+  },
+  "W2018-006": {
+   "poster": "https://static.myani.org/subjects/239331/cover/thumb",
+   "sid": 239331,
+   "name": "我的逆天神器",
+   "air": "2018-04-26",
+   "src": "exact"
+  },
+  "W2018-007": {
+   "poster": "https://static.myani.org/subjects/242741/cover/thumb",
+   "sid": 242741,
+   "name": "通灵妃",
+   "air": "2018-11-30",
+   "src": "year"
+  },
+  "W2018-008": {
+   "poster": "https://static.myani.org/subjects/242736/cover/thumb",
+   "sid": 242736,
+   "name": "小绿和小蓝",
+   "air": "2018-08-27",
+   "src": "year"
+  },
+  "W2018-009": {
+   "poster": "https://static.myani.org/subjects/180775/cover/thumb",
+   "sid": 180775,
+   "name": "迷域行者",
+   "air": "2018-02-03",
+   "src": "exact"
+  },
+  "W2018-010": {
+   "poster": "https://static.myani.org/subjects/221020/cover/thumb",
+   "sid": 221020,
+   "name": "全职高手 特别篇",
+   "air": "2018-04-27",
+   "src": "exact"
+  },
+  "W2018-011": {
+   "poster": "https://static.myani.org/subjects/206700/cover/thumb",
+   "sid": 206700,
+   "name": "实验品家庭",
+   "air": "2018-04-09",
+   "src": "exact"
+  },
+  "W2018-012": {
+   "poster": "https://static.myani.org/subjects/242908/cover/thumb",
+   "sid": 242908,
+   "name": "帝王攻略",
+   "air": "2018-04-30",
+   "src": "exact"
+  },
+  "W2018-013": {
+   "poster": "https://static.myani.org/subjects/242910/cover/thumb",
+   "sid": 242910,
+   "name": "白夜玲珑",
+   "air": "2018-06-06",
+   "src": "exact"
+  },
+  "W2018-014": {
+   "poster": "https://static.myani.org/subjects/246633/cover/thumb",
+   "sid": 246633,
+   "name": "KisKis！我的男友是薄荷糖",
+   "air": "2018-05-14",
+   "src": "exact"
+  },
+  "W2018-015": {
+   "poster": "https://static.myani.org/subjects/231357/cover/thumb",
+   "sid": 231357,
+   "name": "万古仙穹 第二季",
+   "air": "2018-03-15",
+   "src": "exact"
+  },
+  "W2018-016": {
+   "poster": "https://static.myani.org/subjects/244008/cover/thumb",
+   "sid": 244008,
+   "name": "刺客伍六七",
+   "air": "2018-04-25",
+   "src": "exact"
+  },
+  "W2018-017": {
+   "poster": "https://static.myani.org/subjects/233593/cover/thumb",
+   "sid": 233593,
+   "name": "非人哉",
+   "air": "2018-03-29",
+   "src": "year"
+  },
+  "W2018-018": {
+   "poster": "https://static.myani.org/subjects/258191/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/258191/cover/thumb",
+   "sid": 258191,
+   "name": "京剧猫之乘风破浪",
+   "air": "2018-07-09",
+   "src": "exact",
+   "manual": true
+  },
+  "W2018-019": {
+   "poster": "https://static.myani.org/subjects/262543/cover/thumb",
+   "sid": 262543,
+   "name": "0号宿舍",
+   "air": "2018-09-28",
+   "src": "exact"
+  },
+  "W2018-020": {
+   "poster": "https://static.myani.org/subjects/253693/cover/thumb",
+   "sid": 253693,
+   "name": "请吃红小豆吧！",
+   "air": "2018-07-05",
+   "src": "exact"
+  },
+  "W2018-021": {
+   "poster": "https://static.myani.org/subjects/223131/cover/thumb",
+   "sid": 223131,
+   "name": "末日曙光",
+   "air": "2018-05-20",
+   "src": "exact"
+  },
+  "W2018-022": {
+   "poster": "https://static.myani.org/subjects/219143/cover/thumb",
+   "sid": 219143,
+   "name": "快把我哥带走2",
+   "air": "2018-07-02",
+   "src": "year"
+  },
+  "W2018-023": {
+   "poster": "https://static.myani.org/subjects/250189/cover/thumb",
+   "sid": 250189,
+   "name": "择天记 第四季",
+   "air": "2018-08-22",
+   "src": "season"
+  },
+  "W2018-024": {
+   "poster": "https://static.myani.org/subjects/249608/cover/thumb",
+   "sid": 249608,
+   "name": "全职法师 第三季",
+   "air": "2018-10-13",
+   "src": "exact"
+  },
+  "W2018-025": {
+   "poster": "https://static.myani.org/subjects/234449/cover/thumb",
+   "sid": 234449,
+   "name": "我家大师兄脑子有坑",
+   "air": "2018-04-04",
+   "src": "exact"
+  },
+  "W2018-026": {
+   "poster": "https://static.myani.org/subjects/223155/cover/thumb",
+   "sid": 223155,
+   "name": "盛世妆娘",
+   "air": "2018-07-24",
+   "src": "exact"
+  },
+  "W2018-027": {
+   "poster": "https://static.myani.org/subjects/240470/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/240470/cover/thumb",
+   "sid": 240470,
+   "name": "超智能足球2 世界大赛篇",
+   "air": "2018-03-15",
+   "src": "exact",
+   "manual": true
+  },
+  "W2018-028": {
+   "poster": "https://static.myani.org/subjects/305743/cover/thumb",
+   "sid": 305743,
+   "name": "甜心格格 第四季",
+   "air": "2018-11-10",
+   "src": "exact"
+  },
+  "W2018-029": {
+   "poster": "https://static.myani.org/subjects/249240/cover/thumb",
+   "sid": 249240,
+   "name": "狠西游 第2季",
+   "air": "2018-12-26",
+   "src": "season"
+  },
+  "W2018-030": {
+   "poster": "https://static.myani.org/subjects/223148/cover/thumb",
+   "sid": 223148,
+   "name": "星辰变",
+   "air": "2018-10-05",
+   "src": "year"
+  },
+  "W2018-031": {
+   "poster": "https://static.myani.org/subjects/212361/cover/thumb",
+   "sid": 212361,
+   "name": "斗破苍穹 第二季",
+   "air": "2018-03-03",
+   "src": "exact"
+  },
+  "W2018-032": {
+   "poster": "https://static.myani.org/subjects/266269/cover/thumb",
+   "sid": 266269,
+   "name": "妈妈咪鸭",
+   "air": "2018-03-09",
+   "src": "exact"
+  },
+  "W2018-033": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx106496-57KsNpSagkeo.jpg",
+   "src": "old"
+  },
+  "W2018-034": {
+   "poster": "https://static.myani.org/subjects/223124/cover/thumb",
+   "sid": 223124,
+   "name": "四海鲸骑",
+   "air": "2018-08-16",
+   "src": "year"
+  },
+  "W2018-035": {
+   "poster": "https://static.myani.org/subjects/214741/cover/thumb",
+   "sid": 214741,
+   "name": "西行纪",
+   "air": "2018-07-18",
+   "src": "year"
+  },
+  "W2018-036": {
+   "poster": "https://static.myani.org/subjects/223235/cover/thumb",
+   "sid": 223235,
+   "name": "末世觉醒之入侵",
+   "air": "2018-05-24",
+   "src": "exact"
+  },
+  "W2018-037": {
+   "poster": "https://static.myani.org/subjects/245719/cover/thumb",
+   "sid": 245719,
+   "name": "雪鹰领主",
+   "air": "2018-12-20",
+   "src": "year"
+  },
+  "W2018-038": {
+   "poster": "https://static.myani.org/subjects/195667/cover/thumb",
+   "sid": 195667,
+   "name": "山河社稷图",
+   "air": "2018-10-25",
+   "src": "exact"
+  },
+  "W2018-039": {
+   "poster": "https://static.myani.org/subjects/240738/cover/thumb",
+   "sid": 240738,
+   "name": "少年歌行",
+   "air": "2018-12-26",
+   "src": "year"
+  },
+  "W2018-040": {
+   "poster": "https://static.myani.org/subjects/234080/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/234080/cover/thumb",
+   "sid": 234080,
+   "name": "观海策之北地风烟",
+   "air": "2018-06-17",
+   "src": "exact",
+   "manual": true
+  },
+  "W2018-041": {
+   "poster": "https://static.myani.org/subjects/241442/cover/thumb",
+   "sid": 241442,
+   "name": "茶啊二中第四季",
+   "air": "2018-03-27",
+   "src": "exact"
+  },
+  "W2018-042": {
+   "poster": "https://static.myani.org/subjects/262518/cover/thumb",
+   "sid": 262518,
+   "name": "画江湖之不良人 第三季",
+   "air": "2018-10-25",
+   "src": "exact"
+  },
+  "W2018-043": {
+   "poster": "https://static.myani.org/subjects/253986/cover/thumb",
+   "sid": 253986,
+   "name": "风语咒",
+   "air": "2018-08-03",
+   "src": "exact"
+  },
+  "W2018-044": {
+   "poster": "https://static.myani.org/subjects/234947/cover/thumb",
+   "sid": 234947,
+   "name": "画江湖之侠岚",
+   "air": "2018-01-26",
+   "src": "exact"
+  },
+  "W2018-045": {
+   "poster": "https://static.myani.org/subjects/226632/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/226632/cover/thumb",
+   "sid": 226632,
+   "name": "天谕 苍古之绊",
+   "air": "2018-07-25",
+   "src": "exact",
+   "manual": true
+  },
+  "W2018-046": {
+   "poster": "https://static.myani.org/subjects/199425/cover/thumb",
+   "sid": 199425,
+   "name": "斗罗大陆",
+   "air": "2018-01-20",
+   "src": "year"
+  },
+  "W2018-047": {
+   "poster": "https://static.myani.org/subjects/252950/cover/thumb",
+   "sid": 252950,
+   "name": "斗罗大陆 第二季 精英赛",
+   "air": "2018-12-01",
+   "src": "season"
+  },
+  "W2018-048": {
+   "poster": "https://static.myani.org/subjects/247953/cover/thumb",
+   "sid": 247953,
+   "name": "斗魂卫之玄月奇缘",
+   "air": "2018-06-19",
+   "src": "year"
+  },
+  "W2018-049": {
+   "poster": "https://static.myani.org/subjects/247953/cover/thumb",
+   "sid": 247953,
+   "name": "斗魂卫之玄月奇缘",
+   "air": "2018-06-19",
+   "src": "year"
+  },
+  "W2018-050": {
+   "poster": "https://static.myani.org/subjects/247953/cover/thumb",
+   "sid": 247953,
+   "name": "斗魂卫之玄月奇缘",
+   "air": "2018-06-19",
+   "src": "year"
+  },
+  "W2018-051": {
+   "poster": "https://static.myani.org/subjects/262691/cover/thumb",
+   "sid": 262691,
+   "name": "斩兽之刃",
+   "air": "2018-11-24",
+   "src": "exact"
+  },
+  "W2018-052": {
+   "poster": "https://static.myani.org/subjects/247791/cover/thumb",
+   "sid": 247791,
+   "name": "我是江小白 第二季",
+   "air": "2018-11-09",
+   "src": "exact"
+  },
+  "W2018-053": {
+   "poster": "https://static.myani.org/subjects/253581/cover/thumb",
+   "sid": 253581,
+   "name": "剑网3·侠肝义胆沈剑心",
+   "air": "2018-09-21",
+   "src": "year"
+  },
+  "W2019-001": {
+   "poster": "https://static.myani.org/subjects/262519/cover/thumb",
+   "sid": 262519,
+   "name": "魔道祖师 羡云篇",
+   "air": "2019-08-03",
+   "src": "exact"
+  },
+  "W2019-002": {
+   "poster": "https://static.myani.org/subjects/269544/cover/thumb",
+   "sid": 269544,
+   "name": "垂直世界之地中海美少年",
+   "air": "2019-06-18",
+   "src": "exact"
+  },
+  "W2019-003": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98976-OkSpjfO79OHN.jpg",
+   "src": "old"
+  },
+  "W2019-004": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98976-OkSpjfO79OHN.jpg",
+   "src": "old"
+  },
+  "W2019-005": {
+   "poster": "https://static.myani.org/subjects/250148/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/250148/cover/thumb",
+   "sid": 250148,
+   "name": "全职高手之巅峰荣耀",
+   "air": "2019-08-16",
+   "src": "exact",
+   "manual": true
+  },
+  "W2019-006": {
+   "poster": "https://static.myani.org/subjects/223129/cover/thumb",
+   "sid": 223129,
+   "name": "邪王追妻",
+   "air": "2019-01-24",
+   "src": "year"
+  },
+  "W2019-007": {
+   "poster": "https://static.myani.org/subjects/291642/cover/thumb",
+   "sid": 291642,
+   "name": "那年那兔那些事儿 第五季",
+   "air": "2019-10-01",
+   "src": "season"
+  },
+  "W2019-008": {
+   "poster": "https://static.myani.org/subjects/268450/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/268450/cover/thumb",
+   "sid": 268450,
+   "name": "万古仙穹 恶人谷篇",
+   "air": "2019-03-08",
+   "src": "exact",
+   "manual": true
+  },
+  "W2019-009": {
+   "poster": "https://static.myani.org/subjects/297555/cover/thumb",
+   "sid": 297555,
+   "name": "今天开始做明星",
+   "air": "2019-12-27",
+   "src": "year"
+  },
+  "W2019-010": {
+   "poster": "https://static.myani.org/subjects/298525/cover/thumb",
+   "sid": 298525,
+   "name": "镇魂街 第二季",
+   "air": "2021-05-15",
+   "src": "exact"
+  },
+  "W2019-011": {
+   "poster": "https://static.myani.org/subjects/269549/cover/thumb",
+   "sid": 269549,
+   "name": "汉化日记",
+   "air": "2019-07-21",
+   "src": "year"
+  },
+  "W2019-012": {
+   "poster": "https://static.myani.org/subjects/277436/cover/thumb",
+   "sid": 277436,
+   "name": "伍六七之最强发型师",
+   "air": "2019-10-23",
+   "src": "exact"
+  },
+  "W2019-013": {
+   "poster": "https://static.myani.org/subjects/221021/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/221021/cover/thumb",
+   "sid": 221021,
+   "name": "萌妻食神",
+   "air": "2018-12-29",
+   "src": "exact",
+   "manual": true
+  },
+  "W2019-014": {
+   "poster": "https://static.myani.org/subjects/269548/cover/thumb",
+   "sid": 269548,
+   "name": "请吃红小豆吧！ 第二季",
+   "air": "2019-01-13",
+   "src": "exact"
+  },
+  "W2019-015": {
+   "poster": "https://static.myani.org/subjects/291011/cover/thumb",
+   "sid": 291011,
+   "name": "请吃红小豆吧！外传 莫相忘",
+   "air": "2019-07-19",
+   "src": "exact"
+  },
+  "W2019-016": {
+   "poster": "https://static.myani.org/subjects/287316/cover/thumb",
+   "sid": 287316,
+   "name": "快把我哥带走3",
+   "air": "2019-08-03",
+   "src": "year"
+  },
+  "W2019-017": {
+   "poster": "https://static.myani.org/subjects/395658/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/395658/cover/thumb",
+   "sid": 395658,
+   "name": "大主宰",
+   "air": "2023-06-30",
+   "src": "exact",
+   "manual": true
+  },
+  "W2019-018": {
+   "poster": "https://static.myani.org/subjects/500046/cover/thumb",
+   "sid": 500046,
+   "name": "头条都是他",
+   "air": "2017-08-20",
+   "src": "exact"
+  },
+  "W2019-019": {
+   "poster": "https://static.myani.org/subjects/265392/cover/thumb",
+   "sid": 265392,
+   "name": "异常生物见闻录",
+   "air": "2019-06-28",
+   "src": "exact"
+  },
+  "W2019-020": {
+   "poster": "https://static.myani.org/subjects/244900/cover/thumb",
+   "sid": 244900,
+   "name": "拾又之国",
+   "air": "2019-04-07",
+   "src": "exact"
+  },
+  "W2019-021": {
+   "poster": "https://static.myani.org/subjects/273458/cover/thumb",
+   "sid": 273458,
+   "name": "喜羊羊与灰太狼之羊村守护者",
+   "air": "2019-01-18",
+   "src": "exact"
+  },
+  "W2019-022": {
+   "poster": "https://static.myani.org/subjects/291044/cover/thumb",
+   "sid": 291044,
+   "name": "龙图战队",
+   "air": "2019-06-21",
+   "src": "exact"
+  },
+  "W2019-023": {
+   "poster": "https://static.myani.org/subjects/282734/cover/thumb",
+   "sid": 282734,
+   "name": "斗破苍穹 第三季",
+   "air": "2019-07-21",
+   "src": "exact"
+  },
+  "W2019-024": {
+   "poster": "https://static.myani.org/subjects/224641/cover/thumb",
+   "sid": 224641,
+   "name": "武动乾坤",
+   "air": "2019-01-27",
+   "src": "year"
+  },
+  "W2019-025": {
+   "poster": "https://static.myani.org/subjects/226014/cover/thumb",
+   "sid": 226014,
+   "name": "地灵曲",
+   "air": "2017-09-19",
+   "src": "exact"
+  },
+  "W2019-026": {
+   "poster": "https://static.myani.org/subjects/291214/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/291214/cover/thumb",
+   "sid": 291214,
+   "name": "逆转次元：AI崛起",
+   "air": "2019-11-05",
+   "src": "exact",
+   "manual": true
+  },
+  "W2019-027": {
+   "poster": "https://static.myani.org/subjects/288780/cover/thumb",
+   "sid": 288780,
+   "name": "四海鲸骑 第二季",
+   "air": "2019-10-24",
+   "src": "exact"
+  },
+  "W2019-028": {
+   "poster": "https://static.myani.org/subjects/263324/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/263324/cover/thumb",
+   "sid": 263324,
+   "name": "西行纪之集结篇",
+   "air": "2019-09-11",
+   "src": "exact",
+   "manual": true
+  },
+  "W2019-029": {
+   "poster": "https://static.myani.org/subjects/277541/cover/thumb",
+   "sid": 277541,
+   "name": "墓王之王 幽都战",
+   "air": "2019-11-21",
+   "src": "exact"
+  },
+  "W2019-030": {
+   "poster": "https://static.myani.org/subjects/244240/cover/thumb",
+   "sid": 244240,
+   "name": "绝命响应",
+   "air": "2019-06-02",
+   "src": "exact"
+  },
+  "W2019-031": {
+   "poster": "https://static.myani.org/subjects/247786/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/247786/cover/thumb",
+   "sid": 247786,
+   "name": "深海特攻队",
+   "air": "2016-08-18",
+   "src": "exact",
+   "manual": true
+  },
+  "W2019-032": {
+   "poster": "https://static.myani.org/subjects/306908/cover/thumb",
+   "sid": 306908,
+   "name": "末世觉醒之溯源",
+   "air": "2020-12-22",
+   "src": "exact"
+  },
+  "W2019-033": {
+   "poster": "https://static.myani.org/subjects/558706/cover/thumb",
+   "sid": 558706,
+   "name": "灵笼第一季精编版",
+   "air": "2025-05-16",
+   "src": "season"
+  },
+  "W2019-034": {
+   "poster": "https://static.myani.org/subjects/244232/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/244232/cover/thumb",
+   "sid": 244232,
+   "name": "雄兵连2诸天降临",
+   "air": "2019-01-24",
+   "src": "exact",
+   "manual": true
+  },
+  "W2019-035": {
+   "poster": "https://static.myani.org/subjects/237991/cover/thumb",
+   "sid": 237991,
+   "name": "凹凸世界 第三季·上",
+   "air": "2019-01-25",
+   "src": "season"
+  },
+  "W2019-036": {
+   "poster": "https://static.myani.org/subjects/269539/cover/thumb",
+   "sid": 269539,
+   "name": "万国志",
+   "air": "2019-09-23",
+   "src": "exact"
+  },
+  "W2019-037": {
+   "poster": "https://static.myani.org/subjects/257684/cover/thumb",
+   "sid": 257684,
+   "name": "猫妖的诱惑",
+   "air": "2018-12-21",
+   "src": "exact"
+  },
+  "W2019-038": {
+   "poster": "https://static.myani.org/subjects/281240/cover/thumb",
+   "sid": 281240,
+   "name": "天行九歌 第二部分",
+   "air": "2019-04-24",
+   "src": "season"
+  },
+  "W2019-039": {
+   "poster": "https://static.myani.org/subjects/262732/cover/thumb",
+   "sid": 262732,
+   "name": "武庚纪之三界",
+   "air": "2019-12-20",
+   "src": "year"
+  },
+  "W2019-040": {
+   "poster": "https://static.myani.org/subjects/294773/cover/thumb",
+   "sid": 294773,
+   "name": "斗罗大陆 第三季 再聚首",
+   "air": "2019-11-23",
+   "src": "season"
+  },
+  "W2019-041": {
+   "poster": "https://static.myani.org/subjects/271031/cover/thumb",
+   "sid": 271031,
+   "name": "巨兵长城传",
+   "air": "2019-01-19",
+   "src": "exact"
+  },
+  "W2019-042": {
+   "poster": "https://static.myani.org/subjects/306737/cover/thumb",
+   "sid": 306737,
+   "name": "斗魂卫之玄月奇缘 第四季",
+   "air": "2020-05-19",
+   "src": "exact"
+  },
+  "W2019-043": {
+   "poster": "https://static.myani.org/subjects/282737/cover/thumb",
+   "sid": 282737,
+   "name": "太乙仙魔录之灵飞纪 第三季",
+   "air": "2019-07-16",
+   "src": "exact"
+  },
+  "W2019-044": {
+   "poster": "https://static.myani.org/subjects/269533/cover/thumb",
+   "sid": 269533,
+   "name": "领风者",
+   "air": "2019-01-28",
+   "src": "exact"
+  },
+  "W2019-045": {
+   "poster": "https://static.myani.org/subjects/291641/cover/thumb",
+   "sid": 291641,
+   "name": "你在星光深处",
+   "air": "2019-12-15",
+   "src": "exact"
+  },
+  "W2019-046": {
+   "poster": "https://static.myani.org/subjects/291643/cover/thumb",
+   "sid": 291643,
+   "name": "剑网3·侠肝义胆沈剑心 第二季",
+   "air": "2019-12-27",
+   "src": "exact"
+  },
+  "W2020-001": {
+   "poster": "https://static.myani.org/subjects/244223/cover/thumb",
+   "sid": 244223,
+   "name": "历师",
+   "air": "2020-05-07",
+   "src": "exact"
+  },
+  "W2020-002": {
+   "poster": "https://static.myani.org/subjects/244334/cover/thumb",
+   "sid": 244334,
+   "name": "民调局异闻录",
+   "air": "2020-08-07",
+   "src": "year"
+  },
+  "W2020-003": {
+   "poster": "https://static.myani.org/subjects/244226/cover/thumb",
+   "sid": 244226,
+   "name": "一念永恒",
+   "air": "2020-08-12",
+   "src": "year"
+  },
+  "W2020-004": {
+   "poster": "https://static.myani.org/subjects/269551/cover/thumb",
+   "sid": 269551,
+   "name": "大王不高兴",
+   "air": "2020-01-01",
+   "src": "year"
+  },
+  "W2020-005": {
+   "poster": "https://static.myani.org/subjects/308826/cover/thumb",
+   "sid": 308826,
+   "name": "大王不高兴 第二季",
+   "air": "2020-07-21",
+   "src": "exact"
+  },
+  "W2020-006": {
+   "poster": "https://static.myani.org/subjects/247977/cover/thumb",
+   "sid": 247977,
+   "name": "仙王的日常生活",
+   "air": "2020-01-18",
+   "src": "year"
+  },
+  "W2020-007": {
+   "poster": "https://static.myani.org/subjects/221172/cover/thumb",
+   "sid": 221172,
+   "name": "嗜谎之神",
+   "air": "2020-04-01",
+   "src": "exact"
+  },
+  "W2020-008": {
+   "poster": "https://static.myani.org/subjects/269553/cover/thumb",
+   "sid": 269553,
+   "name": "我开动物园那些年",
+   "air": "2020-04-05",
+   "src": "exact"
+  },
+  "W2020-009": {
+   "poster": "https://static.myani.org/subjects/269545/cover/thumb",
+   "sid": 269545,
+   "name": "百妖谱",
+   "air": "2020-04-25",
+   "src": "year"
+  },
+  "W2020-010": {
+   "poster": "https://static.myani.org/subjects/289101/cover/thumb",
+   "sid": 289101,
+   "name": "天官赐福",
+   "air": "2020-10-31",
+   "src": "exact"
+  },
+  "W2020-011": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98976-OkSpjfO79OHN.jpg",
+   "src": "old"
+  },
+  "W2020-012": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98976-OkSpjfO79OHN.jpg",
+   "src": "old"
+  },
+  "W2020-013": {
+   "poster": "https://static.myani.org/subjects/242739/cover/thumb",
+   "sid": 242739,
+   "name": "秦侠",
+   "air": "2020-10-16",
+   "src": "exact"
+  },
+  "W2020-014": {
+   "poster": "https://static.myani.org/subjects/262092/cover/thumb",
+   "sid": 262092,
+   "name": "雏蜂 伊甸之子",
+   "air": "2020-11-18",
+   "src": "exact"
+  },
+  "W2020-015": {
+   "poster": "https://static.myani.org/subjects/217235/cover/thumb",
+   "sid": 217235,
+   "name": "全职高手 第二季",
+   "air": "2020-09-25",
+   "src": "exact"
+  },
+  "W2020-016": {
+   "poster": "https://static.myani.org/subjects/315263/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/315263/cover/thumb",
+   "sid": 315263,
+   "name": "邪王追妻之一世倾城",
+   "air": "2020-12-11",
+   "src": "exact",
+   "manual": true
+  },
+  "W2020-017": {
+   "poster": "https://static.myani.org/subjects/242745/cover/thumb",
+   "sid": 242745,
+   "name": "妖精种植手册",
+   "air": "2020-01-17",
+   "src": "exact"
+  },
+  "W2020-018": {
+   "poster": "https://static.myani.org/subjects/285784/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/285784/cover/thumb",
+   "sid": 285784,
+   "name": "一人之下3·入世篇",
+   "air": "2020-04-24",
+   "src": "exact",
+   "manual": true
+  },
+  "W2020-019": {
+   "poster": "https://static.myani.org/subjects/291203/cover/thumb",
+   "sid": 291203,
+   "name": "英雄再临",
+   "air": "2020-10-18",
+   "src": "exact"
+  },
+  "W2020-020": {
+   "poster": "https://static.myani.org/subjects/294874/cover/thumb",
+   "sid": 294874,
+   "name": "解药",
+   "air": "2020-01-09",
+   "src": "exact"
+  },
+  "W2020-021": {
+   "poster": "https://static.myani.org/subjects/286347/cover/thumb",
+   "sid": 286347,
+   "name": "无限少女48",
+   "air": "2020-04-08",
+   "src": "exact"
+  },
+  "W2020-022": {
+   "poster": "https://static.myani.org/subjects/291635/cover/thumb",
+   "sid": 291635,
+   "name": "汉化日记 第二季",
+   "air": "2020-11-15",
+   "src": "exact"
+  },
+  "W2020-023": {
+   "poster": "https://static.myani.org/subjects/183957/cover/thumb",
+   "sid": 183957,
+   "name": "大理寺日志",
+   "air": "2020-04-10",
+   "src": "year"
+  },
+  "W2020-024": {
+   "poster": "https://static.myani.org/subjects/291206/cover/thumb",
+   "sid": 291206,
+   "name": "万圣街",
+   "air": "2020-04-01",
+   "src": "year"
+  },
+  "W2020-025": {
+   "poster": "https://static.myani.org/subjects/312314/cover/thumb",
+   "sid": 312314,
+   "name": "万圣街 第二季",
+   "air": "2020-10-14",
+   "src": "exact"
+  },
+  "W2020-026": {
+   "poster": "https://static.myani.org/subjects/305515/cover/thumb",
+   "sid": 305515,
+   "name": "雾山五行",
+   "air": "2020-07-26",
+   "src": "year"
+  },
+  "W2020-027": {
+   "poster": "https://static.myani.org/subjects/305402/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/305402/cover/thumb",
+   "sid": 305402,
+   "name": "京剧猫之脚踏实地",
+   "air": "2020-03-24",
+   "src": "exact",
+   "manual": true
+  },
+  "W2020-028": {
+   "poster": "https://static.myani.org/subjects/294853/cover/thumb",
+   "sid": 294853,
+   "name": "望古神话之天选者",
+   "air": "2020-04-07",
+   "src": "exact"
+  },
+  "W2020-029": {
+   "poster": "https://static.myani.org/subjects/294878/cover/thumb",
+   "sid": 294878,
+   "name": "拾忆长安·明月几时有",
+   "air": "2020-10-28",
+   "src": "exact"
+  },
+  "W2020-030": {
+   "poster": "https://static.myani.org/subjects/294872/cover/thumb",
+   "sid": 294872,
+   "name": "请吃红小豆吧！ 第三季",
+   "air": "2020-01-12",
+   "src": "exact"
+  },
+  "W2020-031": {
+   "poster": "https://static.myani.org/subjects/308028/cover/thumb",
+   "sid": 308028,
+   "name": "请吃红小豆吧！ 第四季",
+   "air": "2020-07-10",
+   "src": "exact"
+  },
+  "W2020-032": {
+   "poster": "https://static.myani.org/subjects/311978/cover/thumb",
+   "sid": 311978,
+   "name": "快把我哥带走4",
+   "air": "2020-08-05",
+   "src": "year"
+  },
+  "W2020-033": {
+   "poster": "https://static.myani.org/subjects/297259/cover/thumb",
+   "sid": 297259,
+   "name": "择天记 第五季",
+   "air": "2020-03-16",
+   "src": "season"
+  },
+  "W2020-034": {
+   "poster": "https://static.myani.org/subjects/306876/cover/thumb",
+   "sid": 306876,
+   "name": "全职法师 第四季",
+   "air": "2020-05-27",
+   "src": "exact"
+  },
+  "W2020-035": {
+   "poster": "https://static.myani.org/subjects/219141/cover/thumb",
+   "sid": 219141,
+   "name": "我为歌狂之旋律重启",
+   "air": "2020-10-02",
+   "src": "exact"
+  },
+  "W2020-036": {
+   "poster": "https://static.myani.org/subjects/269550/cover/thumb",
+   "sid": 269550,
+   "name": "我家大师兄是个反派",
+   "air": "2020-10-29",
+   "src": "exact"
+  },
+  "W2020-037": {
+   "poster": "https://static.myani.org/subjects/305744/cover/thumb",
+   "sid": 305744,
+   "name": "甜心格格 第五季",
+   "air": "2020-03-28",
+   "src": "exact"
+  },
+  "W2020-038": {
+   "poster": "https://static.myani.org/subjects/328079/cover/thumb",
+   "sid": 328079,
+   "name": "喜羊羊与灰太狼之奇趣外星客",
+   "air": "2020-01-10",
+   "src": "exact"
+  },
+  "W2020-039": {
+   "poster": "https://static.myani.org/subjects/328080/cover/thumb",
+   "sid": 328080,
+   "name": "喜羊羊与灰太狼之异国大营救",
+   "air": "2020-07-17",
+   "src": "exact"
+  },
+  "W2020-040": {
+   "poster": "https://static.myani.org/subjects/260736/cover/thumb",
+   "sid": 260736,
+   "name": "恋与制作人",
+   "air": "2020-07-15",
+   "src": "exact"
+  },
+  "W2020-041": {
+   "poster": "https://static.myani.org/subjects/291212/cover/thumb",
+   "sid": 291212,
+   "name": "麻辣女配",
+   "air": "2020-04-07",
+   "src": "exact"
+  },
+  "W2020-042": {
+   "poster": "https://static.myani.org/subjects/270749/cover/thumb",
+   "sid": 270749,
+   "name": "星辰变 第二季",
+   "air": "2020-05-03",
+   "src": "exact"
+  },
+  "W2020-043": {
+   "poster": "https://static.myani.org/subjects/286358/cover/thumb",
+   "sid": 286358,
+   "name": "镜·双城 风起篇",
+   "air": "2020-08-15",
+   "src": "exact"
+  },
+  "W2020-044": {
+   "poster": "https://static.myani.org/subjects/309600/cover/thumb",
+   "sid": 309600,
+   "name": "武动乾坤 第二季",
+   "air": "2020-07-12",
+   "src": "exact"
+  },
+  "W2020-045": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx115844-UFnSJplzMwRr.png",
+   "src": "old"
+  },
+  "W2020-046": {
+   "poster": "https://static.myani.org/subjects/299264/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/299264/cover/thumb",
+   "sid": 299264,
+   "name": "西行纪之再见悟空",
+   "air": "2020-05-04",
+   "src": "exact",
+   "manual": true
+  },
+  "W2020-047": {
+   "poster": "https://static.myani.org/subjects/304668/cover/thumb",
+   "sid": 304668,
+   "name": "大话之少年游",
+   "air": "2020-08-15",
+   "src": "exact"
+  },
+  "W2020-048": {
+   "poster": "https://static.myani.org/subjects/558706/cover/thumb",
+   "sid": 558706,
+   "name": "灵笼第一季精编版",
+   "air": "2025-05-16",
+   "src": "season"
+  },
+  "W2020-049": {
+   "poster": "https://static.myani.org/subjects/324495/cover/thumb",
+   "sid": 324495,
+   "name": "暗界神使",
+   "air": "2020-12-25",
+   "src": "exact"
+  },
+  "W2020-050": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx120194-3MYKN6HGzyP9.png",
+   "src": "old"
+  },
+  "W2020-051": {
+   "poster": "https://static.myani.org/subjects/312435/cover/thumb",
+   "sid": 312435,
+   "name": "雪鹰领主 第二季",
+   "air": "2020-12-31",
+   "src": "exact"
+  },
+  "W2020-052": {
+   "poster": "https://static.myani.org/subjects/269546/cover/thumb",
+   "sid": 269546,
+   "name": "元龙",
+   "air": "2020-07-11",
+   "src": "year"
+  },
+  "W2020-053": {
+   "poster": "https://static.myani.org/subjects/240741/cover/thumb",
+   "sid": 240741,
+   "name": "芯觉",
+   "air": "2020-10-13",
+   "src": "exact"
+  },
+  "W2020-054": {
+   "poster": "https://static.myani.org/subjects/294290/cover/thumb",
+   "sid": 294290,
+   "name": "我是大神仙",
+   "air": "2020-11-12",
+   "src": "year"
+  },
+  "W2020-055": {
+   "poster": "https://static.myani.org/subjects/304670/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/304670/cover/thumb",
+   "sid": 304670,
+   "name": "观海策之铁骑雄关",
+   "air": "2020-04-26",
+   "src": "exact",
+   "manual": true
+  },
+  "W2020-056": {
+   "poster": "https://static.myani.org/subjects/246001/cover/thumb",
+   "sid": 246001,
+   "name": "我的三体 章北海传",
+   "air": "2020-01-21",
+   "src": "exact"
+  },
+  "W2020-057": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx120268-4inBEwKEb0kV.png",
+   "src": "old"
+  },
+  "W2020-058": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx109940-0oF46AZ01CH6.png",
+   "src": "old"
+  },
+  "W2020-059": {
+   "poster": "https://static.myani.org/subjects/307088/cover/thumb",
+   "sid": 307088,
+   "name": "斗罗大陆 第四季 海神岛",
+   "air": "2020-11-21",
+   "src": "season"
+  },
+  "W2020-060": {
+   "poster": "https://static.myani.org/subjects/269552/cover/thumb",
+   "sid": 269552,
+   "name": "天宝伏妖录",
+   "air": "2020-07-05",
+   "src": "year"
+  },
+  "W2020-061": {
+   "poster": "https://static.myani.org/subjects/244239/cover/thumb",
+   "sid": 244239,
+   "name": "吞噬星空",
+   "air": "2020-11-29",
+   "src": "year"
+  },
+  "W2020-062": {
+   "poster": "https://static.myani.org/subjects/313936/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/313936/cover/thumb",
+   "sid": 313936,
+   "name": "剑网3·侠肝义胆沈剑心之长漂",
+   "air": "2020-10-24",
+   "src": "exact",
+   "manual": true
+  },
+  "W2020-063": {
+   "poster": "https://static.myani.org/subjects/297758/cover/thumb",
+   "sid": 297758,
+   "name": "有药",
+   "air": "2020-07-10",
+   "src": "year"
+  },
+  "W2020-064": {
+   "poster": "https://static.myani.org/subjects/269541/cover/thumb",
+   "sid": 269541,
+   "name": "时之歌 - 花与焰的狂想诗",
+   "air": "2020-07-16",
+   "src": "exact"
+  },
+  "W2020-065": {
+   "poster": "https://static.myani.org/subjects/307995/cover/thumb",
+   "sid": 307995,
+   "name": "风雨廊桥",
+   "air": "2020-06-15",
+   "src": "exact"
+  },
+  "W2021-001": {
+   "poster": "https://static.myani.org/subjects/289944/cover/thumb",
+   "sid": 289944,
+   "name": "魔道祖师 完结篇",
+   "air": "2021-08-07",
+   "src": "exact"
+  },
+  "W2021-002": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98976-OkSpjfO79OHN.jpg",
+   "src": "old"
+  },
+  "W2021-003": {
+   "poster": "https://static.myani.org/subjects/320218/cover/thumb",
+   "sid": 320218,
+   "name": "仙王的日常生活 第二季",
+   "air": "2021-10-30",
+   "src": "exact"
+  },
+  "W2021-004": {
+   "poster": "https://static.myani.org/subjects/320215/cover/thumb",
+   "sid": 320215,
+   "name": "百妖谱 第二季",
+   "air": "2021-07-18",
+   "src": "exact"
+  },
+  "W2021-005": {
+   "poster": "https://static.myani.org/subjects/320224/cover/thumb",
+   "sid": 320224,
+   "name": "时光代理人",
+   "air": "2021-04-30",
+   "src": "year"
+  },
+  "W2021-006": {
+   "poster": "https://static.myani.org/subjects/285777/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/285777/cover/thumb",
+   "sid": 285777,
+   "name": "盗墓笔记之秦岭神树",
+   "air": "2021-04-04",
+   "src": "exact",
+   "manual": true
+  },
+  "W2021-007": {
+   "poster": "https://static.myani.org/subjects/312310/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/312310/cover/thumb",
+   "sid": 312310,
+   "name": "一人之下4 出发！碧游村",
+   "air": "2021-09-24",
+   "src": "exact",
+   "manual": true
+  },
+  "W2021-008": {
+   "poster": "https://static.myani.org/subjects/312326/cover/thumb",
+   "sid": 312326,
+   "name": "水豚汤馆",
+   "air": "2021-01-06",
+   "src": "exact"
+  },
+  "W2021-009": {
+   "poster": "https://static.myani.org/subjects/306024/cover/thumb",
+   "sid": 306024,
+   "name": "识夜描银",
+   "air": "2021-09-29",
+   "src": "exact"
+  },
+  "W2021-010": {
+   "poster": "https://static.myani.org/subjects/223144/cover/thumb",
+   "sid": 223144,
+   "name": "幻游猎人",
+   "air": "2021-12-25",
+   "src": "exact"
+  },
+  "W2021-011": {
+   "poster": "https://static.myani.org/subjects/351122/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/351122/cover/thumb",
+   "sid": 351122,
+   "name": "邪王追妻之神女归来",
+   "air": "2021-09-29",
+   "src": "exact",
+   "manual": true
+  },
+  "W2021-012": {
+   "poster": "https://static.myani.org/subjects/291213/cover/thumb",
+   "sid": 291213,
+   "name": "大王饶命",
+   "air": "2021-12-03",
+   "src": "year"
+  },
+  "W2021-013": {
+   "poster": "https://static.myani.org/subjects/312352/cover/thumb",
+   "sid": 312352,
+   "name": "绝顶",
+   "air": "2021-02-06",
+   "src": "exact"
+  },
+  "W2021-014": {
+   "poster": "https://static.myani.org/subjects/320220/cover/thumb",
+   "sid": 320220,
+   "name": "斗神姬",
+   "air": "2021-10-11",
+   "src": "exact"
+  },
+  "W2021-015": {
+   "poster": "https://static.myani.org/subjects/487686/cover/thumb",
+   "sid": 487686,
+   "name": "山神与小枣",
+   "air": "2021-12-17",
+   "src": "exact"
+  },
+  "W2021-016": {
+   "poster": "https://static.myani.org/subjects/283093/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/283093/cover/thumb",
+   "sid": 283093,
+   "name": "万古仙穹 银月城篇",
+   "air": "2020-04-16",
+   "src": "exact",
+   "manual": true
+  },
+  "W2021-017": {
+   "poster": "https://static.myani.org/subjects/298525/cover/thumb",
+   "sid": 298525,
+   "name": "镇魂街 第二季",
+   "air": "2021-05-15",
+   "src": "exact"
+  },
+  "W2021-018": {
+   "poster": "https://static.myani.org/subjects/345791/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345791/cover/thumb",
+   "sid": 345791,
+   "name": "颜王",
+   "air": "2021-09-19",
+   "src": "exact",
+   "manual": true
+  },
+  "W2021-019": {
+   "poster": "https://static.myani.org/subjects/329160/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/329160/cover/thumb",
+   "sid": 329160,
+   "name": "伍六七之玄武国篇 下篇",
+   "air": "2021-04-07",
+   "src": "exact",
+   "manual": true
+  },
+  "W2021-020": {
+   "poster": "https://static.myani.org/subjects/294880/cover/thumb",
+   "sid": 294880,
+   "name": "罗小黑战记 众生之门篇",
+   "air": "2021-04-24",
+   "src": "exact"
+  },
+  "W2021-021": {
+   "poster": "https://static.myani.org/subjects/227897/cover/thumb",
+   "sid": 227897,
+   "name": "黑白无双 第三季",
+   "air": "2021-07-19",
+   "src": "exact"
+  },
+  "W2021-022": {
+   "poster": "https://static.myani.org/subjects/352153/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/352153/cover/thumb",
+   "sid": 352153,
+   "name": "萌妻食神之再结良缘",
+   "air": "2021-10-09",
+   "src": "exact",
+   "manual": true
+  },
+  "W2021-023": {
+   "poster": "https://static.myani.org/subjects/320222/cover/thumb",
+   "sid": 320222,
+   "name": "李林克的小馆儿",
+   "air": "2021-04-27",
+   "src": "year"
+  },
+  "W2021-024": {
+   "poster": "https://static.myani.org/subjects/294873/cover/thumb",
+   "sid": 294873,
+   "name": "猫之茗",
+   "air": "2021-10-26",
+   "src": "year"
+  },
+  "W2021-025": {
+   "poster": "https://static.myani.org/subjects/340277/cover/thumb",
+   "sid": 340277,
+   "name": "灵云代码",
+   "air": "2021-07-20",
+   "src": "exact"
+  },
+  "W2021-026": {
+   "poster": "https://static.myani.org/subjects/320230/cover/thumb",
+   "sid": 320230,
+   "name": "咸鱼哥",
+   "air": "2021-07-29",
+   "src": "year"
+  },
+  "W2021-027": {
+   "poster": "https://static.myani.org/subjects/294875/cover/thumb",
+   "sid": 294875,
+   "name": "我真的没用咩？",
+   "air": "2021-04-19",
+   "src": "exact"
+  },
+  "W2021-028": {
+   "poster": "https://static.myani.org/subjects/212333/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/212333/cover/thumb",
+   "sid": 212333,
+   "name": "风灵玉秀",
+   "air": "2017-04-01",
+   "src": "exact",
+   "manual": true
+  },
+  "W2021-029": {
+   "poster": "https://static.myani.org/subjects/309838/cover/thumb",
+   "sid": 309838,
+   "name": "全职法师 第五季",
+   "air": "2021-07-28",
+   "src": "exact"
+  },
+  "W2021-030": {
+   "poster": "https://static.myani.org/subjects/312646/cover/thumb",
+   "sid": 312646,
+   "name": "只好背叛地球了",
+   "air": "2021-06-29",
+   "src": "exact"
+  },
+  "W2021-031": {
+   "poster": "https://static.myani.org/subjects/320232/cover/thumb",
+   "sid": 320232,
+   "name": "爸妈来自二次元",
+   "air": "2021-10-10",
+   "src": "exact"
+  },
+  "W2021-032": {
+   "poster": "https://static.myani.org/subjects/294869/cover/thumb",
+   "sid": 294869,
+   "name": "秘宝之国",
+   "air": "2021-04-16",
+   "src": "exact"
+  },
+  "W2021-033": {
+   "poster": "https://static.myani.org/subjects/343244/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/343244/cover/thumb",
+   "sid": 343244,
+   "name": "喜羊羊与灰太狼之决战次时代",
+   "air": "2021-07-09",
+   "src": "exact",
+   "manual": true
+  },
+  "W2021-034": {
+   "poster": "https://static.myani.org/subjects/327568/cover/thumb",
+   "sid": 327568,
+   "name": "喜羊羊与灰太狼之筐出胜利",
+   "air": "2021-01-22",
+   "src": "exact"
+  },
+  "W2021-035": {
+   "poster": "https://static.myani.org/subjects/282736/cover/thumb",
+   "sid": 282736,
+   "name": "魁拔之殊途",
+   "air": "2021-01-17",
+   "src": "exact"
+  },
+  "W2021-036": {
+   "poster": "https://static.myani.org/subjects/286353/cover/thumb",
+   "sid": 286353,
+   "name": "蜀山奇仙录",
+   "air": "2021-12-08",
+   "src": "exact"
+  },
+  "W2021-037": {
+   "poster": "https://static.myani.org/subjects/307982/cover/thumb",
+   "sid": 307982,
+   "name": "星辰变 第三季",
+   "air": "2021-09-05",
+   "src": "exact"
+  },
+  "W2021-038": {
+   "poster": "https://static.myani.org/subjects/345892/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345892/cover/thumb",
+   "sid": 345892,
+   "name": "镜·双城",
+   "air": "2021-11-15",
+   "src": "exact",
+   "manual": true
+  },
+  "W2021-039": {
+   "poster": "https://static.myani.org/subjects/244224/cover/thumb",
+   "sid": 244224,
+   "name": "完美世界",
+   "air": "2021-04-23",
+   "src": "year"
+  },
+  "W2021-040": {
+   "poster": "https://static.myani.org/subjects/244224/cover/thumb",
+   "sid": 244224,
+   "name": "完美世界",
+   "air": "2021-04-23",
+   "src": "year"
+  },
+  "W2021-041": {
+   "poster": "https://static.myani.org/subjects/305670/cover/thumb",
+   "sid": 305670,
+   "name": "定海浮生录",
+   "air": "2021-07-15",
+   "src": "exact"
+  },
+  "W2021-042": {
+   "poster": "https://static.myani.org/subjects/291650/cover/thumb",
+   "sid": 291650,
+   "name": "斗破苍穹 第四季",
+   "air": "2021-03-28",
+   "src": "exact"
+  },
+  "W2021-043": {
+   "poster": "https://static.myani.org/subjects/343187/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/343187/cover/thumb",
+   "sid": 343187,
+   "name": "斗破苍穹 特别篇3 三年之约",
+   "air": "2021-10-31",
+   "src": "exact",
+   "manual": true
+  },
+  "W2021-044": {
+   "poster": "https://static.myani.org/subjects/244231/cover/thumb",
+   "sid": 244231,
+   "name": "山河剑心",
+   "air": "2021-02-08",
+   "src": "exact"
+  },
+  "W2021-045": {
+   "poster": "https://static.myani.org/subjects/406306/cover/thumb",
+   "sid": 406306,
+   "name": "凡人修仙传 新年番",
+   "air": "2023-11-25",
+   "src": "season"
+  },
+  "W2021-046": {
+   "poster": "https://static.myani.org/subjects/286339/cover/thumb",
+   "sid": 286339,
+   "name": "眷思量",
+   "air": "2021-06-14",
+   "src": "year"
+  },
+  "W2021-047": {
+   "poster": "https://static.myani.org/subjects/306019/cover/thumb",
+   "sid": 306019,
+   "name": "紫川",
+   "air": "2021-12-21",
+   "src": "year"
+  },
+  "W2021-048": {
+   "poster": "https://static.myani.org/subjects/307288/cover/thumb",
+   "sid": 307288,
+   "name": "长剑风云",
+   "air": "2021-01-22",
+   "src": "year"
+  },
+  "W2021-049": {
+   "poster": "https://static.myani.org/subjects/343184/cover/thumb",
+   "sid": 343184,
+   "name": "雪鹰领主 第三季",
+   "air": "2021-12-27",
+   "src": "exact"
+  },
+  "W2021-050": {
+   "poster": "https://static.myani.org/subjects/294868/cover/thumb",
+   "sid": 294868,
+   "name": "红荒",
+   "air": "2021-07-13",
+   "src": "exact"
+  },
+  "W2021-051": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx108715-WCVubN6tz31H.jpg",
+   "src": "old"
+  },
+  "W2021-052": {
+   "poster": "https://static.myani.org/subjects/320219/cover/thumb",
+   "sid": 320219,
+   "name": "元龙 第二季",
+   "air": "2021-07-03",
+   "src": "exact"
+  },
+  "W2021-053": {
+   "poster": "https://static.myani.org/subjects/329227/cover/thumb",
+   "sid": 329227,
+   "name": "我是大神仙 第二季",
+   "air": "2021-02-25",
+   "src": "exact"
+  },
+  "W2021-054": {
+   "poster": "https://static.myani.org/subjects/244238/cover/thumb",
+   "sid": 244238,
+   "name": "游侠战纪",
+   "air": "2021-07-27",
+   "src": "exact"
+  },
+  "W2021-055": {
+   "poster": "https://static.myani.org/subjects/340018/cover/thumb",
+   "sid": 340018,
+   "name": "春秋封神",
+   "air": "2021-07-08",
+   "src": "exact"
+  },
+  "W2021-056": {
+   "poster": "https://static.myani.org/subjects/269538/cover/thumb",
+   "sid": 269538,
+   "name": "残次品·放逐星空",
+   "air": "2021-07-30",
+   "src": "exact"
+  },
+  "W2021-057": {
+   "poster": "https://static.myani.org/subjects/364862/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/364862/cover/thumb",
+   "sid": 364862,
+   "name": "星学院之明日传说",
+   "air": "2021-10-01",
+   "src": "exact",
+   "manual": true
+  },
+  "W2021-058": {
+   "poster": "https://static.myani.org/subjects/313937/cover/thumb",
+   "sid": 313937,
+   "name": "画江湖之不良人 第四季",
+   "air": "2021-04-29",
+   "src": "exact"
+  },
+  "W2021-059": {
+   "poster": "https://static.myani.org/subjects/340526/cover/thumb",
+   "sid": 340526,
+   "name": "画江湖之换世门生 第二季",
+   "air": "2021-05-12",
+   "src": "exact"
+  },
+  "W2021-060": {
+   "poster": "https://static.myani.org/subjects/316170/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/316170/cover/thumb",
+   "sid": 316170,
+   "name": "武庚纪 第四季 上篇",
+   "air": "2021-07-22",
+   "src": "exact",
+   "manual": true
+  },
+  "W2021-061": {
+   "poster": "https://static.myani.org/subjects/356976/cover/thumb",
+   "sid": 356976,
+   "name": "斗罗大陆 第五季",
+   "air": "2021-11-20",
+   "src": "exact"
+  },
+  "W2021-062": {
+   "poster": "https://static.myani.org/subjects/320217/cover/thumb",
+   "sid": 320217,
+   "name": "天宝伏妖录 第二季",
+   "air": "2021-04-25",
+   "src": "exact"
+  },
+  "W2021-063": {
+   "poster": "https://static.myani.org/subjects/336340/cover/thumb",
+   "sid": 336340,
+   "name": "吞噬星空 第二季",
+   "air": "2021-12-29",
+   "src": "exact"
+  },
+  "W2021-064": {
+   "poster": "https://static.myani.org/subjects/294865/cover/thumb",
+   "sid": 294865,
+   "name": "九九八十一",
+   "air": "2021-07-31",
+   "src": "exact"
+  },
+  "W2021-065": {
+   "poster": "https://static.myani.org/subjects/363810/cover/thumb",
+   "sid": 363810,
+   "name": "斗魂卫之玄月奇缘 V",
+   "air": "2021-12-28",
+   "src": "year"
+  },
+  "W2021-066": {
+   "poster": "https://static.myani.org/subjects/361425/cover/thumb",
+   "sid": 361425,
+   "name": "冰火魔厨",
+   "air": "2021-12-11",
+   "src": "year"
+  },
+  "W2021-067": {
+   "poster": "https://static.myani.org/subjects/311708/cover/thumb",
+   "sid": 311708,
+   "name": "搜玄录之宸灵纪",
+   "air": "2021-07-06",
+   "src": "exact"
+  },
+  "W2021-068": {
+   "poster": "https://static.myani.org/subjects/332402/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/332402/cover/thumb",
+   "sid": 332402,
+   "name": "太乙仙魔录之地煞万象",
+   "air": "2021-05-16",
+   "src": "exact",
+   "manual": true
+  },
+  "W2021-069": {
+   "poster": "https://static.myani.org/subjects/364864/cover/thumb",
+   "sid": 364864,
+   "name": "时间囚徒",
+   "air": "2021-10-03",
+   "src": "exact"
+  },
+  "W2021-070": {
+   "poster": "https://static.myani.org/subjects/312254/cover/thumb",
+   "sid": 312254,
+   "name": "猫灵相册",
+   "air": "2021-07-23",
+   "src": "exact"
+  },
+  "W2021-071": {
+   "poster": "https://static.myani.org/subjects/294864/cover/thumb",
+   "sid": 294864,
+   "name": "两不疑",
+   "air": "2021-04-21",
+   "src": "year"
+  },
+  "W2021-072": {
+   "poster": "https://static.myani.org/subjects/328514/cover/thumb",
+   "sid": 328514,
+   "name": "枕刀歌",
+   "air": "2021-02-05",
+   "src": "year"
+  },
+  "W2021-073": {
+   "poster": "https://static.myani.org/subjects/364861/cover/thumb",
+   "sid": 364861,
+   "name": "打火机与公主裙",
+   "air": "2021-08-08",
+   "src": "exact"
+  },
+  "W2021-074": {
+   "poster": "https://static.myani.org/subjects/320237/cover/thumb",
+   "sid": 320237,
+   "name": "烈火浇愁",
+   "air": "2021-10-07",
+   "src": "exact"
+  },
+  "W2021-075": {
+   "poster": "https://static.myani.org/subjects/312722/cover/thumb",
+   "sid": 312722,
+   "name": "还击45秒",
+   "air": "2021-03-25",
+   "src": "exact"
+  },
+  "W2022-001": {
+   "poster": "https://static.myani.org/subjects/343136/cover/thumb",
+   "sid": 343136,
+   "name": "一念永恒 第二季",
+   "air": "2022-07-20",
+   "src": "exact"
+  },
+  "W2022-002": {
+   "poster": "https://static.myani.org/subjects/320236/cover/thumb",
+   "sid": 320236,
+   "name": "时空之隙",
+   "air": "2022-04-15",
+   "src": "exact"
+  },
+  "W2022-003": {
+   "poster": "https://static.myani.org/subjects/390888/cover/thumb",
+   "sid": 390888,
+   "name": "苍兰诀",
+   "air": "2022-07-15",
+   "src": "year"
+  },
+  "W2022-004": {
+   "poster": "https://static.myani.org/subjects/312297/cover/thumb",
+   "sid": 312297,
+   "name": "龙族",
+   "air": "2022-08-19",
+   "src": "year"
+  },
+  "W2022-005": {
+   "poster": "https://static.myani.org/subjects/358742/cover/thumb",
+   "sid": 358742,
+   "name": "仙王的日常生活 第三季",
+   "air": "2022-10-02",
+   "src": "exact"
+  },
+  "W2022-006": {
+   "poster": "https://static.myani.org/subjects/350795/cover/thumb",
+   "sid": 350795,
+   "name": "百妖谱·京师篇",
+   "air": "2022-07-25",
+   "src": "year"
+  },
+  "W2022-007": {
+   "poster": "https://static.myani.org/subjects/358724/cover/thumb",
+   "sid": 358724,
+   "name": "食草老龙被冠以恶龙之名",
+   "air": "2022-07-30",
+   "src": "year"
+  },
+  "W2022-008": {
+   "poster": "https://static.myani.org/subjects/360773/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/360773/cover/thumb",
+   "sid": 360773,
+   "name": "一人之下5 决战！碧游村",
+   "air": "2022-12-09",
+   "src": "exact",
+   "manual": true
+  },
+  "W2022-009": {
+   "poster": "https://static.myani.org/subjects/345868/cover/thumb",
+   "sid": 345868,
+   "name": "开局一座山",
+   "air": "2022-04-15",
+   "src": "year"
+  },
+  "W2022-010": {
+   "poster": "https://static.myani.org/subjects/390890/cover/thumb",
+   "sid": 390890,
+   "name": "石少侠感觉好孤单",
+   "air": "2022-07-25",
+   "src": "exact"
+  },
+  "W2022-011": {
+   "poster": "https://static.myani.org/subjects/268449/cover/thumb",
+   "sid": 268449,
+   "name": "最后的召唤师",
+   "air": "2022-04-26",
+   "src": "exact"
+  },
+  "W2022-012": {
+   "poster": "https://static.myani.org/subjects/326151/cover/thumb",
+   "sid": 326151,
+   "name": "汉化日记 第三季",
+   "air": "2022-07-31",
+   "src": "exact"
+  },
+  "W2022-013": {
+   "poster": "https://static.myani.org/subjects/312537/cover/thumb",
+   "sid": 312537,
+   "name": "大理寺日志 贰",
+   "air": "2022-11-26",
+   "src": "year"
+  },
+  "W2022-014": {
+   "poster": "https://static.myani.org/subjects/393947/cover/thumb",
+   "sid": 393947,
+   "name": "非人哉 第二季",
+   "air": "2022-08-10",
+   "src": "exact"
+  },
+  "W2022-015": {
+   "poster": "https://static.myani.org/subjects/345809/cover/thumb",
+   "sid": 345809,
+   "name": "万圣街 第三季",
+   "air": "2022-01-26",
+   "src": "exact"
+  },
+  "W2022-016": {
+   "poster": "https://static.myani.org/subjects/312315/cover/thumb",
+   "sid": 312315,
+   "name": "婚后日常",
+   "air": "2022-07-31",
+   "src": "exact"
+  },
+  "W2022-017": {
+   "poster": "https://static.myani.org/subjects/358735/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/358735/cover/thumb",
+   "sid": 358735,
+   "name": "萌妻食神之欢喜追婚",
+   "air": "2022-07-05",
+   "src": "exact",
+   "manual": true
+  },
+  "W2022-018": {
+   "poster": "https://static.myani.org/subjects/358753/cover/thumb",
+   "sid": 358753,
+   "name": "小魔头暴露啦！",
+   "air": "2022-01-15",
+   "src": "exact"
+  },
+  "W2022-019": {
+   "poster": "https://static.myani.org/subjects/437937/cover/thumb",
+   "sid": 437937,
+   "name": "猫之茗 番外",
+   "air": "2022-02-09",
+   "src": "exact"
+  },
+  "W2022-020": {
+   "poster": "https://static.myani.org/subjects/320239/cover/thumb",
+   "sid": 320239,
+   "name": "血与心",
+   "air": "2022-11-02",
+   "src": "exact"
+  },
+  "W2022-021": {
+   "poster": "https://static.myani.org/subjects/358692/cover/thumb",
+   "sid": 358692,
+   "name": "靠你啦！战神系统",
+   "air": "2022-07-27",
+   "src": "exact"
+  },
+  "W2022-022": {
+   "poster": "https://static.myani.org/subjects/373904/cover/thumb",
+   "sid": 373904,
+   "name": "是王者啊？",
+   "air": "2022-03-18",
+   "src": "year"
+  },
+  "W2022-023": {
+   "poster": "https://static.myani.org/subjects/345889/cover/thumb",
+   "sid": 345889,
+   "name": "左手上篮",
+   "air": "2023-02-02",
+   "src": "exact"
+  },
+  "W2022-024": {
+   "poster": "https://static.myani.org/subjects/378091/cover/thumb",
+   "sid": 378091,
+   "name": "请吃红小豆吧！第0.5季",
+   "air": "2022-05-05",
+   "src": "exact"
+  },
+  "W2022-025": {
+   "poster": "https://static.myani.org/subjects/358739/cover/thumb",
+   "sid": 358739,
+   "name": "花开张美丽",
+   "air": "2022-01-10",
+   "src": "exact"
+  },
+  "W2022-026": {
+   "poster": "https://static.myani.org/subjects/345805/cover/thumb",
+   "sid": 345805,
+   "name": "快把我哥带走5",
+   "air": "2022-06-29",
+   "src": "year"
+  },
+  "W2022-027": {
+   "poster": "https://static.myani.org/subjects/358581/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/358581/cover/thumb",
+   "sid": 358581,
+   "name": "炼气练了3000年",
+   "air": "2022-10-07",
+   "src": "exact",
+   "manual": true
+  },
+  "W2022-028": {
+   "poster": "https://static.myani.org/subjects/225880/cover/thumb",
+   "sid": 225880,
+   "name": "爱在西元前",
+   "air": "2019-07-13",
+   "src": "exact"
+  },
+  "W2022-029": {
+   "poster": "https://static.myani.org/subjects/363399/cover/thumb",
+   "sid": 363399,
+   "name": "猫先动的手！",
+   "air": "2022-01-19",
+   "src": "exact"
+  },
+  "W2022-030": {
+   "poster": "https://static.myani.org/subjects/384723/cover/thumb",
+   "sid": 384723,
+   "name": "喜羊羊与灰太狼之奇妙大营救",
+   "air": "2022-07-15",
+   "src": "exact"
+  },
+  "W2022-031": {
+   "poster": "https://static.myani.org/subjects/312302/cover/thumb",
+   "sid": 312302,
+   "name": "甜美的咬痕",
+   "air": "2022-09-01",
+   "src": "exact"
+  },
+  "W2022-032": {
+   "poster": "https://static.myani.org/subjects/345808/cover/thumb",
+   "sid": 345808,
+   "name": "星辰变 第四季",
+   "air": "2022-01-23",
+   "src": "exact"
+  },
+  "W2022-033": {
+   "poster": "https://static.myani.org/subjects/379023/cover/thumb",
+   "sid": 379023,
+   "name": "星辰变 第五季",
+   "air": "2022-12-26",
+   "src": "exact"
+  },
+  "W2022-034": {
+   "poster": "https://static.myani.org/subjects/403251/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/403251/cover/thumb",
+   "sid": 403251,
+   "name": "完美世界 第三季",
+   "air": "2022-10-07",
+   "src": "exact",
+   "manual": true
+  },
+  "W2022-035": {
+   "poster": "https://static.myani.org/subjects/386102/cover/thumb",
+   "sid": 386102,
+   "name": "三寸人间",
+   "air": "2022-08-11",
+   "src": "exact"
+  },
+  "W2022-036": {
+   "poster": "https://static.myani.org/subjects/345784/cover/thumb",
+   "sid": 345784,
+   "name": "斗破苍穹 缘起",
+   "air": "2022-07-17",
+   "src": "exact"
+  },
+  "W2022-037": {
+   "poster": "https://static.myani.org/subjects/345781/cover/thumb",
+   "sid": 345781,
+   "name": "斗破苍穹 年番",
+   "air": "2022-07-31",
+   "src": "season"
+  },
+  "W2022-038": {
+   "poster": "https://static.myani.org/subjects/366897/cover/thumb",
+   "sid": 366897,
+   "name": "神印王座",
+   "air": "2022-04-28",
+   "src": "exact"
+  },
+  "W2022-039": {
+   "poster": "https://static.myani.org/subjects/312298/cover/thumb",
+   "sid": 312298,
+   "name": "诛仙",
+   "air": "2022-08-02",
+   "src": "year"
+  },
+  "W2022-040": {
+   "poster": "https://static.myani.org/subjects/399282/cover/thumb",
+   "sid": 399282,
+   "name": "百炼成神",
+   "air": "2022-11-04",
+   "src": "year"
+  },
+  "W2022-041": {
+   "poster": "https://static.myani.org/subjects/320221/cover/thumb",
+   "sid": 320221,
+   "name": "黑门",
+   "air": "2022-07-29",
+   "src": "exact"
+  },
+  "W2022-042": {
+   "poster": "https://static.myani.org/subjects/320240/cover/thumb",
+   "sid": 320240,
+   "name": "银河之心",
+   "air": "2022-10-25",
+   "src": "exact"
+  },
+  "W2022-043": {
+   "poster": "https://static.myani.org/subjects/395462/cover/thumb",
+   "sid": 395462,
+   "name": "赤焰锦衣卫",
+   "air": "2022-12-31",
+   "src": "exact"
+  },
+  "W2022-044": {
+   "poster": "https://static.myani.org/subjects/345807/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345807/cover/thumb",
+   "sid": 345807,
+   "name": "西行纪之重生篇",
+   "air": "2022-06-01",
+   "src": "exact",
+   "manual": true
+  },
+  "W2022-045": {
+   "poster": "https://static.myani.org/subjects/345815/cover/thumb",
+   "sid": 345815,
+   "name": "绝代双骄",
+   "air": "2022-10-03",
+   "src": "exact"
+  },
+  "W2022-046": {
+   "poster": "https://static.myani.org/subjects/312437/cover/thumb",
+   "sid": 312437,
+   "name": "武动乾坤 第三季",
+   "air": "2022-05-01",
+   "src": "exact"
+  },
+  "W2022-047": {
+   "poster": "https://static.myani.org/subjects/345795/cover/thumb",
+   "sid": 345795,
+   "name": "星域四万年",
+   "air": "2022-10-04",
+   "src": "exact"
+  },
+  "W2022-048": {
+   "poster": "https://static.myani.org/subjects/358560/cover/thumb",
+   "sid": 358560,
+   "name": "无限世界",
+   "air": "2022-11-25",
+   "src": "exact"
+  },
+  "W2022-049": {
+   "poster": "https://static.myani.org/subjects/320241/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/320241/cover/thumb",
+   "sid": 320241,
+   "name": "永生",
+   "air": "2022-01-29",
+   "src": "exact",
+   "manual": true
+  },
+  "W2022-050": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx141900-lIW5lxMU2msa.png",
+   "src": "old"
+  },
+  "W2022-051": {
+   "poster": "https://static.myani.org/subjects/285437/cover/thumb",
+   "sid": 285437,
+   "name": "三体",
+   "air": "2022-12-10",
+   "src": "exact"
+  },
+  "W2022-052": {
+   "poster": "https://static.myani.org/subjects/358638/cover/thumb",
+   "sid": 358638,
+   "name": "龙蛇演义",
+   "air": "2022-01-28",
+   "src": "exact"
+  },
+  "W2022-053": {
+   "poster": "https://static.myani.org/subjects/312370/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/312370/cover/thumb",
+   "sid": 312370,
+   "name": "雄兵连3雷霆万钧",
+   "air": "2022-05-29",
+   "src": "exact",
+   "manual": true
+  },
+  "W2022-054": {
+   "poster": "https://static.myani.org/subjects/309092/cover/thumb",
+   "sid": 309092,
+   "name": "凹凸世界 第四季",
+   "air": "2022-04-29",
+   "src": "exact"
+  },
+  "W2022-055": {
+   "poster": "https://static.myani.org/subjects/320238/cover/thumb",
+   "sid": 320238,
+   "name": "你真是个天才",
+   "air": "2022-04-23",
+   "src": "exact"
+  },
+  "W2022-056": {
+   "poster": "https://static.myani.org/subjects/358648/cover/thumb",
+   "sid": 358648,
+   "name": "元龙 第三季",
+   "air": "2022-11-24",
+   "src": "exact"
+  },
+  "W2022-057": {
+   "poster": "https://static.myani.org/subjects/391849/cover/thumb",
+   "sid": 391849,
+   "name": "神澜奇域无双珠",
+   "air": "2022-07-23",
+   "src": "exact"
+  },
+  "W2022-058": {
+   "poster": "https://static.myani.org/subjects/380466/cover/thumb",
+   "sid": 380466,
+   "name": "少年白马醉春风 上部",
+   "air": "2022-07-27",
+   "src": "year"
+  },
+  "W2022-059": {
+   "poster": "https://static.myani.org/subjects/358556/cover/thumb",
+   "sid": 358556,
+   "name": "长夜开拓者",
+   "air": "2022-10-06",
+   "src": "exact"
+  },
+  "W2022-060": {
+   "poster": "https://static.myani.org/subjects/358571/cover/thumb",
+   "sid": 358571,
+   "name": "君有云",
+   "air": "2022-04-21",
+   "src": "year"
+  },
+  "W2022-061": {
+   "poster": "https://static.myani.org/subjects/358754/cover/thumb",
+   "sid": 358754,
+   "name": "谎颜",
+   "air": "2022-04-28",
+   "src": "exact"
+  },
+  "W2022-062": {
+   "poster": "https://static.myani.org/subjects/343183/cover/thumb",
+   "sid": 343183,
+   "name": "画江湖之不良人 第五季",
+   "air": "2022-01-20",
+   "src": "exact"
+  },
+  "W2022-063": {
+   "poster": "https://static.myani.org/subjects/379513/cover/thumb",
+   "sid": 379513,
+   "name": "神墓",
+   "air": "2022-07-21",
+   "src": "year"
+  },
+  "W2022-064": {
+   "poster": "https://static.myani.org/subjects/407787/cover/thumb",
+   "sid": 407787,
+   "name": "斗罗大陆 第六季",
+   "air": "2022-11-19",
+   "src": "exact"
+  },
+  "W2022-065": {
+   "poster": "https://static.myani.org/subjects/583978/cover/thumb",
+   "sid": 583978,
+   "name": "吞噬星空 第三季",
+   "air": "2022-09-14",
+   "src": "exact"
+  },
+  "W2022-066": {
+   "poster": "https://static.myani.org/subjects/367117/cover/thumb",
+   "sid": 367117,
+   "name": "诸天纪",
+   "air": "2022-01-28",
+   "src": "exact"
+  },
+  "W2022-067": {
+   "poster": "https://static.myani.org/subjects/390894/cover/thumb",
+   "sid": 390894,
+   "name": "万古剑神",
+   "air": "2022-09-30",
+   "src": "exact"
+  },
+  "W2022-068": {
+   "poster": "https://static.myani.org/subjects/345834/cover/thumb",
+   "sid": 345834,
+   "name": "力拔山河兮子唐",
+   "air": "2022-08-29",
+   "src": "exact"
+  },
+  "W2022-069": {
+   "poster": "https://static.myani.org/subjects/389545/cover/thumb",
+   "sid": 389545,
+   "name": "思无邪",
+   "air": "2022-07-09",
+   "src": "exact"
+  },
+  "W2022-070": {
+   "poster": "https://static.myani.org/subjects/378475/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/378475/cover/thumb",
+   "sid": 378475,
+   "name": "时间囚徒 第二季",
+   "air": "2022-04-27",
+   "src": "exact",
+   "manual": true
+  },
+  "W2022-071": {
+   "poster": "https://static.myani.org/subjects/312311/cover/thumb",
+   "sid": 312311,
+   "name": "幻梦山海谣",
+   "air": "2022-07-04",
+   "src": "exact"
+  },
+  "W2022-072": {
+   "poster": "https://static.myani.org/subjects/305660/cover/thumb",
+   "sid": 305660,
+   "name": "千从狩",
+   "air": "2022-01-20",
+   "src": "exact"
+  },
+  "W2022-073": {
+   "poster": "https://static.myani.org/subjects/358689/cover/thumb",
+   "sid": 358689,
+   "name": "两不疑 第二季",
+   "air": "2022-10-26",
+   "src": "exact"
+  },
+  "W2022-074": {
+   "poster": "https://static.myani.org/subjects/333381/cover/thumb",
+   "sid": 333381,
+   "name": "枕刀歌之尘世行",
+   "air": "2022-02-01",
+   "src": "exact"
+  },
+  "W2022-075": {
+   "poster": "https://static.myani.org/subjects/358728/cover/thumb",
+   "sid": 358728,
+   "name": "暂停！让我查攻略",
+   "air": "2022-05-21",
+   "src": "exact"
+  },
+  "W2022-076": {
+   "poster": "https://static.myani.org/subjects/320223/cover/thumb",
+   "sid": 320223,
+   "name": "上海故事",
+   "air": "2022-07-10",
+   "src": "exact"
+  },
+  "W2022-077": {
+   "poster": "https://static.myani.org/subjects/313935/cover/thumb",
+   "sid": 313935,
+   "name": "剑网3·侠肝义胆沈剑心 第三季（上卷）",
+   "air": "2022-07-08",
+   "src": "season"
+  },
+  "W2022-078": {
+   "poster": "https://static.myani.org/subjects/345832/cover/thumb",
+   "sid": 345832,
+   "name": "魔游纪",
+   "air": "2022-09-27",
+   "src": "exact"
+  },
+  "W2022-079": {
+   "poster": "https://static.myani.org/subjects/358567/cover/thumb",
+   "sid": 358567,
+   "name": "山海绝伦",
+   "air": "2022-08-23",
+   "src": "exact"
+  },
+  "W2022-080": {
+   "poster": "https://static.myani.org/subjects/358573/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/358573/cover/thumb",
+   "sid": 358573,
+   "name": "胶囊计划",
+   "air": "2022-09-16",
+   "src": "exact",
+   "manual": true
+  },
+  "W2023-001": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98976-OkSpjfO79OHN.jpg",
+   "src": "old"
+  },
+  "W2023-002": {
+   "poster": "https://static.myani.org/subjects/405273/cover/thumb",
+   "sid": 405273,
+   "name": "四格勇者",
+   "air": "2023-07-17",
+   "src": "exact"
+  },
+  "W2023-003": {
+   "poster": "https://static.myani.org/subjects/341311/cover/thumb",
+   "sid": 341311,
+   "name": "时光代理人 第二季",
+   "air": "2023-07-14",
+   "src": "exact"
+  },
+  "W2023-004": {
+   "poster": "https://static.myani.org/subjects/406472/cover/thumb",
+   "sid": 406472,
+   "name": "爱上她的理由",
+   "air": "2023-04-20",
+   "src": "exact"
+  },
+  "W2023-005": {
+   "poster": "https://static.myani.org/subjects/289102/cover/thumb",
+   "sid": 289102,
+   "name": "天官赐福 第二季",
+   "air": "2023-10-18",
+   "src": "exact"
+  },
+  "W2023-006": {
+   "poster": "https://static.myani.org/subjects/395250/cover/thumb",
+   "sid": 395250,
+   "name": "王者大师兄",
+   "air": "2023-09-30",
+   "src": "exact"
+  },
+  "W2023-007": {
+   "poster": "https://static.myani.org/subjects/311673/cover/thumb",
+   "sid": 311673,
+   "name": "镖人",
+   "air": "2023-06-01",
+   "src": "exact"
+  },
+  "W2023-008": {
+   "poster": "https://static.myani.org/subjects/368985/cover/thumb",
+   "sid": 368985,
+   "name": "大王饶命 第二季",
+   "air": "2023-12-30",
+   "src": "exact"
+  },
+  "W2023-009": {
+   "poster": "https://static.myani.org/subjects/400428/cover/thumb",
+   "sid": 400428,
+   "name": "戍天伏魔录",
+   "air": "2023-05-26",
+   "src": "exact"
+  },
+  "W2023-010": {
+   "poster": "https://static.myani.org/subjects/405227/cover/thumb",
+   "sid": 405227,
+   "name": "小绿和小蓝 第二季 魔王篇",
+   "air": "2023-07-12",
+   "src": "season"
+  },
+  "W2023-011": {
+   "poster": "https://static.myani.org/subjects/451461/cover/thumb",
+   "sid": 451461,
+   "name": "小绿和小蓝 第三季",
+   "air": "2023-09-27",
+   "src": "exact"
+  },
+  "W2023-012": {
+   "poster": "https://static.myani.org/subjects/455262/cover/thumb",
+   "sid": 455262,
+   "name": "小绿和小蓝 第四季 魔法篇",
+   "air": "2023-12-20",
+   "src": "season"
+  },
+  "W2023-013": {
+   "poster": "https://static.myani.org/subjects/308731/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/308731/cover/thumb",
+   "sid": 308731,
+   "name": "今天开始闪耀登场",
+   "air": "2023-03-30",
+   "src": "exact",
+   "manual": true
+  },
+  "W2023-014": {
+   "poster": "https://static.myani.org/subjects/405210/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405210/cover/thumb",
+   "sid": 405210,
+   "name": "镇魂街 风花雪月篇",
+   "air": "2023-07-29",
+   "src": "exact",
+   "manual": true
+  },
+  "W2023-015": {
+   "poster": "https://static.myani.org/subjects/405219/cover/thumb",
+   "sid": 405219,
+   "name": "七侯笔录",
+   "air": "2023-10-28",
+   "src": "exact"
+  },
+  "W2023-016": {
+   "poster": "https://static.myani.org/subjects/432937/cover/thumb",
+   "sid": 432937,
+   "name": "雪王驾到",
+   "air": "2023-08-25",
+   "src": "exact"
+  },
+  "W2023-017": {
+   "poster": "https://static.myani.org/subjects/403430/cover/thumb",
+   "sid": 403430,
+   "name": "伍六七之暗影宿命",
+   "air": "2023-01-18",
+   "src": "exact"
+  },
+  "W2023-018": {
+   "poster": "https://static.myani.org/subjects/440072/cover/thumb",
+   "sid": 440072,
+   "name": "万圣街 第四季",
+   "air": "2023-07-05",
+   "src": "exact"
+  },
+  "W2023-019": {
+   "poster": "https://static.myani.org/subjects/358741/cover/thumb",
+   "sid": 358741,
+   "name": "有兽焉",
+   "air": "2023-04-14",
+   "src": "year"
+  },
+  "W2023-020": {
+   "poster": "https://static.myani.org/subjects/442553/cover/thumb",
+   "sid": 442553,
+   "name": "有兽焉 第二季",
+   "air": "2023-06-30",
+   "src": "exact"
+  },
+  "W2023-021": {
+   "poster": "https://static.myani.org/subjects/312658/cover/thumb",
+   "sid": 312658,
+   "name": "雾山五行 犀川幻紫林",
+   "air": "2023-07-26",
+   "src": "exact"
+  },
+  "W2023-022": {
+   "poster": "https://static.myani.org/subjects/340821/cover/thumb",
+   "sid": 340821,
+   "name": "李林克的小馆儿 第二季",
+   "air": "2023-01-30",
+   "src": "exact"
+  },
+  "W2023-023": {
+   "poster": "https://static.myani.org/subjects/390895/cover/thumb",
+   "sid": 390895,
+   "name": "猫之茗 第二季",
+   "air": "2023-04-08",
+   "src": "exact"
+  },
+  "W2023-024": {
+   "poster": "https://static.myani.org/subjects/325329/cover/thumb",
+   "sid": 325329,
+   "name": "我家大师兄有点靠谱",
+   "air": "2023-01-06",
+   "src": "exact"
+  },
+  "W2023-025": {
+   "poster": "https://static.myani.org/subjects/358769/cover/thumb",
+   "sid": 358769,
+   "name": "无脑魔女",
+   "air": "2023-07-04",
+   "src": "exact"
+  },
+  "W2023-026": {
+   "poster": "https://static.myani.org/subjects/358558/cover/thumb",
+   "sid": 358558,
+   "name": "爱幽的密室",
+   "air": "2023-04-12",
+   "src": "exact"
+  },
+  "W2023-027": {
+   "poster": "https://static.myani.org/subjects/407308/cover/thumb",
+   "sid": 407308,
+   "name": "是王者啊？ 第2季",
+   "air": "2023-07-27",
+   "src": "season"
+  },
+  "W2023-028": {
+   "poster": "https://static.myani.org/subjects/405220/cover/thumb",
+   "sid": 405220,
+   "name": "她不当女主很多年",
+   "air": "2023-04-22",
+   "src": "exact"
+  },
+  "W2023-029": {
+   "poster": "https://static.myani.org/subjects/405214/cover/thumb",
+   "sid": 405214,
+   "name": "仙王的日常生活 第四季",
+   "air": "2023-12-17",
+   "src": "exact"
+  },
+  "W2023-030": {
+   "poster": "https://static.myani.org/subjects/449393/cover/thumb",
+   "sid": 449393,
+   "name": "左手上篮 第二季",
+   "air": "2024-12-20",
+   "src": "exact"
+  },
+  "W2023-031": {
+   "poster": "https://static.myani.org/subjects/405266/cover/thumb",
+   "sid": 405266,
+   "name": "怪兽小馆",
+   "air": "2023-07-13",
+   "src": "exact"
+  },
+  "W2023-032": {
+   "poster": "https://static.myani.org/subjects/358570/cover/thumb",
+   "sid": 358570,
+   "name": "风灵玉秀 第二章",
+   "air": "2023-07-02",
+   "src": "year"
+  },
+  "W2023-033": {
+   "poster": "https://static.myani.org/subjects/345804/cover/thumb",
+   "sid": 345804,
+   "name": "全职法师 第六季",
+   "air": "2023-06-02",
+   "src": "exact"
+  },
+  "W2023-034": {
+   "poster": "https://static.myani.org/subjects/405271/cover/thumb",
+   "sid": 405271,
+   "name": "正经少主的幸福生活",
+   "air": "2023-10-22",
+   "src": "exact"
+  },
+  "W2023-035": {
+   "poster": "https://static.myani.org/subjects/434795/cover/thumb",
+   "sid": 434795,
+   "name": "万能恋爱杂货店",
+   "air": "2023-11-09",
+   "src": "exact"
+  },
+  "W2023-036": {
+   "poster": "https://static.myani.org/subjects/358569/cover/thumb",
+   "sid": 358569,
+   "name": "武林不二周刊",
+   "air": "2023-04-10",
+   "src": "exact"
+  },
+  "W2023-037": {
+   "poster": "https://static.myani.org/subjects/358564/cover/thumb",
+   "sid": 358564,
+   "name": "火星西路7号",
+   "air": "2023-12-20",
+   "src": "exact"
+  },
+  "W2023-038": {
+   "poster": "https://static.myani.org/subjects/411253/cover/thumb",
+   "sid": 411253,
+   "name": "喜羊羊与灰太狼之勇闯四季城",
+   "air": "2023-01-06",
+   "src": "exact"
+  },
+  "W2023-039": {
+   "poster": "https://static.myani.org/subjects/436597/cover/thumb",
+   "sid": 436597,
+   "name": "喜羊羊与灰太狼之遨游神秘洋",
+   "air": "2023-07-06",
+   "src": "exact"
+  },
+  "W2023-040": {
+   "poster": "https://static.myani.org/subjects/402427/cover/thumb",
+   "sid": 402427,
+   "name": "这个年纪还能当大侠吗",
+   "air": "2023-01-05",
+   "src": "exact"
+  },
+  "W2023-041": {
+   "poster": "https://static.myani.org/subjects/449355/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/449355/cover/thumb",
+   "sid": 449355,
+   "name": "完美世界 第四季",
+   "air": "2023-10-06",
+   "src": "exact",
+   "manual": true
+  },
+  "W2023-042": {
+   "poster": "https://static.myani.org/subjects/345865/cover/thumb",
+   "sid": 345865,
+   "name": "我捡起了一地属性",
+   "air": "2023-01-23",
+   "src": "exact"
+  },
+  "W2023-043": {
+   "poster": "https://static.myani.org/subjects/395657/cover/thumb",
+   "sid": 395657,
+   "name": "逆天邪神",
+   "air": "2023-09-23",
+   "src": "year"
+  },
+  "W2023-044": {
+   "poster": "https://static.myani.org/subjects/405215/cover/thumb",
+   "sid": 405215,
+   "name": "傲世九重天",
+   "air": "2023-10-01",
+   "src": "exact"
+  },
+  "W2023-045": {
+   "poster": "https://static.myani.org/subjects/405263/cover/thumb",
+   "sid": 405263,
+   "name": "十方武圣",
+   "air": "2023-11-10",
+   "src": "exact"
+  },
+  "W2023-046": {
+   "poster": "https://static.myani.org/subjects/395184/cover/thumb",
+   "sid": 395184,
+   "name": "从红月开始",
+   "air": "2023-12-25",
+   "src": "exact"
+  },
+  "W2023-047": {
+   "poster": "https://static.myani.org/subjects/443867/cover/thumb",
+   "sid": 443867,
+   "name": "斗破苍穹 年番2",
+   "air": "2023-07-16",
+   "src": "exact"
+  },
+  "W2023-048": {
+   "poster": "https://static.myani.org/subjects/395658/cover/thumb",
+   "sid": 395658,
+   "name": "大主宰",
+   "air": "2023-06-30",
+   "src": "year"
+  },
+  "W2023-049": {
+   "poster": "https://static.myani.org/subjects/406306/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/406306/cover/thumb",
+   "sid": 406306,
+   "name": "凡人修仙传 新年番",
+   "air": "2023-11-25",
+   "src": "exact",
+   "manual": true
+  },
+  "W2023-050": {
+   "poster": "https://static.myani.org/subjects/345768/cover/thumb",
+   "sid": 345768,
+   "name": "遮天",
+   "air": "2023-05-03",
+   "src": "year"
+  },
+  "W2023-051": {
+   "poster": "https://static.myani.org/subjects/345827/cover/thumb",
+   "sid": 345827,
+   "name": "修罗武神",
+   "air": "2023-09-26",
+   "src": "year"
+  },
+  "W2023-052": {
+   "poster": "https://static.myani.org/subjects/403607/cover/thumb",
+   "sid": 403607,
+   "name": "沧元图",
+   "air": "2023-06-22",
+   "src": "year"
+  },
+  "W2023-053": {
+   "poster": "https://static.myani.org/subjects/441806/cover/thumb",
+   "sid": 441806,
+   "name": "龙时代",
+   "air": "2023-07-20",
+   "src": "exact"
+  },
+  "W2023-054": {
+   "poster": "https://static.myani.org/subjects/453312/cover/thumb",
+   "sid": 453312,
+   "name": "百炼成神2",
+   "air": "2023-12-08",
+   "src": "year"
+  },
+  "W2023-055": {
+   "poster": "https://static.myani.org/subjects/395284/cover/thumb",
+   "sid": 395284,
+   "name": "西行纪年番",
+   "air": "2023-08-02",
+   "src": "exact"
+  },
+  "W2023-056": {
+   "poster": "https://static.myani.org/subjects/291204/cover/thumb",
+   "sid": 291204,
+   "name": "九州缥缈录",
+   "air": "2023-01-24",
+   "src": "exact"
+  },
+  "W2023-057": {
+   "poster": "https://static.myani.org/subjects/395285/cover/thumb",
+   "sid": 395285,
+   "name": "武动乾坤 第四季",
+   "air": "2023-11-25",
+   "src": "exact"
+  },
+  "W2023-058": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx156088-fdXoY2kkYZIo.jpg",
+   "src": "old"
+  },
+  "W2023-059": {
+   "poster": "https://static.myani.org/subjects/345802/cover/thumb",
+   "sid": 345802,
+   "name": "仙逆",
+   "air": "2023-09-25",
+   "src": "year"
+  },
+  "W2023-060": {
+   "poster": "https://static.myani.org/subjects/405213/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/405213/cover/thumb",
+   "sid": 405213,
+   "name": "永生 第二季",
+   "air": "2023-07-08",
+   "src": "exact",
+   "manual": true
+  },
+  "W2023-061": {
+   "poster": "https://static.myani.org/subjects/358668/cover/thumb",
+   "sid": 358668,
+   "name": "赘婿",
+   "air": "2023-04-23",
+   "src": "year"
+  },
+  "W2023-062": {
+   "poster": "https://static.myani.org/subjects/358666/cover/thumb",
+   "sid": 358666,
+   "name": "长剑风云 第二季",
+   "air": "2023-04-26",
+   "src": "exact"
+  },
+  "W2023-063": {
+   "poster": "https://static.myani.org/subjects/405268/cover/thumb",
+   "sid": 405268,
+   "name": "山海际会",
+   "air": "2023-04-13",
+   "src": "exact"
+  },
+  "W2023-064": {
+   "poster": "https://static.myani.org/subjects/345782/cover/thumb",
+   "sid": 345782,
+   "name": "师士传说",
+   "air": "2023-12-03",
+   "src": "exact"
+  },
+  "W2023-065": {
+   "poster": "https://static.myani.org/subjects/403696/cover/thumb",
+   "sid": 403696,
+   "name": "少年歌行 海外仙山篇",
+   "air": "2023-10-25",
+   "src": "exact"
+  },
+  "W2023-066": {
+   "poster": "https://static.myani.org/subjects/405493/cover/thumb",
+   "sid": 405493,
+   "name": "神澜奇域无双珠 红宝篇",
+   "air": "2023-01-14",
+   "src": "exact"
+  },
+  "W2023-067": {
+   "poster": "https://static.myani.org/subjects/429921/cover/thumb",
+   "sid": 429921,
+   "name": "神澜奇域无双珠 天魔篇",
+   "air": "2023-07-15",
+   "src": "exact"
+  },
+  "W2023-068": {
+   "poster": "https://static.myani.org/subjects/345762/cover/thumb",
+   "sid": 345762,
+   "name": "恶魔法则",
+   "air": "2023-09-29",
+   "src": "exact"
+  },
+  "W2023-069": {
+   "poster": "https://static.myani.org/subjects/390893/cover/thumb",
+   "sid": 390893,
+   "name": "三十六骑",
+   "air": "2023-10-09",
+   "src": "exact"
+  },
+  "W2023-070": {
+   "poster": "https://static.myani.org/subjects/379517/cover/thumb",
+   "sid": 379517,
+   "name": "真阳武神",
+   "air": "2023-07-10",
+   "src": "exact"
+  },
+  "W2023-071": {
+   "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx133772-2TGEtm2DO07V.png",
+   "src": "old"
+  },
+  "W2023-072": {
+   "poster": "https://static.myani.org/subjects/358557/cover/thumb",
+   "sid": 358557,
+   "name": "第一序列",
+   "air": "2023-07-19",
+   "src": "year"
+  },
+  "W2023-073": {
+   "poster": "https://static.myani.org/subjects/403738/cover/thumb",
+   "sid": 403738,
+   "name": "仙武传",
+   "air": "2023-03-19",
+   "src": "year"
+  },
+  "W2023-074": {
+   "poster": "https://static.myani.org/subjects/453060/cover/thumb",
+   "sid": 453060,
+   "name": "仙武传 第二季",
+   "air": "2023-09-24",
+   "src": "exact"
+  },
+  "W2023-075": {
+   "poster": "https://static.myani.org/subjects/293847/cover/thumb",
+   "sid": 293847,
+   "name": "火凤燎原",
+   "air": "2023-04-29",
+   "src": "year"
+  },
+  "W2023-076": {
+   "poster": "https://static.myani.org/subjects/452309/cover/thumb",
+   "sid": 452309,
+   "name": "你的人生是我来迟了",
+   "air": "2023-11-07",
+   "src": "exact"
+  },
+  "W2023-077": {
+   "poster": "https://static.myani.org/subjects/389996/cover/thumb",
+   "sid": 389996,
+   "name": "燃夏",
+   "air": "2023-12-03",
+   "src": "exact"
+  },
+  "W2023-078": {
+   "poster": "https://static.myani.org/subjects/367712/cover/thumb",
+   "sid": 367712,
+   "name": "画江湖之不良人 第六季",
+   "air": "2023-03-02",
+   "src": "exact"
+  },
+  "W2023-079": {
+   "poster": "https://static.myani.org/subjects/424557/cover/thumb",
+   "sid": 424557,
+   "name": "吞噬星空 宇宙篇",
+   "air": "2023-10-03",
+   "src": "year"
+  },
+  "W2023-080": {
+   "poster": "https://static.myani.org/subjects/388781/cover/thumb",
+   "sid": 388781,
+   "name": "师兄啊师兄",
+   "air": "2023-01-19",
+   "src": "year"
+  },
+  "W2023-081": {
+   "poster": "https://static.myani.org/subjects/345803/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345803/cover/thumb",
+   "sid": 345803,
+   "name": "斗罗大陆2绝世唐门",
+   "air": "2023-06-24",
+   "src": "exact",
+   "manual": true
+  },
+  "W2023-082": {
+   "poster": "https://static.myani.org/subjects/405217/cover/thumb",
+   "sid": 405217,
+   "name": "披着狼皮的羊",
+   "air": "2023-04-18",
+   "src": "exact"
+  },
+  "W2023-083": {
+   "poster": "https://static.myani.org/subjects/406471/cover/thumb",
+   "sid": 406471,
+   "name": "女神有点灵",
+   "air": "2023-04-24",
+   "src": "exact"
+  },
+  "W2023-084": {
+   "poster": "https://static.myani.org/subjects/424450/cover/thumb",
+   "sid": 424450,
+   "name": "逆天战纪",
+   "air": "2023-04-03",
+   "src": "exact"
+  },
+  "W2023-085": {
+   "poster": "https://static.myani.org/subjects/390896/cover/thumb",
+   "sid": 390896,
+   "name": "锦衣神匠",
+   "air": "2023-09-11",
+   "src": "exact"
+  },
+  "W2023-086": {
+   "poster": "https://static.myani.org/subjects/345829/cover/thumb",
+   "sid": 345829,
+   "name": "堕玄师",
+   "air": "2023-07-04",
+   "src": "exact"
+  },
+  "W2023-087": {
+   "poster": "https://static.myani.org/subjects/395441/cover/thumb",
+   "sid": 395441,
+   "name": "冰火魔厨 第二季",
+   "air": "2022-12-03",
+   "src": "exact"
+  },
+  "W2023-088": {
+   "poster": "https://static.myani.org/subjects/415749/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/415749/cover/thumb",
+   "sid": 415749,
+   "name": "兵主奇魂 第一季（下）",
+   "air": "2023-01-24",
+   "src": "exact",
+   "manual": true
+  },
+  "W2023-089": {
+   "poster": "https://static.myani.org/subjects/434794/cover/thumb",
+   "sid": 434794,
+   "name": "风火战纪",
+   "air": "2023-07-16",
+   "src": "exact"
+  },
+  "W2023-090": {
+   "poster": "https://static.myani.org/subjects/423372/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/423372/cover/thumb",
+   "sid": 423372,
+   "name": "风起洛阳之双子追凶",
+   "air": "2023-11-16",
+   "src": "exact",
+   "manual": true
+  },
+  "W2023-091": {
+   "poster": "https://static.myani.org/subjects/429537/cover/thumb",
+   "sid": 429537,
+   "name": "半神之境",
+   "air": "2023-06-21",
+   "src": "exact"
+  },
+  "W2023-092": {
+   "poster": "https://static.myani.org/subjects/295313/cover/thumb",
+   "sid": 295313,
+   "name": "神藏",
+   "air": "2023-11-07",
+   "src": "exact"
+  },
+  "W2023-093": {
+   "poster": "https://static.myani.org/subjects/395290/cover/thumb",
+   "sid": 395290,
+   "name": "不灭神王",
+   "air": "2023-04-20",
+   "src": "exact"
+  },
+  "W2023-094": {
+   "poster": "https://static.myani.org/subjects/358562/cover/thumb",
+   "sid": 358562,
+   "name": "希灵纪元",
+   "air": "2023-04-07",
+   "src": "exact"
+  },
+  "W2023-095": {
+   "poster": "https://static.myani.org/subjects/345812/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/345812/cover/thumb",
+   "sid": 345812,
+   "name": "枕刀歌之将军卸印",
+   "air": "2023-12-05",
+   "src": "exact",
+   "manual": true
+  },
+  "W2023-096": {
+   "poster": "https://static.myani.org/subjects/345836/cover/thumb",
+   "sid": 345836,
+   "name": "武双姝",
+   "air": "2023-11-01",
+   "src": "exact"
+  },
+  "W2023-097": {
+   "poster": "https://static.myani.org/subjects/405222/cover/thumb",
+   "sid": 405222,
+   "name": "区区不才，在下野怪",
+   "air": "2023-04-16",
+   "src": "exact"
+  },
+  "W2023-098": {
+   "poster": "https://static.myani.org/subjects/358565/cover/thumb",
+   "sid": 358565,
+   "name": "命运拳台",
+   "air": "2023-12-22",
+   "src": "exact"
+  },
+  "W2023-099": {
+   "poster": "https://static.myani.org/subjects/345821/cover/thumb",
+   "sid": 345821,
+   "name": "近战法师",
+   "air": "2023-11-02",
+   "src": "exact"
+  },
+  "W2023-100": {
+   "poster": "https://static.myani.org/subjects/315262/cover/thumb",
+   "sid": 315262,
+   "name": "有药2",
+   "air": "2023-09-27",
+   "src": "year"
+  },
+  "W2023-101": {
+   "poster": "https://static.myani.org/subjects/358641/cover/thumb",
+   "sid": 358641,
+   "name": "异空战歌",
+   "air": "2023-08-17",
+   "src": "exact"
+  },
+  "W2023-102": {
+   "poster": "https://static.myani.org/subjects/406466/cover/thumb",
+   "thumb": "https://static.myani.org/subjects/406466/cover/thumb",
+   "sid": 406466,
+   "name": "胶囊计划 第二季",
+   "air": "2023-12-05",
+   "src": "exact",
+   "manual": true
+  },
+  "W2023-103": {
+   "poster": "https://static.myani.org/subjects/358660/cover/thumb",
+   "sid": 358660,
+   "name": "中国奇谭",
+   "air": "2023-01-01",
+   "src": "year"
+  }
+ }
+}

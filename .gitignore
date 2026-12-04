@@ -1,0 +1,25 @@
+# 构建产物 —— 由 python tools/deploy.py 生成，CI 里会重新生成，不要提交
+dist/
+
+# wrangler 本地缓存（含 account id）
+.wrangler/
+
+# 脚本生成的审计页，只在本地用，不上线（见 tools/deploy.py）
+audit.html
+candidates.html
+movie_audit.html
+
+# Python
+__pycache__/
+*.pyc
+
+# 依赖与本地环境
+node_modules/
+.env
+.env.local
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
