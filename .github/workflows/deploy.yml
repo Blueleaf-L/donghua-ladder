@@ -1,11 +1,22 @@
 name: Deploy to Cloudflare Workers
 
 # 推到 main 自动部署到线上（donghuasite.top）。
-# 注意：一次 push 就是一次上线。只想手动发的话，把 push 那段删掉，只留 workflow_dispatch。
+# 手动触发：仓库 Actions 页 → 左侧 Deploy to Cloudflare Workers → Run workflow。
+#
+# 依赖一个仓库密钥：Settings → Secrets and variables → Actions → New repository secret
+#   名称：CLOUDFLARE_API_TOKEN
+#   值：Cloudflare 后台创建的 API Token（模板 Edit Cloudflare Workers）
+# 没有这个密钥时，工作流会在第一步就明确报错，不会闷着头失败。
+
 on:
   push:
     branches: [main]
   workflow_dispatch:
+
+# 同一时间只跑一个部署，后推的排队，避免两个版本互相覆盖
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -13,22 +24,35 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # dist/ 不入库（见 .gitignore），必须在这里重新生成，否则 wrangler 找不到资源目录
+      # 先检查密钥在不在，报错信息写清楚，省得对着一行 npx 退出码猜
+      - name: 检查 CLOUDFLARE_API_TOKEN
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -z "$CF_TOKEN" ]; then
+            echo "::error title=缺少部署密钥::仓库没有配置 CLOUDFLARE_API_TOKEN。请到 Settings → Secrets and variables → Actions 添加，再重新运行本工作流。"
+            exit 1
+          fi
+          echo "密钥已配置（长度 ${#CF_TOKEN} 字符）"
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
+      # dist/ 不入库（见 .gitignore），必须在这里重新生成，否则 wrangler 找不到资源目录
       # build.py：合并数据与封面、校验数据契约，生成 data/works.js 和 data/movies.js
       # deploy.py：把要上线的文件打进 dist/
       # 两个脚本只用 Python 标准库，不需要 pip install
-      - name: Build data
+      - name: 构建数据
         run: python tools/build.py
 
-      - name: Assemble dist
+      - name: 打包 dist
         run: python tools/deploy.py
 
-      - name: Deploy
+      # wrangler 版本与本地对齐，避免 CI 上自动升级到不兼容的新版
+      - name: 部署到 Worker
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           command: deploy
+          wranglerVersion: '4.171.0'
