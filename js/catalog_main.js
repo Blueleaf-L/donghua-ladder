@@ -15,7 +15,9 @@
 
   function paint() {
     var years = state.data.years;
-    $("#ladder").innerHTML = GL.earlyCatalogHTML(years);
+    // 和剧集站同一套天梯渲染：年份 → 档位 → 作品
+    $("#ladder").innerHTML = GL.ladderHTML(years);
+    $("#yearnav").innerHTML = GL.navHTML(years);
     $("#dist").innerHTML = GL.earlyDistHTML(years);
     paintRailYears(years);
     paintStats();
@@ -73,11 +75,17 @@
 
     $$(".year").forEach(function (sec) {
       var visible = 0;
-      $$(".card", sec).forEach(function (c) {
-        var w = state.flat.find(function (x) { return x.id === c.dataset.id; });
-        var ok = !kw || (w && GL.searchText(w).indexOf(kw) >= 0);
-        c.style.display = ok ? "" : "none";
-        if (ok) visible++;
+      // 天梯形态下，档位层也要跟着隐藏，否则会留下空白的档位头和一条分隔线
+      $$(".tier", sec).forEach(function (tier) {
+        var tv = 0;
+        $$(".card", tier).forEach(function (c) {
+          var w = state.flat.find(function (x) { return x.id === c.dataset.id; });
+          var ok = !kw || (w && GL.searchText(w).indexOf(kw) >= 0);
+          c.style.display = ok ? "" : "none";
+          if (ok) tv++;
+        });
+        tier.style.display = tv ? "" : "none";
+        visible += tv;
       });
       sec.style.display = visible ? "" : "none";
       if (visible) anyVisible = true;
@@ -127,8 +135,8 @@
     document.addEventListener("click", function (e) {
       var c = e.target.closest(".card");
       if (c) { openDrawer(c.dataset.id); return; }
-      var r = e.target.closest(".ry");
-      if (r) { scrollToYear(r.dataset.year); }
+      var y = e.target.closest(".yn, .ry");
+      if (y) { scrollToYear(y.dataset.year); }
     });
 
     $("#dwClose").addEventListener("click", closeDrawer);

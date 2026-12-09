@@ -89,7 +89,7 @@
       '</div></section>';
   };
 
-  /** 一个年度区块：年份头 + 该年全部档位层。 */
+  /** 一个年度区块：年份头 + 该年全部档位层。label 只用于跨年作品（1979—1988）。 */
   GL.yearHTML = function (y) {
     var g = GL.splitByTier(y.works);
     var rated = y.works.length - g.N.length;
@@ -97,9 +97,10 @@
     var tiers = GL.ORDER.filter(function (c) { return g[c].length; })
       .map(function (c) { return GL.tierHTML(c, g[c]); }).join("");
     if (g.N.length) tiers += GL.tierHTML("N", g.N);
+    var label = y.label || String(y.year);
     return '<section class="year" id="y' + y.year + '">' +
       '<div class="year-head">' +
-        '<div class="year-num">' + y.year + '</div>' +
+        '<div class="year-num' + (y.label ? ' is-span' : '') + '">' + GL.esc(label) + '</div>' +
         '<div class="year-meta">' +
           '<span class="t">' + y.works.length + ' 部作品 · ' + comps + ' 家公司</span>' +
           '<span class="d">已评级 ' + rated + ' 部 · 未评级 ' + g.N.length + ' 部</span>' +
@@ -318,58 +319,13 @@
     return html + '</dl>';
   };
   /* ============================================================
-     早期目录（2014 及以前）
-     早期作品评级覆盖率只有 43%，按档位排天梯会得到一串空档，
-     所以改成「按年份陈列 + 卡片上标档位」的目录形态。
-     年份组可能带 label（《阿凡提的故事》原文 1979-1988）。
+     早期模块（2014 及以前）
+     2026-12-09 用户改口径：早期也按天梯分档，不再用「按年份平铺」的目录形态。
+     分档渲染直接复用 yearHTML / ladderHTML，这里只补早期特有的几处：
+       · 详情抽屉要显示原始年份（跨年作品 1979—1988）
+       · 首屏分布卡是整体评级分布（29 个年份排不下逐年分布）
+       · 「关于」的文案口径不同
      ============================================================ */
-
-  /** 档位小标：目录里没有档位分层，档位信息落在卡片角上。 */
-  GL.tierChipHTML = function (code) {
-    var c = GL.normCode(code);
-    var t = GL.tierOf(c);
-    return '<span class="card-tier">' + (t ? t.code : "未评") + '</span>';
-  };
-
-  /** 早期作品卡片：封面 + 档位小标 + 标题 + 公司·形态。 */
-  GL.earlyCardHTML = function (w) {
-    var has = !!w.poster;
-    var sub = GL.subLine(w);
-    var c = GL.normCode(w.code);
-    // --tc 挂在卡片上：无封面占位块和档位小标都要用它取色
-    return '<button class="card" data-id="' + GL.esc(w.id) + '" style="--tc:var(--t-' + c.toLowerCase() + ')" aria-label="' + GL.esc(w.title) + '">' +
-      '<div class="card-cover">' +
-        (has
-          ? '<img src="' + GL.esc(w.poster) + '" alt="' + GL.esc(w.title) + ' 封面" loading="lazy" decoding="async">'
-          : '<div class="card-no"><span>' + GL.esc(String(w.title).slice(0, 1)) + '</span></div>') +
-        GL.tierChipHTML(w.code) +
-      '</div>' +
-      '<p class="card-title">' + GL.esc(w.title) + '</p>' +
-      (sub ? '<p class="card-sub">' + GL.esc(sub) + '</p>' : '') +
-      '</button>';
-  };
-
-  /** 一个年份区块：年份头（含评级覆盖情况）+ 该年全部作品。 */
-  GL.earlyYearHTML = function (g) {
-    var items = GL.sortWorks(g.works);
-    var rated = items.length - GL.tierCounts(items).N;
-    var label = g.label || String(g.year);
-    return '<section class="year" id="y' + g.year + '">' +
-      '<div class="year-head">' +
-        '<div class="year-num' + (g.label ? ' is-span' : '') + '">' + GL.esc(label) + '</div>' +
-        '<div class="year-meta">' +
-          '<span class="t">' + items.length + ' 部作品</span>' +
-          '<span class="d">已评级 ' + rated + ' 部 · 未评级 ' + (items.length - rated) + ' 部</span>' +
-        '</div>' +
-      '</div>' +
-      '<div class="grid early-grid">' + items.map(GL.earlyCardHTML).join("") + '</div>' +
-    '</section>';
-  };
-
-  /** 整个早期目录。 */
-  GL.earlyCatalogHTML = function (years) {
-    return years.map(GL.earlyYearHTML).join("");
-  };
 
   /** 早期作品详情抽屉。yearLabel 用来显示跨年作品的原始年份。 */
   GL.earlyDrawerHTML = function (w, yearLabel) {
@@ -425,7 +381,7 @@
       '<div class="dist-legend">' + legend + '</div>';
   };
 
-  /** 早期目录的「关于」。数字全部来自数据，不硬编码。 */
+  /** 早期模块的「关于」。数字全部来自数据，不硬编码。 */
   GL.earlyAboutHTML = function (years) {
     var all = GL.flatten(years);
     var total = all.length;
@@ -435,9 +391,10 @@
     var first = years[0], last = years[years.length - 1];
     var items = [
       ["数据来源", "源自《国产动画（更新至 2026 年）》2014 及以前的清洗合集，"
-        + "按年份陈列，共 " + total + " 部，涉及 " + comps + " 家公司。"],
-      ["为什么不做天梯", "早期作品的评级覆盖率只有 " + Math.round(rated * 100 / total) + "%（" + rated + " / " + total
-        + " 部），按档位排天梯会得到大量空档，反而看不出东西。所以这里按年份陈列，档位标在卡片角上。"],
+        + "按年份分档排队，共 " + total + " 部，涉及 " + comps + " 家公司。"],
+      ["和剧集站的区别", "早期作品的评级覆盖率只有 " + Math.round(rated * 100 / total) + "%（" + rated + " / " + total
+        + " 部），所以每年都有一大块「未评级」。它们按原年份排在当年最后，不推断、不降级。"
+        + "有评级的部分（年度推荐、佳作等）照常排在最上面。"],
       ["年份跨度", "从 " + (first.label || first.year) + " 到 " + last.year + "。"
         + "《阿凡提的故事》原表年份为 1979—1988，未强行归入单一年份。"],
       ["系列怎么处理", "原表里有 19 行是「系列汇总」（如喜羊羊系列、开心超人联盟系列），"
@@ -447,7 +404,7 @@
         + "目前 " + cov + " / " + total + " 部有封面，其余用档位色首字占位。"],
       ["免责声明", "评级是原表的主观判断，不代表客观质量，请以实际观看体验为主。"]
     ];
-    var html = '<h3 class="dw-title" id="dwTitle">关于早期目录</h3>' +
+    var html = '<h3 class="dw-title" id="dwTitle">关于早期模块</h3>' +
       '<p class="dw-series">口径 · 来源 · 声明</p>' +
       '<dl class="dw-list" style="grid-template-columns:1fr">';
     items.forEach(function (it) {

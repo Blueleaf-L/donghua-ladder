@@ -102,6 +102,8 @@ html[data-theme="light"] .rail{background:#fff;border-right-color:var(--line)}
   overflow-y:auto;scrollbar-width:none;
   /* 占满剩余高度并允许收缩，否则内容一多就把品牌位和导航一起挤扁 */
   flex:1 1 auto;min-height:0;
+  /* 年份多到需要滚动时，底部渐隐提示「下面还有」，避免最后一条被切一半显得像坏了 */
+  mask-image:linear-gradient(to bottom,#000 calc(100% - 16px),transparent);
 }
 .rail-years::-webkit-scrollbar{display:none}
 .ry{
@@ -485,23 +487,10 @@ html[data-theme="light"] .card-badge{background:rgba(255,255,255,.92);color:#1a2
   .year-num{font-size:42px}
 }
 
-/* ---------- 早期目录（catalog.html） ---------- */
-/* 跨年作品的年份标签很长（1979—1988），不能按四位数字的字号排 */
-.year-num.is-span{font-size:clamp(24px,3.8vw,40px);letter-spacing:-.02em}
-.early-grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
-/* 目录里没有档位分层，档位落在卡片左上角 */
-.card-tier{
-  position:absolute;top:8px;left:8px;z-index:2;
-  min-width:20px;padding:1px 5px;border-radius:6px;
-  font-size:10px;font-weight:700;line-height:1.6;text-align:center;
-  color:var(--tc);
-  background:color-mix(in srgb,var(--tc) 18%,var(--surface));
-  border:1px solid color-mix(in srgb,var(--tc) 42%,transparent);
-}
-@media (max-width:720px){
-  .early-grid{grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:14px 10px}
-}
+/* ---------- 早期模块（catalog.html） ---------- */
+/* 早期页复用剧集的天梯渲染，这里只处理跨年作品的年份标签：
+   「1979—1988」九个字符，按四位数字的字号排会撑破年份头 */
+.year-num.is-span{font-size:clamp(24px,3.2vw,40px);letter-spacing:-.02em}
 @media (max-width:560px){
-  .early-grid{grid-template-columns:repeat(3,1fr);gap:13px 9px}
   .year-num.is-span{font-size:26px}
 }
