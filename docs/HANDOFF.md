@@ -26,9 +26,54 @@ D:\donghuasite.top2\guoman-ladder\
 | 排除 | 1 部（W2019-005《全职高手之荣耀巅峰》，是电影，见 `data/exclude.json`） |
 | 系列别名 | 1 条（`羊守 → 喜羊羊与太狼`，见 `data/series_alias.json`） |
 | 部署 | **主域名 donghuasite.top 由 Cloudflare Worker `broken-tree-ebd4` 提供**（自定义域名，production），不是 Pages |
-| 部署包 | `dist/`（`tools/deploy.py` 生成，12 个文件 760 KB） |
-| 线上版本 | **2026-12-04 22:50 已上线**，Version ID `e6c86c94-74ff-4181-8a53-3ce9337c319c`（「关于」定稿文案 + 首屏大字/小字改版）。上一版 `2d034aed-6d7a-4218-87fb-0dddd116a72c`（22:27，电影模块首次上线） |
-| 回滚 | Worker 有版本历史，控制台可回到 20:42 那一版（`dash` 上传的唯一版本） |
+| 部署包 | `dist/`（`tools/deploy.py` 生成，12 个文件 533 KB） |
+| 线上版本 | **2026-12-09 18:38 由 CI 自动部署**，Version ID `9ca3caf5-22e2-4df7-addb-938f7ec47ed5`（新 logo + 自动部署打通）。同日 18:05 手动发过 `52e2de5d-cdf1-407d-89d8-7c8062791c43`（内容相同），12-04 22:50 那版是 `e6c86c94-74ff-4181-8a53-3ce9337c319c` |
+| 自动部署 | **已打通（2026-12-09 18:38 首次成功）**：推 `main` → GitHub Actions → wrangler → 线上，全程约 35 秒 |
+| 回滚 | Worker 有版本历史（`npx wrangler deployments list` 可查），控制台可回到任意历史版本 |
+
+### 自动部署（2026-12-09 才真正打通，之前文档写的是错的）
+
+**2026-12-04 那份记录写「已改用 GitHub Actions 自动部署」，实际没配通。**
+workflow 文件从初始提交就在，但仓库里**从来没有配置 `CLOUDFLARE_API_TOKEN`**，
+所以 12-04 和 12-09 两次 push 触发的运行全部失败在 `npx wrangler deploy` 一步，
+线上一直是手动 `wrangler deploy` 发的那版。用户看到的现象是「推了没反应」。
+
+2026-12-09 18:38 修好，现在是真的自动：
+
+- 触发：push 到 `main`，或 Actions 页手动 `Run workflow`
+- 流程：`build.py`（校验数据契约）→ `deploy.py`（打包 `dist/`）→ `wrangler deploy`
+- 耗时：约 35 秒（构建 2 秒 + 上传 18 秒）
+- 密钥：仓库 Settings → Secrets and variables → Actions → `CLOUDFLARE_API_TOKEN`，
+  用 Cloudflare 的 **Edit Cloudflare Workers** 模板生成，权限只覆盖 Workers 部署
+- 工作流里有一道「检查 CLOUDFLARE_API_TOKEN」，密钥缺失会直接报出人话，
+  不会再只剩一行 `npx 退出码 1`
+
+**验证是否真的生效（别只看 Actions 绿勾，绿勾只说明流程跑完）：**
+
+```bash
+# 1. 看 Worker 最新版本的时间戳和 ID，和 Actions 那次运行对得上才算数
+npx wrangler deployments list
+
+# 2. 比对线上与本地构建产物。必须去掉换行符差异：
+#    本机 git 检出是 CRLF，CI 是 LF，每个换行差 1 字节，直接比 md5 会假报不一致
+python tools/deploy.py
+tr -d '\r' < dist/css/style.css | md5sum
+curl -s --noproxy '*' https://donghuasite.top/css/style.css | tr -d '\r' | md5sum
+```
+
+**⚠️ 别再往 Cloudflare 后台拖文件。** 拖拽上传会覆盖 CI 发的版本，
+两边打架之后就分不清线上到底是哪个。唯一入口是 GitHub。
+
+### 站点图标（2026-12-09 换新）
+
+- 原图在 `assets/picture/Gemini_Generated_Image_*.jpeg`（1024²，深藏青底 `#0E121B`）。
+  **不能直接用**：浅色主题下是个黑方块，深色主题下深蓝部分会糊掉。
+- `python tools/make_logo.py` 负责处理：按与背景色的距离算 alpha，再反解前景色
+  （un-premultiply），边缘才不会留一圈黑毛边。产物在 `assets/logo/`：
+  `logo-tile.png`（侧栏品牌位，自带浅底圆角，深浅主题都清晰）、`favicon.png`、
+  `apple-touch.png` 三张上线；`logo.png` / `logo-1024.png` 是透明底留档，不进 `dist/`。
+- 换图流程：替换 `assets/picture/` 里的原图 → 重跑 `make_logo.py` → 三张图文件名不变，
+  页面不用改。
 
 ### 部署的真实情况（2026-12-04 查清，别再按旧命令试）
 
@@ -103,21 +148,22 @@ python tools/match_cover_movie.py --redo M0044 # 只重配一部
 python tools/make_audit.py        # audit.html 匹配审计
 python tools/make_candidates.py   # candidates.csv/html 待查清单
 
-# 打包并部署
+# 上线：提交并推送即自动部署（约 35 秒）
+git add -A && git commit -m "..." && git push origin main
+
+# 应急手动部署（会覆盖 CI 发的那版，非必要不用）
 python tools/deploy.py
 npx wrangler deploy      # 部署到 Worker broken-tree-ebd4（主域名绑在它上面）
 ```
 
 `wrangler` 已全局安装（4.171.0），2026-12-04 已完成 `wrangler login`
 （凭据在 `C:\Users\<用户名>\AppData\Roaming\xdg.config\.wrangler\config\default.toml`，登录邮箱用 `npx wrangler whoami` 查）。
-非交互环境仍需 `CLOUDFLARE_API_TOKEN`，否则报
-`In a non-interactive environment, it's necessary to set a CLOUDFLARE_API_TOKEN`。
+本机登录态还在，所以**手动部署不需要 API Token**；CI 里没有登录态，必须靠 secret。
+非交互环境缺 token 会报 `In a non-interactive environment, it's necessary to set a CLOUDFLARE_API_TOKEN`。
 **别再用 `wrangler pages deploy` —— 主域名不归 Pages 管，见上面「部署的真实情况」。**
 
-**2026-12-04 起改用 GitHub Actions 自动部署**：推到 `main` 分支即上线，workflow 在
-`.github/workflows/deploy.yml`，仓库 secret 里放 `CLOUDFLARE_API_TOKEN`（Workers Scripts: Edit 权限）。
-CI 里会自己跑 `tools/build.py` + `tools/deploy.py` 生成 `dist/`（`dist/` 不入库），
-所以本地不用再手动部署；真要手动发，命令还是上面那两条。
+**日常只用 GitHub 那一条路。** 手动部署和 CI 会互相覆盖：你本地发一版、别人推一版，
+线上就说不清是哪个 commit 了。只有 CI 本身坏了、又急着上线时才用本地命令。
 
 ## 架构（三层，别破坏）
 
@@ -132,12 +178,14 @@ js/movie_main.js    电影站入口，同构
 data/works.json     剧集数据源（纯数据，无封面）
 data/movies.json    电影数据源（纯数据，无封面）
 data/covers.json    封面映射（作品ID → 封面）
-data/movie_covers.json  电影封面映射（**尚不存在**）
+data/movie_covers.json  电影封面映射（125/127，缺《恶兽》《万世龙魂》）
 data/works.js       构建产物，不要手改
 data/movies.js      构建产物，不要手改
 data/exclude.json   人工确认不收录的作品 + 原因
 data/series_alias.json  系列简称 → 全称
-tools/              六个脚本，见上面
+assets/logo/        站点图标（make_logo.py 生成，三张进包）
+assets/picture/     logo 原图（不进包，只作 make_logo.py 的输入）
+tools/              数据提取、封面匹配、构建、打包部署、图标生成、审计脚本
 docs/               README + 数据契约
 ```
 
