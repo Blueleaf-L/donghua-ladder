@@ -317,4 +317,142 @@
     });
     return html + '</dl>';
   };
+  /* ============================================================
+     早期目录（2014 及以前）
+     早期作品评级覆盖率只有 43%，按档位排天梯会得到一串空档，
+     所以改成「按年份陈列 + 卡片上标档位」的目录形态。
+     年份组可能带 label（《阿凡提的故事》原文 1979-1988）。
+     ============================================================ */
+
+  /** 档位小标：目录里没有档位分层，档位信息落在卡片角上。 */
+  GL.tierChipHTML = function (code) {
+    var c = GL.normCode(code);
+    var t = GL.tierOf(c);
+    return '<span class="card-tier">' + (t ? t.code : "未评") + '</span>';
+  };
+
+  /** 早期作品卡片：封面 + 档位小标 + 标题 + 公司·形态。 */
+  GL.earlyCardHTML = function (w) {
+    var has = !!w.poster;
+    var sub = GL.subLine(w);
+    var c = GL.normCode(w.code);
+    // --tc 挂在卡片上：无封面占位块和档位小标都要用它取色
+    return '<button class="card" data-id="' + GL.esc(w.id) + '" style="--tc:var(--t-' + c.toLowerCase() + ')" aria-label="' + GL.esc(w.title) + '">' +
+      '<div class="card-cover">' +
+        (has
+          ? '<img src="' + GL.esc(w.poster) + '" alt="' + GL.esc(w.title) + ' 封面" loading="lazy" decoding="async">'
+          : '<div class="card-no"><span>' + GL.esc(String(w.title).slice(0, 1)) + '</span></div>') +
+        GL.tierChipHTML(w.code) +
+      '</div>' +
+      '<p class="card-title">' + GL.esc(w.title) + '</p>' +
+      (sub ? '<p class="card-sub">' + GL.esc(sub) + '</p>' : '') +
+      '</button>';
+  };
+
+  /** 一个年份区块：年份头（含评级覆盖情况）+ 该年全部作品。 */
+  GL.earlyYearHTML = function (g) {
+    var items = GL.sortWorks(g.works);
+    var rated = items.length - GL.tierCounts(items).N;
+    var label = g.label || String(g.year);
+    return '<section class="year" id="y' + g.year + '">' +
+      '<div class="year-head">' +
+        '<div class="year-num' + (g.label ? ' is-span' : '') + '">' + GL.esc(label) + '</div>' +
+        '<div class="year-meta">' +
+          '<span class="t">' + items.length + ' 部作品</span>' +
+          '<span class="d">已评级 ' + rated + ' 部 · 未评级 ' + (items.length - rated) + ' 部</span>' +
+        '</div>' +
+      '</div>' +
+      '<div class="grid early-grid">' + items.map(GL.earlyCardHTML).join("") + '</div>' +
+    '</section>';
+  };
+
+  /** 整个早期目录。 */
+  GL.earlyCatalogHTML = function (years) {
+    return years.map(GL.earlyYearHTML).join("");
+  };
+
+  /** 早期作品详情抽屉。yearLabel 用来显示跨年作品的原始年份。 */
+  GL.earlyDrawerHTML = function (w, yearLabel) {
+    var t = GL.tierOf(w.code);
+    var tc = t ? "var(" + t.varName + ")" : "var(--t-n)";
+    var big = w.posterLarge || w.poster;
+    return '<div class="dw-cover">' +
+        (big
+          ? '<img src="' + GL.esc(big) + '" alt="' + GL.esc(w.title) + '">'
+          : '<div class="card-no" style="height:100%"><span style="font-size:56px">' +
+            GL.esc(String(w.title).slice(0, 1)) + '</span></div>') +
+      '</div>' +
+      '<h3 class="dw-title" id="dwTitle">' + GL.esc(w.title) + '</h3>' +
+      '<p class="dw-series">' + GL.esc(w.series || "") +
+        (shows(w.season) ? (w.series ? " · " : "") + GL.esc(w.season) : "") + '</p>' +
+      '<div class="dw-tags" style="--tc:' + tc + '">' +
+        (t ? '<span class="tag tier">' + t.code + ' · ' + t.name + '</span>'
+           : '<span class="tag tier">未评级</span>') +
+        (shows(w.strength) ? '<span class="tag">' + GL.esc(w.strength) + '</span>' : '') +
+        (shows(w.tech) ? '<span class="tag">' + GL.esc(w.tech) + '</span>' : '') +
+        (shows(w.genre) ? '<span class="tag">' + GL.esc(w.genre) + '</span>' : '') +
+      '</div>' +
+      '<dl class="dw-list">' +
+        '<dt>年份</dt><dd>' + GL.esc(yearLabel || String(w.year)) + '</dd>' +
+        '<dt>公司</dt><dd>' + (w.companies && w.companies.length ? GL.esc(w.companies.join("、")) : "—") + '</dd>' +
+        '<dt>导演</dt><dd>' + GL.esc(w.director || "—") + '</dd>' +
+        '<dt>形态</dt><dd>' + GL.esc(w.tech || "—") + '</dd>' +
+        '<dt>题材</dt><dd>' + GL.esc(w.genre || "—") + '</dd>' +
+        (shows(w.note) ? '<dt>备注</dt><dd>' + GL.esc(w.note) + '</dd>' : '') +
+      '</dl>';
+  };
+
+  /** 早期目录首屏右侧：整体评级分布（29 个年份排不下逐年分布）。 */
+  GL.earlyDistHTML = function (years) {
+    var all = GL.flatten(years);
+    var cnt = GL.tierCounts(all);
+    var total = all.length;
+    var rated = total - cnt.N;
+    var rows = GL.ORDER.map(function (c) {
+      var t = GL.tierOf(c);
+      return '<div class="dist-row"><b>' + c + '</b>' +
+        '<div class="dist-bar"><i style="flex:' + (cnt[c] || 1) + ';background:var(' + t.varName + ')"></i></div>' +
+        '<span>' + cnt[c] + '</span></div>';
+    }).join("") +
+      '<div class="dist-row"><b>未评</b>' +
+        '<div class="dist-bar"><i style="flex:' + cnt.N + ';background:var(--t-n)"></i></div>' +
+        '<span>' + cnt.N + '</span></div>';
+    var legend = GL.TIERS.map(function (t) {
+      return '<span><i style="background:var(' + t.varName + ')"></i>' + t.code + ' ' + t.name + '</span>';
+    }).join("") + '<span><i style="background:var(--t-n)"></i>未评级</span>';
+    return '<div class="dist-t"><b>评级分布</b><span>已评级 ' + rated + ' / ' + total + ' 部</span></div>' +
+      '<div class="dist-rows">' + rows + '</div>' +
+      '<div class="dist-legend">' + legend + '</div>';
+  };
+
+  /** 早期目录的「关于」。数字全部来自数据，不硬编码。 */
+  GL.earlyAboutHTML = function (years) {
+    var all = GL.flatten(years);
+    var total = all.length;
+    var comps = GL.countCompanies(all);
+    var cov = GL.countCovers(all);
+    var rated = total - GL.tierCounts(all).N;
+    var first = years[0], last = years[years.length - 1];
+    var items = [
+      ["数据来源", "源自《国产动画（更新至 2026 年）》2014 及以前的清洗合集，"
+        + "按年份陈列，共 " + total + " 部，涉及 " + comps + " 家公司。"],
+      ["为什么不做天梯", "早期作品的评级覆盖率只有 " + Math.round(rated * 100 / total) + "%（" + rated + " / " + total
+        + " 部），按档位排天梯会得到大量空档，反而看不出东西。所以这里按年份陈列，档位标在卡片角上。"],
+      ["年份跨度", "从 " + (first.label || first.year) + " 到 " + last.year + "。"
+        + "《阿凡提的故事》原表年份为 1979—1988，未强行归入单一年份。"],
+      ["系列怎么处理", "原表里有 19 行是「系列汇总」（如喜羊羊系列、开心超人联盟系列），"
+        + "一个系列代表若干部作品，不能当成单部。其中能逐部核实的 21 部已按 Bangumi 条目拆分补入，"
+        + "其余保留为系列，不假装成作品。"],
+      ["封面", "来自 Animeko 公开接口（数据源为 Bangumi），只保存封面链接、不转存原图。"
+        + "目前 " + cov + " / " + total + " 部有封面，其余用档位色首字占位。"],
+      ["免责声明", "评级是原表的主观判断，不代表客观质量，请以实际观看体验为主。"]
+    ];
+    var html = '<h3 class="dw-title" id="dwTitle">关于早期目录</h3>' +
+      '<p class="dw-series">口径 · 来源 · 声明</p>' +
+      '<dl class="dw-list" style="grid-template-columns:1fr">';
+    items.forEach(function (it) {
+      html += '<dt style="margin-top:14px">' + GL.esc(it[0]) + '</dt><dd>' + GL.esc(it[1]) + '</dd>';
+    });
+    return html + '</dl>';
+  };
 })(window.GL = window.GL || {});

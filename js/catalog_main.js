@@ -1,0 +1,198 @@
+/* ============================================================
+   早期目录入口：装配 DOM、持有状态、绑定事件
+   业务规则一律委托给 domain，HTML 一律委托给 render
+   ============================================================ */
+(function (GL) {
+  "use strict";
+
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+
+  /** 唯一可变状态。渲染结果由它 + 数据决定。 */
+  var state = { data: null, flat: [], q: "" };
+
+  /* ---------- 渲染 ---------- */
+
+  function paint() {
+    var years = state.data.years;
+    $("#ladder").innerHTML = GL.earlyCatalogHTML(years);
+    $("#dist").innerHTML = GL.earlyDistHTML(years);
+    paintRailYears(years);
+    paintStats();
+  }
+
+  function paintStats() {
+    var all = state.flat;
+    var total = all.length;
+    var comps = GL.countCompanies(all);
+    var rated = total - GL.tierCounts(all).N;
+    var ys = state.data.years;
+    // 用起始年而不是 label：最早那组是《阿凡提的故事》，label 是「1979—1988」，
+    // 直接拼会变成「1979—1988—2014」
+    var span = ys[ys.length - 1].year + "—" + ys[0].year;
+    $("#kWorks").textContent = total;
+    $("#h1Span").textContent = span;
+    $("#pbYears").textContent = span.replace("—", " — ");
+    $("#s1").textContent = total;
+    $("#s2").textContent = comps;
+    $("#s3").textContent = rated;
+    $("#railFoot").innerHTML = total + "<br>部";
+    $("#footStats").textContent = "共 " + total + " 部 · " + comps + " 家公司 · 已评级 " + rated + " 部";
+  }
+
+  /* ---------- 抽屉 ---------- */
+
+  function openDrawer(id) {
+    var w = state.flat.find(function (x) { return x.id === id; });
+    if (!w) return;
+    $("#dwBody").innerHTML = GL.earlyDrawerHTML(w, w.yearLabel);
+    showDrawer();
+  }
+
+  function openAbout() {
+    $("#dwBody").innerHTML = GL.earlyAboutHTML(state.data.years);
+    showDrawer();
+  }
+
+  function showDrawer() {
+    $("#drawer").classList.add("open");
+    document.body.style.overflow = "hidden";
+    $("#dwClose").focus();
+  }
+
+  function closeDrawer() {
+    $("#drawer").classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  /* ---------- 搜索 ---------- */
+
+  function applyFilter() {
+    var kw = state.q.trim().toLowerCase();
+    var anyVisible = false;
+
+    $$(".year").forEach(function (sec) {
+      var visible = 0;
+      $$(".card", sec).forEach(function (c) {
+        var w = state.flat.find(function (x) { return x.id === c.dataset.id; });
+        var ok = !kw || (w && GL.searchText(w).indexOf(kw) >= 0);
+        c.style.display = ok ? "" : "none";
+        if (ok) visible++;
+      });
+      sec.style.display = visible ? "" : "none";
+      if (visible) anyVisible = true;
+    });
+
+    $("#nores").classList.toggle("show", !!kw && !anyVisible);
+    $("#searchBox").classList.toggle("has-val", !!state.q);
+  }
+
+  /* ---------- 年份高亮 ---------- */
+
+  /** 侧边栏年份索引：纯跳转。跨年作品显示原年份区间。 */
+  function paintRailYears(years) {
+    $("#railYears").innerHTML = years.map(function (g) {
+      var label = g.label || String(g.year);
+      return '<a class="ry" href="#y' + g.year + '" data-year="' + g.year + '" title="' + label + '">' +
+        label + '</a>';
+    }).join("");
+  }
+
+  function setCurrent(year) {
+    $$(".ry").forEach(function (b) {
+      b.setAttribute("aria-current", b.dataset.year === String(year));
+    });
+  }
+
+  function scrollToYear(year) {
+    var el = document.getElementById("y" + year);
+    if (el) el.scrollIntoView({ block: "start" });
+    setCurrent(year);
+  }
+
+  /* ---------- 主题 ---------- */
+
+  function toggleTheme() {
+    var cur = document.documentElement.getAttribute("data-theme");
+    var next = cur === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem("gl-theme", next); } catch (e) {}
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute("content", next === "dark" ? "#0f1318" : "#f3f5f7");
+  }
+
+  /* ---------- 事件绑定 ---------- */
+
+  function bind() {
+    document.addEventListener("click", function (e) {
+      var c = e.target.closest(".card");
+      if (c) { openDrawer(c.dataset.id); return; }
+      var r = e.target.closest(".ry");
+      if (r) { scrollToYear(r.dataset.year); }
+    });
+
+    $("#dwClose").addEventListener("click", closeDrawer);
+    $("#dwMask").addEventListener("click", closeDrawer);
+    $("#aboutBtn").addEventListener("click", openAbout);
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closeDrawer();
+      if (e.key === "/" && document.activeElement !== $("#q")) {
+        e.preventDefault();
+        $("#q").focus();
+      }
+    });
+
+    $("#q").addEventListener("input", function (e) {
+      state.q = e.target.value;
+      applyFilter();
+    });
+    $("#clr").addEventListener("click", function () {
+      state.q = "";
+      $("#q").value = "";
+      applyFilter();
+      $("#q").focus();
+    });
+
+    $("#themeBtn").addEventListener("click", toggleTheme);
+
+    if (window.IntersectionObserver) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (e.isIntersecting) setCurrent(e.target.id.slice(1));
+        });
+      }, { rootMargin: "-70px 0px -70% 0px" });
+      $$(".year").forEach(function (el) { io.observe(el); });
+    }
+  }
+
+  /* ---------- 启动 ---------- */
+
+  function boot() {
+    if (!window.GL_EARLY) {
+      $("#ladder").innerHTML = '<p class="nores show">数据文件 data/pre2015.js 未加载，请先运行 tools/build.py</p>';
+      return;
+    }
+    state.data = window.GL_EARLY;
+    // 年份从新到旧：2014 排最上面，越往下越早
+    state.data.years.sort(function (a, b) { return b.year - a.year; });
+    // 展平时带上年份与年份标签，抽屉里显示原始年份（跨年作品用 1979—1988）
+    state.flat = [];
+    state.data.years.forEach(function (g) {
+      g.works.forEach(function (w) {
+        var copy = {};
+        for (var k in w) if (Object.prototype.hasOwnProperty.call(w, k)) copy[k] = w[k];
+        copy.year = g.year;
+        copy.yearLabel = g.label || String(g.year);
+        state.flat.push(copy);
+      });
+    });
+    paint();
+    bind();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
+})(window.GL);

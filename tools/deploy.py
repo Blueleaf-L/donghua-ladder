@@ -23,13 +23,16 @@ DIST = os.path.join(ROOT, "dist")
 FILES = [
     ("index.html", "index.html"),
     ("movies.html", "movies.html"),
+    ("catalog.html", "catalog.html"),
     ("css/style.css", "css/style.css"),
     ("js/domain.js", "js/domain.js"),
     ("js/render.js", "js/render.js"),
     ("js/main.js", "js/main.js"),
     ("js/movie_main.js", "js/movie_main.js"),
+    ("js/catalog_main.js", "js/catalog_main.js"),
     ("data/works.js", "data/works.js"),
     ("data/movies.js", "data/movies.js"),
+    ("data/pre2015.js", "data/pre2015.js"),
     # 站点图标（tools/make_logo.py 生成）。logo.png / logo-1024.png 是透明底原图，
     # 页面暂时没用到，不进包，省 480 KB。
     ("assets/logo/logo-tile.png", "assets/logo/logo-tile.png"),

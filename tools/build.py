@@ -30,6 +30,10 @@ MOVIES = os.path.join(ROOT, "data", "movies.json")
 MOVIE_COVERS = os.path.join(ROOT, "data", "movie_covers.json")
 MOVIE_OUT = os.path.join(ROOT, "data", "movies.js")
 
+EARLY = os.path.join(ROOT, "data", "pre2015.json")
+EARLY_COVERS = os.path.join(ROOT, "data", "pre2015_covers.json")
+EARLY_OUT = os.path.join(ROOT, "data", "pre2015.js")
+
 REQUIRED = ["id", "title", "series", "season", "tech", "genre",
             "director", "tier", "code", "strength", "companies", "note"]
 VALID_CODES = {"S", "A", "B", "C", "D", "F", "N"}
@@ -164,6 +168,74 @@ def build_movies():
           f"（{round(rated * 100 / len(items))}%），封面 {hit} 部")
 
 
+def build_early():
+    """早期目录（2014 及以前）：合并封面、校验契约、生成 data/pre2015.js。
+
+    结构与 works.json 一致（years[].works[]），但年份组可能带 label
+    （《阿凡提的故事》原文 1979-1988），前端展示时优先用 label。
+    """
+    if not os.path.exists(EARLY):
+        print(f"\n跳过早期目录：没找到 {EARLY}，先跑 python tools/extract_pre2015.py")
+        return
+    payload = json.load(open(EARLY, encoding="utf-8"))
+    covers = (json.load(open(EARLY_COVERS, encoding="utf-8"))
+              if os.path.exists(EARLY_COVERS) else {"covers": {}})
+
+    seen = set()
+    for g in payload["years"]:
+        for w in g["works"]:
+            missing = [k for k in REQUIRED if k not in w]
+            if missing:
+                fail(f"{w.get('id', '?')} 缺字段 {missing}")
+            if w["id"] in seen:
+                fail(f"早期作品 ID 重复：{w['id']}")
+            seen.add(w["id"])
+            if w["code"] not in VALID_CODES:
+                fail(f"{w['id']} 的 code 非法：{w['code']}")
+            if not isinstance(w["companies"], list):
+                fail(f"{w['id']} 的 companies 不是数组")
+            if not w["title"]:
+                fail(f"{w['id']} 没有标题")
+
+    table = covers.get("covers", {})
+    stray = set(table) - seen
+    if stray:
+        print(f"提示：pre2015_covers.json 里有 {len(stray)} 条 ID 不在 pre2015.json 中，已忽略")
+
+    hit = 0
+    out_years = []
+    for g in payload["years"]:
+        items = []
+        for w in g["works"]:
+            c = table.get(w["id"], {})
+            poster = c.get("poster")
+            if poster and not str(poster).startswith("https://"):
+                fail(f"{w['id']} 的封面不是 https：{poster}")
+            item = dict(w)
+            item["poster"] = c.get("thumb") or poster
+            item["posterLarge"] = poster or c.get("thumb")
+            item["coverSource"] = c.get("src", "none")
+            if item["poster"]:
+                hit += 1
+            items.append(item)
+        grp = {"year": g["year"], "works": items}
+        if g.get("label"):
+            grp["label"] = g["label"]
+        out_years.append(grp)
+
+    out = {"meta": payload["meta"], "years": out_years}
+    body = json.dumps(out, ensure_ascii=False, separators=(",", ":"))
+    with open(EARLY_OUT, "w", encoding="utf-8") as f:
+        f.write("/* 自动生成，请勿手改。运行 python tools/build.py 重新生成 */\n")
+        f.write("window.GL_EARLY = " + body + ";\n")
+
+    total = sum(len(g["works"]) for g in out_years)
+    rated = sum(1 for g in out_years for w in g["works"] if w["code"] != "N")
+    print(f"\n已生成 {EARLY_OUT}（{os.path.getsize(EARLY_OUT) / 1024:.0f} KB）")
+    print(f"  早期作品 {total} 部，{len(out_years)} 个年份组，"
+          f"已评级 {rated} 部（{round(rated * 100 / total)}%），封面 {hit} 部")
+
+
 def main():
     works = json.load(open(WORKS, encoding="utf-8"))
     covers = json.load(open(COVERS, encoding="utf-8")) if os.path.exists(COVERS) else {"covers": {}}
@@ -191,6 +263,7 @@ def main():
         print(f"  {y['year']}: {n} 部，封面 {c}")
 
     build_movies()
+    build_early()
 
 
 if __name__ == "__main__":

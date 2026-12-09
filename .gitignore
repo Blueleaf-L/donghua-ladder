@@ -23,3 +23,6 @@ node_modules/
 .idea/
 .DS_Store
 Thumbs.db
+
+# 接口缓存（match_cover_pre2015.py 的副产物，只在本地用）
+_work/
