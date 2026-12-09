@@ -390,19 +390,30 @@ js/render.js   所有文案走 GL.t() / GL.tierName() / GL.techName() …
 | robots.txt | 仓库根目录 | 显式放行 Baiduspider / PetalBot，保留对 AI 训练爬虫的屏蔽 |
 | canonical / OG / 结构化数据 | 三个 HTML | 含 1200×630 分享图 `assets/og/cover.png` |
 
-**⚠️ 一个需要手动处理的冲突**
+**⚠️ robots.txt 必须是纯 ASCII**
 
-Cloudflare 的「Managed robots.txt」会把**它自己的规则追加在站点文件前面**，线上 `/robots.txt`
-现在有两份 `User-agent: Baiduspider`：Cloudflare 的 `Disallow: /` 在前，我们的 `Allow: /` 在后。
-多数爬虫按「最具体优先 / Allow 优先」合并，但百度未必这么实现，**很可能仍然抓不到**。
+服务器以 `Content-Type: text/plain` 返回，**不带字符集声明**。文件里只要有中文注释，
+中文 Windows 浏览器会按 GBK 解码，直接显示成「鍥戒骇鍔ㄧ敾澶╂」这种乱码；
+百度这类爬虫对非 ASCII 的处理也不可靠。所以这份文件**只写英文注释**，
+中文说明放在本文档里。（XML 的 sitemap 不受影响，它自带 `encoding="UTF-8"`。）
 
-解法只有关掉那个开关（代码层面绕不过去）：
+**关于 Cloudflare 托管 robots.txt**
 
-> Cloudflare 控制台 → 选中 donghuasite.top → **Security → Bots**（或 **AI Crawl Control**）
-> → 关闭 **Managed robots.txt** / **管理 robots.txt**
+Cloudflare 的「Managed robots.txt」会在站点文件**前面追加**它自己的规则，
+其中把 Baiduspider 和 PetalBot 整段 `Disallow: /` 了 —— 这两个是搜索引擎，不是 AI 爬虫。
+部署中文版时线上确实是两份规则并存（4 KB，`Baiduspider` 出现两次，一 Allow 一 Disallow）。
 
-关掉后线上 robots.txt 只剩我们的版本（约 1.5 KB，含 `Sitemap:` 行）。
-如果以后又想屏蔽 AI 训练爬虫，用仓库里那份 robots.txt，不要再开托管版。
+改成纯 ASCII 后重新部署，线上变成只剩我们那份 80 行（`Baiduspider` 一次、`Sitemap:` 一次）。
+**没有动 Cloudflare 后台**，托管段自己消失了，原因不确定（可能是站点已有 robots.txt 时不再注入，
+也可能是缓存刷新）。所以这条要**定期复查**：
+
+```bash
+curl -s https://donghuasite.top/robots.txt | grep -c Baiduspider   # 应为 1，出现 2 就是又追加了
+```
+
+如果哪天又变回 2，只能去后台关掉开关（代码绕不过去）：
+Cloudflare 控制台 → 选中 donghuasite.top → **Security → Bots**（或 **AI Crawl Control**）
+→ 关闭 **Managed robots.txt**。关掉后想继续屏蔽 AI 训练爬虫，用仓库里这份文件即可，不要再开托管版。
 
 **怎么验证**
 
