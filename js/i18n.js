@@ -12,6 +12,9 @@
 
   var D = {
     zh: {
+      "title.works": "国产动画天梯 · 年度版",
+      "title.movies": "国产动画电影天梯",
+      "title.early": "国产动画早期天梯 · 1979—2014",
       "brand.works": "国产动画天梯",
       "brand.movies": "国产动画电影天梯",
       "brand.early": "国产动画早期天梯",
@@ -85,24 +88,27 @@
     },
 
     en: {
-      "brand.works": "Chinese Animation Ladder",
-      "brand.movies": "Chinese Animation Films",
-      "brand.early": "Early Chinese Animation",
+      "title.works": "Donghua Ladder · Yearly",
+      "title.movies": "Donghua Film Ladder",
+      "title.early": "Early Donghua Ladder · 1979—2014",
+      "brand.works": "Donghua Ladder",
+      "brand.movies": "Donghua Film Ladder",
+      "brand.early": "Early Donghua Ladder",
       "nav.works": "Series",
       "nav.movies": "Films",
       "nav.early": "Early",
       "nav.about": "About",
 
-      "eyebrow.works": "CHINESE ANIMATION · YEARLY LADDER",
-      "eyebrow.movies": "CHINESE ANIMATION · FILM LADDER",
-      "eyebrow.early": "CHINESE ANIMATION · EARLY LADDER",
+      "eyebrow.works": "DONGHUA · YEARLY LADDER",
+      "eyebrow.movies": "DONGHUA · FILM LADDER",
+      "eyebrow.early": "DONGHUA · EARLY LADDER",
       "h1.works": "Yearly Ladder",
       "h1.movies": "Film Ladder",
       "h1.early": "Early Ladder",
 
-      "lead.works": "All {n} Chinese animated series, tiered on the source table's six-level rating — from must-watch down to disaster. Titles from the same year sit together, so a year's overall form reads in one pass.",
-      "lead.movies": "All {n} Chinese animated features, tiered on the same scale. Unrated titles sit at the bottom, with no guesswork.",
-      "lead.early": "{n} Chinese animated series released before 2015, tiered on the same scale. Only about 40% carry a rating, so unrated titles are grouped at the end of each year rather than inferred.",
+      "lead.works": "All {n} donghua series, tiered on the source table's six-level rating — from must-watch down to disaster. Titles from the same year sit together, so a year's overall form reads in one pass.",
+      "lead.movies": "All {n} donghua films, tiered on the same scale. Unrated titles sit at the bottom, with no guesswork.",
+      "lead.early": "{n} donghua series released before 2015, tiered on the same scale. Only about 40% carry a rating, so unrated titles are grouped at the end of each year rather than inferred.",
 
       "stat.works": "Titles",
       "stat.films": "Films",
@@ -337,7 +343,7 @@
     if (GL.lang === "en") {
       return [
         ["Data source", "《国产动画电影表（字段补全）》 — " + n.total + " films from " + n.comps + " studios."],
-        ["Why one ladder", "Only a handful of animated features come out each year, so a per-year ladder would be thin and fragmented. Everything sits in a single ladder instead. Span: " + n.span + "."],
+        ["Why one ladder", "Only a handful of donghua films come out each year, so a per-year ladder would be thin and fragmented. Everything sits in a single ladder instead. Span: " + n.span + "."],
         ["Rating basis", "The film table has no “recommendation strength” field, so tiers are not split further."],
         ["Coverage", n.rated + " of " + n.total + " rated (" + pct + "%). Unrated titles stay at the bottom — nothing is inferred."],
         ["Ordering", "Within a tier: newest release first, then by title."],
@@ -412,6 +418,9 @@
     Array.prototype.forEach.call(root.querySelectorAll("[data-i18n-aria]"), function (el) {
       el.setAttribute("aria-label", GL.t(el.getAttribute("data-i18n-aria")));
     });
+    // 标签页标题也跟着切，否则英文界面配一个中文页签很割裂
+    var page = document.documentElement.getAttribute("data-page");
+    if (page) document.title = GL.t("title." + page);
   };
 
   /**

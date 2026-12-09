@@ -339,6 +339,11 @@ docs/               README + 数据契约
 and Big-Faced Cat" 这种结果。题材、技术形态、推荐强度、季数这些**枚举值**要翻，
 因为它们是有限集合，翻得准。
 
+**用词（用户 2026-12-09 明确要求）**：英文一律用 **donghua**，**不要写 “Chinese animation”**
+或 “Chinese animated series”。这是圈内标准叫法，和 anime 之于日本动画同理。
+品牌名用 `Donghua Ladder` / `Donghua Film Ladder` / `Early Donghua Ladder`，
+正文里小写 `donghua`（All 775 donghua series）。页签标题也跟着语言切，靠 `<html data-page>`。
+
 **分层**
 
 ```
