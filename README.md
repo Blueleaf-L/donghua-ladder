@@ -8,6 +8,8 @@
 
 线上：<https://donghuasite.top> · 电影 <https://donghuasite.top/movies> · 早期 <https://donghuasite.top/catalog>
 
+![站点截图](assets/readme/screenshot.png)
+
 ## 本地查看
 
 双击 `index.html` 或 `movies.html` 即可，不需要服务器。

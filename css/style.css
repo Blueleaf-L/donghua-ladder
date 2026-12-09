@@ -428,6 +428,12 @@ html[data-theme="light"] .card-badge{background:rgba(255,255,255,.92);color:#1a2
 .dw-list{display:grid;grid-template-columns:76px 1fr;gap:9px 12px;font-size:12.5px;margin:0}
 .dw-list dt{color:var(--muted);font-size:11.5px}
 .dw-list dd{margin:0;color:var(--ink-2);word-break:break-word}
+/* 外部资料链接（Bangumi 条目） */
+.dw-list a.ext{
+  color:var(--accent);text-decoration:none;
+  border-bottom:1px solid var(--accent-line);padding-bottom:1px;
+}
+.dw-list a.ext:hover{border-bottom-color:var(--accent)}
 
 /* ---------- 站点切换（剧集 / 电影 / 关于） ---------- */
 .rail-links{

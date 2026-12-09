@@ -9,7 +9,8 @@
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
   /** 唯一可变状态。渲染结果由它 + 数据决定。 */
-  var state = { data: null, flat: [], q: "" };
+  var state = { data: null, flat: [], byId: Object.create(null), q: "" };
+  var lastFocus = null;
 
   /* ---------- 渲染 ---------- */
 
@@ -44,7 +45,7 @@
   /* ---------- 抽屉 ---------- */
 
   function openDrawer(id) {
-    var w = state.flat.find(function (x) { return x.id === id; });
+    var w = state.byId[id];
     if (!w) return;
     $("#dwBody").innerHTML = GL.drawerHTML(w);
     showDrawer();
@@ -56,6 +57,7 @@
   }
 
   function showDrawer() {
+    lastFocus = document.activeElement;   // 关闭后把焦点还给它
     $("#drawer").classList.add("open");
     document.body.style.overflow = "hidden";
     $("#dwClose").focus();
@@ -64,6 +66,19 @@
   function closeDrawer() {
     $("#drawer").classList.remove("open");
     document.body.style.overflow = "";
+    if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
+    lastFocus = null;
+  }
+
+  /** Tab 键在抽屉里循环，别跑到底下的页面去。 */
+  function trapTab(e) {
+    var f = $$('#drawer a[href],#drawer button:not([disabled]),#drawer input,' +
+             '#drawer select,#drawer textarea,#drawer [tabindex]:not([tabindex="-1"])')
+      .filter(function (el) { return el.offsetParent !== null; });
+    if (!f.length) return;
+    var first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   }
 
   /* ---------- 搜索 ---------- */
@@ -77,7 +92,7 @@
       $$(".tier", sec).forEach(function (tier) {
         var tv = 0;
         $$(".card", tier).forEach(function (c) {
-          var w = state.flat.find(function (x) { return x.id === c.dataset.id; });
+          var w = state.byId[c.dataset.id];
           var ok = !kw || (w && GL.searchText(w).indexOf(kw) >= 0);
           c.style.display = ok ? "" : "none";
           if (ok) tv++;
@@ -139,6 +154,7 @@
     $("#dwMask").addEventListener("click", closeDrawer);
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape") closeDrawer();
+      if (e.key === "Tab" && $("#drawer").classList.contains("open")) trapTab(e);
       if (e.key === "/" && document.activeElement !== $("#q")) {
         e.preventDefault();
         $("#q").focus();
@@ -192,6 +208,7 @@
     // 数据本身按时间正序存储（便于 diff 与增量），展示顺序在这里决定。
     state.data.years.sort(function (a, b) { return b.year - a.year; });
     state.flat = GL.flatten(state.data.years);
+    state.flat.forEach(function (w) { state.byId[w.id] = w; });
     GL.initLang();
     GL.applyI18n(document);
     paint();

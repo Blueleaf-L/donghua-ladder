@@ -98,6 +98,7 @@ def merge(works, covers):
             item["poster"] = c.get("thumb") or poster
             item["posterLarge"] = poster or c.get("thumb")
             item["coverSource"] = c.get("src", "none")
+            item["bgmId"] = c.get("sid")   # 详情里回链 Bangumi，方便核对
             if item["poster"]:
                 hit += 1
             items.append(item)
@@ -154,6 +155,7 @@ def build_movies():
         item["poster"] = c.get("thumb") or poster
         item["posterLarge"] = poster or c.get("thumb")
         item["coverSource"] = c.get("src", "none")
+        item["bgmId"] = c.get("sid")
         if item["poster"]:
             hit += 1
         items.append(item)
@@ -217,6 +219,7 @@ def build_early():
             item["poster"] = c.get("thumb") or poster
             item["posterLarge"] = poster or c.get("thumb")
             item["coverSource"] = c.get("src", "none")
+            item["bgmId"] = c.get("sid")   # 详情里回链 Bangumi，方便核对
             if item["poster"]:
                 hit += 1
             items.append(item)

@@ -14,6 +14,13 @@
 
   function shows(v) { return !v || v === "—" ? "" : v; }
 
+  /** 回链 Bangumi 条目。只对得上封面的作品有 id，没有就不渲染这一行。 */
+  GL.bgmLink = function (id) {
+    var url = "https://bgm.tv/subject/" + encodeURIComponent(id);
+    return '<a class="ext" href="' + url + '" target="_blank" rel="noopener noreferrer">bgm.tv/subject/' +
+      GL.esc(id) + '</a>';
+  };
+
   /** 六档分布条：按部数分配宽度，颜色取档位变量。 */
   GL.segmentsHTML = function (works) {
     var cnt = GL.tierCounts(works);
@@ -167,6 +174,7 @@
         '<dt>' + GL.esc(GL.t("drawer.tech")) + '</dt><dd>' + GL.esc(GL.techName(w.tech) || "—") + '</dd>' +
         '<dt>' + GL.esc(GL.t("drawer.genre")) + '</dt><dd>' + GL.esc(GL.genreName(w.genre) || "—") + '</dd>' +
         (shows(w.note) ? '<dt>' + GL.esc(GL.t("drawer.note")) + '</dt><dd>' + GL.esc(w.note) + '</dd>' : '') +
+        (w.bgmId ? '<dt>Bangumi</dt><dd>' + GL.bgmLink(w.bgmId) + '</dd>' : '') +
       '</dl>';
   };
 
@@ -278,6 +286,7 @@
         '<dt>' + GL.esc(GL.t("drawer.adapt")) + '</dt><dd>' + GL.esc(GL.genreName(m.genre) || "—") + '</dd>' +
         '<dt>' + GL.esc(GL.t("drawer.theme")) + '</dt><dd>' + GL.esc(GL.themeName(m.theme) || "—") + '</dd>' +
         (shows(m.related) ? '<dt>' + GL.esc(GL.t("drawer.related")) + '</dt><dd>' + GL.esc(m.related) + '</dd>' : '') +
+        (m.bgmId ? '<dt>Bangumi</dt><dd>' + GL.bgmLink(m.bgmId) + '</dd>' : '') +
       '</dl>' +
       (shows(m.synopsis) ? '<p class="dw-syn">' + GL.esc(m.synopsis) + '</p>' : '');
   };
@@ -336,6 +345,7 @@
         '<dt>' + GL.esc(GL.t("drawer.tech")) + '</dt><dd>' + GL.esc(GL.techName(w.tech) || "—") + '</dd>' +
         '<dt>' + GL.esc(GL.t("drawer.genre")) + '</dt><dd>' + GL.esc(GL.genreName(w.genre) || "—") + '</dd>' +
         (shows(w.note) ? '<dt>' + GL.esc(GL.t("drawer.note")) + '</dt><dd>' + GL.esc(w.note) + '</dd>' : '') +
+        (w.bgmId ? '<dt>Bangumi</dt><dd>' + GL.bgmLink(w.bgmId) + '</dd>' : '') +
       '</dl>';
   };
 

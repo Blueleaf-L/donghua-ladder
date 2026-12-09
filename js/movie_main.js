@@ -9,7 +9,8 @@
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
   /** 唯一可变状态。渲染结果由它 + 数据决定。 */
-  var state = { movies: [], q: "" };
+  var state = { movies: [], byId: Object.create(null), q: "" };
+  var lastFocus = null;
 
   /* ---------- 渲染 ---------- */
 
@@ -41,7 +42,7 @@
   /* ---------- 抽屉 ---------- */
 
   function openDrawer(id) {
-    var m = state.movies.find(function (x) { return x.id === id; });
+    var m = state.byId[id];
     if (!m) return;
     $("#dwBody").innerHTML = GL.movieDrawerHTML(m);
     showDrawer();
@@ -53,6 +54,7 @@
   }
 
   function showDrawer() {
+    lastFocus = document.activeElement;   // 关闭后把焦点还给它
     $("#drawer").classList.add("open");
     document.body.style.overflow = "hidden";
     $("#dwClose").focus();
@@ -61,6 +63,19 @@
   function closeDrawer() {
     $("#drawer").classList.remove("open");
     document.body.style.overflow = "";
+    if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
+    lastFocus = null;
+  }
+
+  /** Tab 键在抽屉里循环，别跑到底下的页面去。 */
+  function trapTab(e) {
+    var f = $$('#drawer a[href],#drawer button:not([disabled]),#drawer input,' +
+             '#drawer select,#drawer textarea,#drawer [tabindex]:not([tabindex="-1"])')
+      .filter(function (el) { return el.offsetParent !== null; });
+    if (!f.length) return;
+    var first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   }
 
   /* ---------- 搜索 ---------- */
@@ -72,7 +87,7 @@
     $$(".tier").forEach(function (tier) {
       var tv = 0;
       $$(".card", tier).forEach(function (c) {
-        var m = state.movies.find(function (x) { return x.id === c.dataset.id; });
+        var m = state.byId[c.dataset.id];
         var ok = !kw || (m && GL.movieSearchText(m).indexOf(kw) >= 0);
         c.style.display = ok ? "" : "none";
         if (ok) tv++;
@@ -123,6 +138,7 @@
     $("#aboutBtn").addEventListener("click", openAbout);
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape") closeDrawer();
+      if (e.key === "Tab" && $("#drawer").classList.contains("open")) trapTab(e);
       if (e.key === "/" && document.activeElement !== $("#q")) {
         e.preventDefault();
         $("#q").focus();
@@ -161,6 +177,7 @@
       return;
     }
     state.movies = window.GL_MOVIES.movies;
+    state.movies.forEach(function (m) { state.byId[m.id] = m; });
     GL.initLang();
     GL.applyI18n(document);
     paint();

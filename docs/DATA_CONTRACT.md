@@ -171,6 +171,7 @@ window.GL_DATA = {
 | `poster` | 页面实际加载的封面（优先缩略图） |
 | `posterLarge` | 详情抽屉用的大图 |
 | `coverSource` | 来自 `covers.json` 的 `src`，缺省为 `none` |
+| `bgmId` | Bangumi 条目号（来自封面文件的 `sid`）。详情抽屉用它回链 `bgm.tv/subject/<id>`；没有封面的作品没有这个字段 |
 
 ## 校验
 
