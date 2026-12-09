@@ -49,6 +49,12 @@ jobs:
       - name: 打包 dist
         run: python tools/deploy.py
 
+      # 页面内容是 JS 注入的，原始 HTML 只有 5 KB 壳子，百度不会执行 JS。
+      # 这一步用无头 Chrome 把渲染后的 DOM 存回静态文件，让爬虫能直接读到 775 部作品。
+      # 没有 Chrome 时脚本会跳过并提示，不阻断部署。
+      - name: 预渲染首屏
+        run: python tools/prerender.py
+
       # wrangler 版本与本地对齐，避免 CI 上自动升级到不兼容的新版
       - name: 部署到 Worker
         uses: cloudflare/wrangler-action@v3

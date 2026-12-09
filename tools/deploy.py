@@ -39,7 +39,50 @@ FILES = [
     ("assets/logo/logo-tile.png", "assets/logo/logo-tile.png"),
     ("assets/logo/favicon.png", "assets/logo/favicon.png"),
     ("assets/logo/apple-touch.png", "assets/logo/apple-touch.png"),
+    # 社交分享卡片（tools/make_og.py 生成，1200×630）
+    ("assets/og/cover.png", "assets/og/cover.png"),
+    # 搜索收录：robots.txt 接管 Cloudflare 托管版（那份会屏蔽 Baiduspider）
+    ("robots.txt", "robots.txt"),
 ]
+
+
+def last_commit_date():
+    """站点内容的最后改动日期。取不到就用今天 —— sitemap 的 lastmod 宁新旧不假。"""
+    import datetime
+    import subprocess
+    try:
+        out = subprocess.check_output(
+            ["git", "log", "-1", "--format=%cs"], cwd=ROOT,
+            stderr=subprocess.DEVNULL, timeout=10).decode().strip()
+        if out:
+            return out
+    except Exception:
+        pass
+    return datetime.date.today().isoformat()
+
+
+def write_sitemap():
+    """三个页面。作品独立页以后加进来时，在这里追加 URL 即可。"""
+    import datetime
+    urls = [
+        ("https://donghuasite.top/", "1.0", "daily"),
+        ("https://donghuasite.top/movies", "0.8", "weekly"),
+        ("https://donghuasite.top/catalog", "0.8", "weekly"),
+    ]
+    stamp = last_commit_date()
+    body = ['<?xml version="1.0" encoding="UTF-8"?>',
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for loc, prio, freq in urls:
+        body.append("  <url>")
+        body.append(f"    <loc>{loc}</loc>")
+        body.append(f"    <lastmod>{stamp}</lastmod>")
+        body.append(f"    <changefreq>{freq}</changefreq>")
+        body.append(f"    <priority>{prio}</priority>")
+        body.append("  </url>")
+    body.append("</urlset>")
+    with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write("\n".join(body) + "\n")
+    print(f"  {'sitemap.xml':28s} {len(urls)} 个 URL，lastmod {stamp}")
 
 
 def main():
@@ -59,6 +102,8 @@ def main():
         size = os.path.getsize(d)
         total += size
         print(f"  {dst:28s} {size / 1024:7.1f} KB")
+
+    write_sitemap()
 
     # 打包前的自检：页面引用的四个脚本必须都在
     missing = [dst for _, dst in FILES
