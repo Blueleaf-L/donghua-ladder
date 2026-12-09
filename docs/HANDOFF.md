@@ -376,6 +376,55 @@ js/render.js   所有文案走 GL.t() / GL.tierName() / GL.techName() …
 **没做的**：英文版不是独立页面，没有 hreflang，搜索引擎只会索引中文版。
 要做 SEO 得给每种语言出静态页面，那是另一件事。
 
+## 搜索收录（2026-12-09 做了一半）
+
+站点原来的问题是双重的：**内容全靠 JS 注入**（HTML 只有 5 KB 壳子，百度不执行 JS，看到白页），
+**每部作品没有独立网址**（1184 个长尾搜索需求全部接不住）。这次只做了前一半。
+
+**已经做了**
+
+| 项 | 位置 | 说明 |
+|---|---|---|
+| 预渲染 | `tools/prerender.py` | 无头 Chrome 跑完 JS，把最终 DOM 写回静态文件。首页 5 KB → 315 KB，775 张卡片都在 HTML 里。CI 里在打包后、上传前执行；找不到 Chrome 就跳过并提示，不阻断部署 |
+| sitemap | `tools/deploy.py` 生成 | 3 个 URL，`lastmod` 取最后提交日期 |
+| robots.txt | 仓库根目录 | 显式放行 Baiduspider / PetalBot，保留对 AI 训练爬虫的屏蔽 |
+| canonical / OG / 结构化数据 | 三个 HTML | 含 1200×630 分享图 `assets/og/cover.png` |
+
+**⚠️ 一个需要手动处理的冲突**
+
+Cloudflare 的「Managed robots.txt」会把**它自己的规则追加在站点文件前面**，线上 `/robots.txt`
+现在有两份 `User-agent: Baiduspider`：Cloudflare 的 `Disallow: /` 在前，我们的 `Allow: /` 在后。
+多数爬虫按「最具体优先 / Allow 优先」合并，但百度未必这么实现，**很可能仍然抓不到**。
+
+解法只有关掉那个开关（代码层面绕不过去）：
+
+> Cloudflare 控制台 → 选中 donghuasite.top → **Security → Bots**（或 **AI Crawl Control**）
+> → 关闭 **Managed robots.txt** / **管理 robots.txt**
+
+关掉后线上 robots.txt 只剩我们的版本（约 1.5 KB，含 `Sitemap:` 行）。
+如果以后又想屏蔽 AI 训练爬虫，用仓库里那份 robots.txt，不要再开托管版。
+
+**怎么验证**
+
+```bash
+curl -s https://donghuasite.top/robots.txt | grep -c "Baiduspider"   # 应为 1
+curl -s https://donghuasite.top/sitemap.xml                          # 应为 3 个 <url>
+curl -s https://donghuasite.top/ | grep -c 'class="card"'            # 应为 775
+```
+
+**还没做（真正的长尾流量在这里）**
+
+每部作品的独立页 `/w/W2015-001`。现在 1184 部作品共用三个列表页，
+搜「镇魂街 第四季 怎么样」永远落不到站内。做法：构建时为每部作品生成静态页，
+带 title/description/封面/档位/同系列推荐/JSON-LD，sitemap 扩到 1184 个 URL。
+预估工作量半天到一天，是下一步最值得做的事。
+
+**提交入口**（需要账号，代码做不了）
+
+- Google Search Console：添加资源 → 验证（DNS TXT）→ 提交 sitemap
+- Bing Webmaster Tools：同上
+- 百度搜索资源平台：站点验证（文件或 CNAME）→ 提交 sitemap
+
 ## 关键决策（别推翻，有原因）
 
 **1. 评级强度是跨档位的连续刻度，不是档位内细分**
