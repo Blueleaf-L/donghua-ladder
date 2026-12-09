@@ -30,6 +30,11 @@ FILES = [
     ("js/movie_main.js", "js/movie_main.js"),
     ("data/works.js", "data/works.js"),
     ("data/movies.js", "data/movies.js"),
+    # 站点图标（tools/make_logo.py 生成）。logo.png / logo-1024.png 是透明底原图，
+    # 页面暂时没用到，不进包，省 480 KB。
+    ("assets/logo/logo-tile.png", "assets/logo/logo-tile.png"),
+    ("assets/logo/favicon.png", "assets/logo/favicon.png"),
+    ("assets/logo/apple-touch.png", "assets/logo/apple-touch.png"),
 ]
 
 

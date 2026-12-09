@@ -10,14 +10,15 @@
 /* 主题初始化必须早于样式渲染，否则首屏会闪一下白 */
 (function(){try{var t=localStorage.getItem("gl-theme");document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="dark"?"#0f1318":"#f3f5f7");}catch(e){}})();
 </script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232b4a63'/%3E%3Cpath d='M9 23h3v-6H9zm5.5 0h3V12h-3zm5.5 0h3V7h-3z' fill='%23cfe3f2'/%3E%3C/svg%3E">
+<link rel="icon" href="assets/logo/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/logo/apple-touch.png">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <aside class="rail" aria-label="主导航">
   <a class="rail-brand" href="#top" aria-label="回到顶部">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4V12H4zm6 0h4V7h-4zm6 0h4V4h-4z"/></svg>
+    <img src="assets/logo/logo-tile.png" alt="国产动画天梯" width="40" height="40">
   </a>
   <nav class="rail-links" aria-label="站点切换">
     <a class="rl" href="index.html" aria-current="page">
