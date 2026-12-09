@@ -5,14 +5,18 @@
 (function (GL) {
   "use strict";
 
-  /** 六档评级，从高到低。code 是数据里的代号，varName 是样式变量。 */
+  /**
+   * 六档评级，从高到低。code 是数据里的代号，varName 是样式变量。
+   * 档位名称和描述**不在这里**——它们随语言变化，放在 js/i18n.js 的 TIER_TEXT，
+   * 用 GL.tierName(code) / GL.tierDesc(code) 取。这里只留与语言无关的判定数据。
+   */
   GL.TIERS = [
-    { code: "S", name: "年度推荐", desc: "当年必看，天花板", varName: "--t-s" },
-    { code: "A", name: "佳作",     desc: "整体优秀，值得追", varName: "--t-a" },
-    { code: "B", name: "还行",     desc: "中规中矩，能下饭", varName: "--t-b" },
-    { code: "C", name: "能看",     desc: "有亮点也有硬伤",   varName: "--t-c" },
-    { code: "D", name: "拉了",     desc: "明显拉胯",        varName: "--t-d" },
-    { code: "F", name: "史",       desc: "灾难级，慎入",     varName: "--t-f" }
+    { code: "S", varName: "--t-s" },
+    { code: "A", varName: "--t-a" },
+    { code: "B", varName: "--t-b" },
+    { code: "C", varName: "--t-c" },
+    { code: "D", varName: "--t-d" },
+    { code: "F", varName: "--t-f" }
   ];
 
   /** 档位顺序，用于排序与展示。N（未评级）永远排在最后。 */
@@ -129,10 +133,15 @@
   };
 
   /** 卡片副标题：只取第一家公司的简称，优先公司。 */
-  GL.subLine = function (w) {
+  /**
+   * 卡片副标题。tech 由调用方传入译好的形态名 —— 领域层不依赖语言，
+   * 否则同一条数据在不同语言下会被算成「不同结果」，破坏纯函数约定。
+   */
+  GL.subLine = function (w, techText) {
     var parts = [];
     if (w.companies && w.companies.length) parts.push(w.companies[0]);
-    if (w.tech && w.tech !== "—") parts.push(w.tech);
+    var tech = techText != null ? techText : w.tech;
+    if (tech && tech !== "—") parts.push(tech);
     return parts.join(" · ");
   };
 

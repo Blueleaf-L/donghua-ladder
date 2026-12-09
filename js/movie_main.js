@@ -32,8 +32,10 @@
     $("#s1").textContent = total;
     $("#s2").textContent = comps;
     $("#s3").textContent = rated;
-    $("#railFoot").innerHTML = total + "<br>部";
-    $("#footStats").textContent = "共 " + total + " 部 · " + comps + " 家公司 · 已评级 " + rated + " 部";
+    $("#railFoot").innerHTML = total + "<br>" + GL.esc(GL.t("unit.suffix"));
+    $("#footStats").textContent = GL.t("foot.movies", { n: total, c: comps, r: rated, span: span });
+    var lead = $("#lead");
+    if (lead) lead.innerHTML = GL.leadHTML("lead.movies", total, "kMovies");
   }
 
   /* ---------- 抽屉 ---------- */
@@ -139,6 +141,7 @@
     });
 
     $("#themeBtn").addEventListener("click", toggleTheme);
+    GL.bindLang(function () { closeDrawer(); paint(); });
 
     if (window.IntersectionObserver) {
       var io = new IntersectionObserver(function (es) {
@@ -158,6 +161,8 @@
       return;
     }
     state.movies = window.GL_MOVIES.movies;
+    GL.initLang();
+    GL.applyI18n(document);
     paint();
     bind();
   }

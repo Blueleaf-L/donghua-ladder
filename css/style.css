@@ -138,6 +138,8 @@ html[data-theme="light"] .pagebar{background:rgba(255,255,255,.9);border-bottom-
   font-size:12.5px;outline:none;transition:border-color .15s,box-shadow .15s;
 }
 .search input::placeholder{color:var(--faint)}
+/* 英文占位比中文长，输入框跟着放宽一档 */
+html[data-lang="en"] .search input{width:248px}
 .search input:focus{border-color:var(--accent-line);box-shadow:var(--ring)}
 .search .clr{
   position:absolute;right:6px;width:20px;height:20px;border-radius:6px;border:0;
@@ -154,6 +156,14 @@ html[data-theme="light"] .pagebar{background:rgba(255,255,255,.9);border-bottom-
 .ic-sun{display:none}
 html[data-theme="light"] .ic-sun{display:block}
 html[data-theme="light"] .ic-moon{display:none}
+
+/* 语言切换：比图标按钮宽一点，显示的是「目标语言」 */
+.langbtn{
+  width:auto;min-width:34px;padding:0 9px;
+  font-size:11px;font-weight:700;letter-spacing:.04em;
+  font-variant-numeric:tabular-nums;
+  flex:0 0 auto;white-space:nowrap;
+}
 
 /* ---------- 容器 ---------- */
 .shell{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad) 60px}
@@ -470,9 +480,12 @@ html[data-theme="light"] .card-badge{background:rgba(255,255,255,.92);color:#1a2
 }
 @media (max-width:560px){
   .hero{padding:26px 0 18px;gap:20px}
-  .pb-brand span{display:none}
+  .pb-brand #pbYears,
+  .pb-brand #pbSpan{display:none}
   .stat .n{font-size:22px}
-  .search input{width:132px}
+  .search input{width:150px}
+  /* 英文品牌名太长，窄屏下让位给搜索框 */
+  html[data-lang="en"] .pb-brand{display:none}
   .tier{grid-template-columns:32px 1fr;gap:0 10px}
   .dist-rows{grid-template-columns:1fr}
   .tier-dot{width:26px;height:26px;font-size:11px;border-radius:8px}

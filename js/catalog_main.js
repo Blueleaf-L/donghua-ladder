@@ -38,8 +38,10 @@
     $("#s1").textContent = total;
     $("#s2").textContent = comps;
     $("#s3").textContent = rated;
-    $("#railFoot").innerHTML = total + "<br>部";
-    $("#footStats").textContent = "共 " + total + " 部 · " + comps + " 家公司 · 已评级 " + rated + " 部";
+    $("#railFoot").innerHTML = total + "<br>" + GL.esc(GL.t("unit.suffix"));
+    $("#footStats").textContent = GL.t("foot.early", { n: total, c: comps, r: rated, span: span });
+    var lead = $("#lead");
+    if (lead) lead.innerHTML = GL.leadHTML("lead.early", total, "kWorks");
   }
 
   /* ---------- 抽屉 ---------- */
@@ -162,6 +164,7 @@
     });
 
     $("#themeBtn").addEventListener("click", toggleTheme);
+    GL.bindLang(function () { closeDrawer(); paint(); });
 
     if (window.IntersectionObserver) {
       var io = new IntersectionObserver(function (es) {
@@ -184,6 +187,8 @@
     // 年份从新到旧：2014 排最上面，越往下越早
     state.data.years.sort(function (a, b) { return b.year - a.year; });
     // 展平时带上年份与年份标签，抽屉里显示原始年份（跨年作品用 1979—1988）
+    GL.initLang();
+    GL.applyI18n(document);
     state.flat = [];
     state.data.years.forEach(function (g) {
       g.works.forEach(function (w) {

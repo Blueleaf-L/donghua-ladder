@@ -26,6 +26,7 @@
     var all = state.flat;
     var works = all.length;
     var comps = GL.countCompanies(all);
+    var rated = works - GL.tierCounts(all).N;
     var ys = state.data.years;
     var span = ys[ys.length - 1].year + "—" + ys[0].year;
     $("#kWorks").textContent = works;
@@ -34,9 +35,10 @@
     $("#s1").textContent = works;
     $("#s2").textContent = comps;
     $("#s3").textContent = state.data.years.length;
-    $("#railFoot").innerHTML = works + "<br>部";
-    $("#footStats").textContent = "共 " + works + " 部 · " + comps + " 家公司 · " +
-      state.data.years.map(function (y) { return y.year; }).join(" / ");
+    $("#railFoot").innerHTML = works + "<br>" + GL.esc(GL.t("unit.suffix"));
+    $("#footStats").textContent = GL.t("foot.works", { n: works, c: comps, r: rated });
+    var lead = $("#lead");
+    if (lead) lead.innerHTML = GL.leadHTML("lead.works", works, "kWorks");
   }
 
   /* ---------- 抽屉 ---------- */
@@ -156,6 +158,7 @@
 
     $("#themeBtn").addEventListener("click", toggleTheme);
     $("#aboutBtn").addEventListener("click", openAbout);
+    GL.bindLang(function () { closeDrawer(); paint(); });
 
     $$(".tab").forEach(function (t) {
       t.addEventListener("click", function () {
@@ -189,6 +192,8 @@
     // 数据本身按时间正序存储（便于 diff 与增量），展示顺序在这里决定。
     state.data.years.sort(function (a, b) { return b.year - a.year; });
     state.flat = GL.flatten(state.data.years);
+    GL.initLang();
+    GL.applyI18n(document);
     paint();
     bind();
   }

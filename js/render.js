@@ -28,11 +28,11 @@
   /** 单部作品卡片。无封面时用档位色首字占位。强度由上方子标题表达，卡片上不再重复角标。 */
   GL.cardHTML = function (w) {
     var has = !!w.poster;
-    var sub = GL.subLine(w);
+    var sub = GL.subLine(w, GL.techName(w.tech));
     return '<button class="card" data-id="' + GL.esc(w.id) + '" aria-label="' + GL.esc(w.title) + '">' +
       '<div class="card-cover">' +
         (has
-          ? '<img src="' + GL.esc(w.poster) + '" alt="' + GL.esc(w.title) + ' 封面" loading="lazy" decoding="async">'
+          ? '<img src="' + GL.esc(w.poster) + '" alt="' + GL.esc(GL.t("card.coverAlt", { title: w.title })) + '" loading="lazy" decoding="async">'
           : '<div class="card-no"><span>' + GL.esc(String(w.title).slice(0, 1)) + '</span></div>') +
       '</div>' +
       '<p class="card-title">' + GL.esc(w.title) + '</p>' +
@@ -56,8 +56,8 @@
         var def = GL.LEVELS.filter(function (d) { return d.level === lv; })[0];
         var arr = groups[lv];
         var head = def && def.label
-          ? '<div class="sub-head"><span class="sub-name">' + GL.esc(def.label) + '</span>' +
-            '<span class="sub-count">' + arr.length + ' 部</span></div>'
+          ? '<div class="sub-head"><span class="sub-name">' + GL.esc(GL.strengthName(def.label)) + '</span>' +
+            '<span class="sub-count">' + GL.esc(GL.t("unit.titleCount", { n: arr.length })) + '</span></div>'
           : '';
         return '<div class="sublevel" data-level="' + lv + '">' + head +
           '<div class="grid">' + arr.map(GL.cardHTML).join("") + '</div></div>';
@@ -81,9 +81,9 @@
       '<div class="tier-axis"><div class="tier-dot">' + (t ? t.code : "—") + '</div></div>' +
       '<div class="tier-body">' +
         '<div class="tier-head">' +
-          '<span class="tier-name">' + (t ? t.name : "未评级") + '</span>' +
-          '<span class="tier-desc">' + (t ? t.desc : "原表空白，不推断") + '</span>' +
-          '<span class="tier-count"><b>' + items.length + '</b> 部</span>' +
+          '<span class="tier-name">' + GL.esc(GL.tierName(code)) + '</span>' +
+          '<span class="tier-desc">' + GL.esc(GL.tierDesc(code)) + '</span>' +
+          '<span class="tier-count"><b>' + items.length + '</b> ' + GL.esc(GL.t("unit.suffix")) + '</span>' +
         '</div>' +
         body +
       '</div></section>';
@@ -102,8 +102,8 @@
       '<div class="year-head">' +
         '<div class="year-num' + (y.label ? ' is-span' : '') + '">' + GL.esc(label) + '</div>' +
         '<div class="year-meta">' +
-          '<span class="t">' + y.works.length + ' 部作品 · ' + comps + ' 家公司</span>' +
-          '<span class="d">已评级 ' + rated + ' 部 · 未评级 ' + g.N.length + ' 部</span>' +
+          '<span class="t">' + GL.esc(GL.t("unit.workLine", { n: y.works.length, c: comps })) + '</span>' +
+          '<span class="d">' + GL.esc(GL.t("unit.ratedLine", { a: rated, b: g.N.length })) + '</span>' +
         '</div>' +
       '</div>' +
       '<div class="tiers">' + tiers + '</div>' +
@@ -123,9 +123,9 @@
         '<span>' + y.works.length + '</span></div>';
     }).join("");
     var legend = GL.TIERS.map(function (t) {
-      return '<span><i style="background:var(' + t.varName + ')"></i>' + t.code + ' ' + t.name + '</span>';
-    }).join("") + '<span><i style="background:var(--t-n)"></i>未评级</span>';
-    return '<div class="dist-t"><b>每年评级分布</b><span>按部数</span></div>' +
+      return '<span><i style="background:var(' + t.varName + ')"></i>' + t.code + ' ' + GL.esc(GL.tierName(t.code)) + '</span>';
+    }).join("") + '<span><i style="background:var(--t-n)"></i>' + GL.esc(GL.t("tiertag.unrated")) + '</span>';
+    return '<div class="dist-t"><b>' + GL.esc(GL.t("dist.perYear")) + '</b><span>' + GL.esc(GL.t("dist.byCount")) + '</span></div>' +
       '<div class="dist-rows">' + rows + '</div>' +
       '<div class="dist-legend">' + legend + '</div>';
   };
@@ -134,7 +134,7 @@
   GL.navHTML = function (years) {
     return years.map(function (y, i) {
       return '<button class="yn" data-year="' + y.year + '" aria-current="' + (i === 0) + '">' +
-        '<b>' + y.year + '</b><span>' + y.works.length + ' 部</span>' +
+        '<b>' + y.year + '</b><span>' + GL.esc(GL.t("unit.titleCount", { n: y.works.length })) + '</span>' +
         '<span class="yn-bar">' + GL.segmentsHTML(y.works) + '</span></button>';
     }).join("");
   };
@@ -152,44 +152,34 @@
       '</div>' +
       '<h3 class="dw-title" id="dwTitle">' + GL.esc(w.title) + '</h3>' +
       '<p class="dw-series">' + GL.esc(w.series || "") +
-        (shows(w.season) ? " · " + GL.esc(w.season) : "") + '</p>' +
+        (shows(w.season) ? " · " + GL.esc(GL.seasonName(w.season)) : "") + '</p>' +
       '<div class="dw-tags" style="--tc:' + tc + '">' +
-        (t ? '<span class="tag tier">' + t.code + ' · ' + t.name + '</span>'
-           : '<span class="tag tier">未评级</span>') +
-        (shows(w.strength) ? '<span class="tag">' + GL.esc(w.strength) + '</span>' : '') +
-        (shows(w.tech) ? '<span class="tag">' + GL.esc(w.tech) + '</span>' : '') +
-        (shows(w.genre) ? '<span class="tag">' + GL.esc(w.genre) + '</span>' : '') +
+        (t ? '<span class="tag tier">' + t.code + ' · ' + GL.esc(GL.tierName(t.code)) + '</span>'
+           : '<span class="tag tier">' + GL.esc(GL.t("tiertag.unrated")) + '</span>') +
+        (shows(w.strength) ? '<span class="tag">' + GL.esc(GL.strengthName(w.strength)) + '</span>' : '') +
+        (shows(w.tech) ? '<span class="tag">' + GL.esc(GL.techName(w.tech)) + '</span>' : '') +
+        (shows(w.genre) ? '<span class="tag">' + GL.esc(GL.genreName(w.genre)) + '</span>' : '') +
       '</div>' +
       '<dl class="dw-list">' +
-        '<dt>年份</dt><dd>' + w.year + '</dd>' +
-        '<dt>公司</dt><dd>' + (w.companies && w.companies.length ? GL.esc(w.companies.join("、")) : "—") + '</dd>' +
-        '<dt>导演</dt><dd>' + GL.esc(w.director || "—") + '</dd>' +
-        '<dt>形态</dt><dd>' + GL.esc(w.tech || "—") + '</dd>' +
-        '<dt>题材</dt><dd>' + GL.esc(w.genre || "—") + '</dd>' +
-        (shows(w.note) ? '<dt>备注</dt><dd>' + GL.esc(w.note) + '</dd>' : '') +
+        '<dt>' + GL.esc(GL.t("drawer.year")) + '</dt><dd>' + w.year + '</dd>' +
+        '<dt>' + GL.esc(GL.t("drawer.company")) + '</dt><dd>' + (w.companies && w.companies.length ? GL.esc(w.companies.join(GL.t("join.comma"))) : "—") + '</dd>' +
+        '<dt>' + GL.esc(GL.t("drawer.director")) + '</dt><dd>' + GL.esc(w.director || "—") + '</dd>' +
+        '<dt>' + GL.esc(GL.t("drawer.tech")) + '</dt><dd>' + GL.esc(GL.techName(w.tech) || "—") + '</dd>' +
+        '<dt>' + GL.esc(GL.t("drawer.genre")) + '</dt><dd>' + GL.esc(GL.genreName(w.genre) || "—") + '</dd>' +
+        (shows(w.note) ? '<dt>' + GL.esc(GL.t("drawer.note")) + '</dt><dd>' + GL.esc(w.note) + '</dd>' : '') +
       '</dl>';
   };
 
   /** 剧集站的「关于」。数字全部来自传入的数据，不硬编码。 */
   GL.aboutHTML = function (years) {
     var all = GL.flatten(years);
-    var total = all.length;
-    var comps = GL.countCompanies(all);
-    var cov = GL.countCovers(all);
-    var items = [
-      ["数据来源", "源自《国产动画（更新至 2026 年）》。原表 1,081 条作品行经扁平化、去重、拆表后按年份切片："
-        + "作品主表存作品，公司表存公司，关系表负责两者关联。"],
-      ["范围", "只取年份精确等于该年的作品。2027、至今、年份存疑的条目不在内。合计 " + total + " 部，涉及 " + comps + " 家公司。"],
-      ["六档评级", "沿用原表判断，从年度推荐（S）到史（F）。同一档内部按「评级强度」排序，"
-        + "仅为稳定展示，不代表更细的质量差异。原表空白的保留为「未评级」。"],
-      ["封面", "来自 Animeko 公开接口（数据源为 Bangumi）与 AniList 公开条目，只保存封面链接、不转存原图，页面按需加载。"
-        + "目前 " + cov + "/" + total + " 部有封面（" + Math.round(cov * 100 / total) + "%），其余用档位色首字占位。"],
-      ["季数怎么对", "匹配时对季数做强校验：「第几季」「上/中/下篇」「年番几」必须和目标完全一致，且作品名主体一致才算命中。"
-        + "系列总条目、别的季、只有篇章名的条目一律不用 ——「镇魂街 第四季」只认第四季，不会拿第一季顶上。"],
-      ["免责声明", "评级是原表的主观判断，不代表客观质量，请以实际观看体验为主。"]
-    ];
-    var html = '<h3 class="dw-title" id="dwTitle">关于剧集</h3>' +
-      '<p class="dw-series">口径 · 来源 · 声明</p>' +
+    var items = GL.aboutWorks({
+      total: all.length,
+      comps: GL.countCompanies(all),
+      cov: GL.countCovers(all)
+    });
+    var html = '<h3 class="dw-title" id="dwTitle">' + GL.esc(GL.t("about.title.works")) + '</h3>' +
+      '<p class="dw-series">' + GL.esc(GL.t("about.sub")) + '</p>' +
       '<dl class="dw-list" style="grid-template-columns:1fr">';
     items.forEach(function (it) {
       html += '<dt style="margin-top:14px">' + GL.esc(it[0]) + '</dt><dd>' + GL.esc(it[1]) + '</dd>';
@@ -211,7 +201,7 @@
     return '<button class="card" data-id="' + GL.esc(m.id) + '" aria-label="' + GL.esc(m.title) + '">' +
       '<div class="card-cover">' +
         (has
-          ? '<img src="' + GL.esc(m.poster) + '" alt="' + GL.esc(m.title) + ' 封面" loading="lazy" decoding="async">'
+          ? '<img src="' + GL.esc(m.poster) + '" alt="' + GL.esc(GL.t("card.coverAlt", { title: m.title })) + '" loading="lazy" decoding="async">'
           : '<div class="card-no"><span>' + GL.esc(String(m.title).slice(0, 1)) + '</span></div>') +
       '</div>' +
       '<p class="card-title">' + GL.esc(m.title) + '</p>' +
@@ -239,13 +229,13 @@
         '<div class="dist-bar"><i style="flex:' + (cnt[c] || 1) + ';background:var(' + t.varName + ')"></i></div>' +
         '<span>' + cnt[c] + '</span></div>';
     }).join("") +
-      '<div class="dist-row"><b>未评</b>' +
+      '<div class="dist-row"><b>' + GL.esc(GL.t("dist.unratedShort")) + '</b>' +
         '<div class="dist-bar"><i style="flex:' + cnt.N + ';background:var(--t-n)"></i></div>' +
         '<span>' + cnt.N + '</span></div>';
     var legend = GL.TIERS.map(function (t) {
-      return '<span><i style="background:var(' + t.varName + ')"></i>' + t.code + ' ' + t.name + '</span>';
-    }).join("") + '<span><i style="background:var(--t-n)"></i>未评级</span>';
-    return '<div class="dist-t"><b>评级分布</b><span>已评级 ' + rated + ' / ' + movies.length + ' 部</span></div>' +
+      return '<span><i style="background:var(' + t.varName + ')"></i>' + t.code + ' ' + GL.esc(GL.tierName(t.code)) + '</span>';
+    }).join("") + '<span><i style="background:var(--t-n)"></i>' + GL.esc(GL.t("tiertag.unrated")) + '</span>';
+    return '<div class="dist-t"><b>' + GL.esc(GL.t("dist.rating")) + '</b><span>' + GL.esc(GL.t("dist.ratedOf", { a: rated, b: movies.length })) + '</span></div>' +
       '<div class="dist-rows">' + rows + '</div>' +
       '<div class="dist-legend">' + legend + '</div>';
   };
@@ -257,7 +247,7 @@
       .map(function (c) {
         return '<a class="ry" href="#t' + c + '" data-tier="' + c + '">' + c + '</a>';
       }).join("") +
-      (cnt.N ? '<a class="ry" href="#tN" data-tier="N">未评</a>' : '');
+      (cnt.N ? '<a class="ry" href="#tN" data-tier="N">' + GL.esc(GL.t("dist.unratedShort")) + '</a>' : '');
   };
 
   /** 电影详情抽屉。不含票房。 */
@@ -274,44 +264,35 @@
       '<h3 class="dw-title" id="dwTitle">' + GL.esc(m.title) + '</h3>' +
       '<p class="dw-series">' + GL.esc(m.date || (m.year ? String(m.year) : "")) + '</p>' +
       '<div class="dw-tags" style="--tc:' + tc + '">' +
-        (t ? '<span class="tag tier">' + t.code + ' · ' + t.name + '</span>'
-           : '<span class="tag tier">未评级</span>') +
-        (shows(m.tech) ? '<span class="tag">' + GL.esc(m.tech) + '</span>' : '') +
-        (shows(m.theme) ? '<span class="tag">' + GL.esc(m.theme) + '</span>' : '') +
+        (t ? '<span class="tag tier">' + t.code + ' · ' + GL.esc(GL.tierName(t.code)) + '</span>'
+           : '<span class="tag tier">' + GL.esc(GL.t("tiertag.unrated")) + '</span>') +
+        (shows(m.tech) ? '<span class="tag">' + GL.esc(GL.techName(m.tech)) + '</span>' : '') +
+        (shows(m.theme) ? '<span class="tag">' + GL.esc(GL.themeName(m.theme)) + '</span>' : '') +
       '</div>' +
       '<dl class="dw-list">' +
-        '<dt>上映</dt><dd>' + GL.esc(m.date || "—") + '</dd>' +
-        '<dt>公司</dt><dd>' + (m.companies && m.companies.length ? GL.esc(m.companies.join("、")) : "—") + '</dd>' +
-        '<dt>导演</dt><dd>' + GL.esc(m.director || "—") + '</dd>' +
-        '<dt>时长</dt><dd>' + (shows(m.runtime) ? GL.esc(m.runtime) + " 分钟" : "—") + '</dd>' +
-        '<dt>形态</dt><dd>' + GL.esc(m.tech || "—") + '</dd>' +
-        '<dt>改编</dt><dd>' + GL.esc(m.genre || "—") + '</dd>' +
-        '<dt>题材</dt><dd>' + GL.esc(m.theme || "—") + '</dd>' +
-        (shows(m.related) ? '<dt>关联</dt><dd>' + GL.esc(m.related) + '</dd>' : '') +
+        '<dt>' + GL.esc(GL.t("drawer.release")) + '</dt><dd>' + GL.esc(m.date || "—") + '</dd>' +
+        '<dt>' + GL.esc(GL.t("drawer.company")) + '</dt><dd>' + (m.companies && m.companies.length ? GL.esc(m.companies.join(GL.t("join.comma"))) : "—") + '</dd>' +
+        '<dt>' + GL.esc(GL.t("drawer.director")) + '</dt><dd>' + GL.esc(m.director || "—") + '</dd>' +
+        '<dt>' + GL.esc(GL.t("drawer.runtime")) + '</dt><dd>' + (shows(m.runtime) ? GL.esc(GL.t("drawer.minutes", { n: m.runtime })) : "—") + '</dd>' +
+        '<dt>' + GL.esc(GL.t("drawer.tech")) + '</dt><dd>' + GL.esc(GL.techName(m.tech) || "—") + '</dd>' +
+        '<dt>' + GL.esc(GL.t("drawer.adapt")) + '</dt><dd>' + GL.esc(GL.genreName(m.genre) || "—") + '</dd>' +
+        '<dt>' + GL.esc(GL.t("drawer.theme")) + '</dt><dd>' + GL.esc(GL.themeName(m.theme) || "—") + '</dd>' +
+        (shows(m.related) ? '<dt>' + GL.esc(GL.t("drawer.related")) + '</dt><dd>' + GL.esc(m.related) + '</dd>' : '') +
       '</dl>' +
       (shows(m.synopsis) ? '<p class="dw-syn">' + GL.esc(m.synopsis) + '</p>' : '');
   };
 
   /** 电影页的口径说明。数字全部来自传入的数据，不硬编码。 */
   GL.movieAboutHTML = function (movies) {
-    var total = movies.length;
-    var comps = GL.countCompanies(movies);
-    var cov = GL.countCovers(movies);
-    var rated = movies.length - GL.tierCounts(movies).N;
-    var items = [
-      ["数据来源", "《国产动画电影表（字段补全）》，共 " + total + " 部，涉及 " + comps + " 家公司。"],
-      ["为什么是一条天梯", "电影每年上映的数量本身就不多，按年分档会得到一串只有几部作品的单薄天梯，"
-        + "所以做成整体一条。年份跨度 " + GL.movieSpan(movies) + "。"],
-      ["评级口径", "电影表没有「评级强度」字段，所以档内不再分强度子组。"],
-      ["评级覆盖率", "已评级 " + rated + " / " + total + " 部（" + Math.round(rated * 100 / total) + "%）。"
-        + "未评级的作品原样保留在最下方，不做推断。"],
-      ["排序", "同档内按上映年份从新到旧，同年按片名。"],
-      ["封面", "来自 Animeko 公开接口（数据源为 Bangumi），只保存封面链接、不转存原图，页面按需加载。"
-        + "目前 " + cov + " / " + total + " 部有封面，其余 " + (total - cov) + " 部用档位色首字占位。"],
-      ["免责声明", "评级是原表的主观判断，不代表客观质量，请以实际观看体验为主。"]
-    ];
-    var html = '<h3 class="dw-title" id="dwTitle">关于电影</h3>' +
-      '<p class="dw-series">口径 · 来源 · 声明</p>' +
+    var items = GL.aboutMovies({
+      total: movies.length,
+      comps: GL.countCompanies(movies),
+      cov: GL.countCovers(movies),
+      rated: movies.length - GL.tierCounts(movies).N,
+      span: GL.movieSpan(movies)
+    });
+    var html = '<h3 class="dw-title" id="dwTitle">' + GL.esc(GL.t("about.title.movies")) + '</h3>' +
+      '<p class="dw-series">' + GL.esc(GL.t("about.sub")) + '</p>' +
       '<dl class="dw-list" style="grid-template-columns:1fr">';
     items.forEach(function (it) {
       html += '<dt style="margin-top:14px">' + GL.esc(it[0]) + '</dt><dd>' + GL.esc(it[1]) + '</dd>';
@@ -340,21 +321,21 @@
       '</div>' +
       '<h3 class="dw-title" id="dwTitle">' + GL.esc(w.title) + '</h3>' +
       '<p class="dw-series">' + GL.esc(w.series || "") +
-        (shows(w.season) ? (w.series ? " · " : "") + GL.esc(w.season) : "") + '</p>' +
+        (shows(w.season) ? (w.series ? " · " : "") + GL.esc(GL.seasonName(w.season)) : "") + '</p>' +
       '<div class="dw-tags" style="--tc:' + tc + '">' +
-        (t ? '<span class="tag tier">' + t.code + ' · ' + t.name + '</span>'
-           : '<span class="tag tier">未评级</span>') +
-        (shows(w.strength) ? '<span class="tag">' + GL.esc(w.strength) + '</span>' : '') +
-        (shows(w.tech) ? '<span class="tag">' + GL.esc(w.tech) + '</span>' : '') +
-        (shows(w.genre) ? '<span class="tag">' + GL.esc(w.genre) + '</span>' : '') +
+        (t ? '<span class="tag tier">' + t.code + ' · ' + GL.esc(GL.tierName(t.code)) + '</span>'
+           : '<span class="tag tier">' + GL.esc(GL.t("tiertag.unrated")) + '</span>') +
+        (shows(w.strength) ? '<span class="tag">' + GL.esc(GL.strengthName(w.strength)) + '</span>' : '') +
+        (shows(w.tech) ? '<span class="tag">' + GL.esc(GL.techName(w.tech)) + '</span>' : '') +
+        (shows(w.genre) ? '<span class="tag">' + GL.esc(GL.genreName(w.genre)) + '</span>' : '') +
       '</div>' +
       '<dl class="dw-list">' +
-        '<dt>年份</dt><dd>' + GL.esc(yearLabel || String(w.year)) + '</dd>' +
-        '<dt>公司</dt><dd>' + (w.companies && w.companies.length ? GL.esc(w.companies.join("、")) : "—") + '</dd>' +
-        '<dt>导演</dt><dd>' + GL.esc(w.director || "—") + '</dd>' +
-        '<dt>形态</dt><dd>' + GL.esc(w.tech || "—") + '</dd>' +
-        '<dt>题材</dt><dd>' + GL.esc(w.genre || "—") + '</dd>' +
-        (shows(w.note) ? '<dt>备注</dt><dd>' + GL.esc(w.note) + '</dd>' : '') +
+        '<dt>' + GL.esc(GL.t("drawer.year")) + '</dt><dd>' + GL.esc(yearLabel || String(w.year)) + '</dd>' +
+        '<dt>' + GL.esc(GL.t("drawer.company")) + '</dt><dd>' + (w.companies && w.companies.length ? GL.esc(w.companies.join(GL.t("join.comma"))) : "—") + '</dd>' +
+        '<dt>' + GL.esc(GL.t("drawer.director")) + '</dt><dd>' + GL.esc(w.director || "—") + '</dd>' +
+        '<dt>' + GL.esc(GL.t("drawer.tech")) + '</dt><dd>' + GL.esc(GL.techName(w.tech) || "—") + '</dd>' +
+        '<dt>' + GL.esc(GL.t("drawer.genre")) + '</dt><dd>' + GL.esc(GL.genreName(w.genre) || "—") + '</dd>' +
+        (shows(w.note) ? '<dt>' + GL.esc(GL.t("drawer.note")) + '</dt><dd>' + GL.esc(w.note) + '</dd>' : '') +
       '</dl>';
   };
 
@@ -370,13 +351,13 @@
         '<div class="dist-bar"><i style="flex:' + (cnt[c] || 1) + ';background:var(' + t.varName + ')"></i></div>' +
         '<span>' + cnt[c] + '</span></div>';
     }).join("") +
-      '<div class="dist-row"><b>未评</b>' +
+      '<div class="dist-row"><b>' + GL.esc(GL.t("dist.unratedShort")) + '</b>' +
         '<div class="dist-bar"><i style="flex:' + cnt.N + ';background:var(--t-n)"></i></div>' +
         '<span>' + cnt.N + '</span></div>';
     var legend = GL.TIERS.map(function (t) {
-      return '<span><i style="background:var(' + t.varName + ')"></i>' + t.code + ' ' + t.name + '</span>';
-    }).join("") + '<span><i style="background:var(--t-n)"></i>未评级</span>';
-    return '<div class="dist-t"><b>评级分布</b><span>已评级 ' + rated + ' / ' + total + ' 部</span></div>' +
+      return '<span><i style="background:var(' + t.varName + ')"></i>' + t.code + ' ' + GL.esc(GL.tierName(t.code)) + '</span>';
+    }).join("") + '<span><i style="background:var(--t-n)"></i>' + GL.esc(GL.t("tiertag.unrated")) + '</span>';
+    return '<div class="dist-t"><b>' + GL.esc(GL.t("dist.rating")) + '</b><span>' + GL.esc(GL.t("dist.ratedOf", { a: rated, b: total })) + '</span></div>' +
       '<div class="dist-rows">' + rows + '</div>' +
       '<div class="dist-legend">' + legend + '</div>';
   };
@@ -384,28 +365,17 @@
   /** 早期模块的「关于」。数字全部来自数据，不硬编码。 */
   GL.earlyAboutHTML = function (years) {
     var all = GL.flatten(years);
-    var total = all.length;
-    var comps = GL.countCompanies(all);
-    var cov = GL.countCovers(all);
-    var rated = total - GL.tierCounts(all).N;
     var first = years[0], last = years[years.length - 1];
-    var items = [
-      ["数据来源", "源自《国产动画（更新至 2026 年）》2014 及以前的清洗合集，"
-        + "按年份分档排队，共 " + total + " 部，涉及 " + comps + " 家公司。"],
-      ["和剧集站的区别", "早期作品的评级覆盖率只有 " + Math.round(rated * 100 / total) + "%（" + rated + " / " + total
-        + " 部），所以每年都有一大块「未评级」。它们按原年份排在当年最后，不推断、不降级。"
-        + "有评级的部分（年度推荐、佳作等）照常排在最上面。"],
-      ["年份跨度", "从 " + (first.label || first.year) + " 到 " + last.year + "。"
-        + "《阿凡提的故事》原表年份为 1979—1988，未强行归入单一年份。"],
-      ["系列怎么处理", "原表里有 19 行是「系列汇总」（如喜羊羊系列、开心超人联盟系列），"
-        + "一个系列代表若干部作品，不能当成单部。其中能逐部核实的 21 部已按 Bangumi 条目拆分补入，"
-        + "其余保留为系列，不假装成作品。"],
-      ["封面", "来自 Animeko 公开接口（数据源为 Bangumi），只保存封面链接、不转存原图。"
-        + "目前 " + cov + " / " + total + " 部有封面，其余用档位色首字占位。"],
-      ["免责声明", "评级是原表的主观判断，不代表客观质量，请以实际观看体验为主。"]
-    ];
-    var html = '<h3 class="dw-title" id="dwTitle">关于早期模块</h3>' +
-      '<p class="dw-series">口径 · 来源 · 声明</p>' +
+    var items = GL.aboutEarly({
+      total: all.length,
+      comps: GL.countCompanies(all),
+      cov: GL.countCovers(all),
+      rated: all.length - GL.tierCounts(all).N,
+      first: first.year,
+      last: last.year
+    });
+    var html = '<h3 class="dw-title" id="dwTitle">' + GL.esc(GL.t("about.title.early")) + '</h3>' +
+      '<p class="dw-series">' + GL.esc(GL.t("about.sub")) + '</p>' +
       '<dl class="dw-list" style="grid-template-columns:1fr">';
     items.forEach(function (it) {
       html += '<dt style="margin-top:14px">' + GL.esc(it[0]) + '</dt><dd>' + GL.esc(it[1]) + '</dd>';

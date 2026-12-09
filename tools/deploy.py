@@ -25,6 +25,7 @@ FILES = [
     ("movies.html", "movies.html"),
     ("catalog.html", "catalog.html"),
     ("css/style.css", "css/style.css"),
+    ("js/i18n.js", "js/i18n.js"),
     ("js/domain.js", "js/domain.js"),
     ("js/render.js", "js/render.js"),
     ("js/main.js", "js/main.js"),
