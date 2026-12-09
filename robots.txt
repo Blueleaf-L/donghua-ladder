@@ -1,9 +1,13 @@
-# 国产动画天梯 · robots.txt
+# donghuasite.top robots.txt
 #
-# 注意：Cloudflare 的「Managed robots.txt」默认会屏蔽 Baiduspider 和 PetalBot，
-# 而这两个是搜索引擎（百度、华为），不是 AI 训练爬虫。本文件接管后把它们放开了。
-# 如果以后在 Cloudflare 后台重新打开托管的 robots.txt，这份文件会被覆盖，
-# 百度会再次抓不到 —— 改之前先看 docs/HANDOFF.md 的「搜索收录」一节。
+# ASCII only on purpose: this file is served as "text/plain" without a charset,
+# and crawlers (Baidu in particular) handle non-ASCII bytes poorly. Keep it ASCII.
+#
+# Why this file exists: Cloudflare's Managed robots.txt blocks Baiduspider and
+# PetalBot, which are search engines (Baidu, Huawei), not AI training crawlers.
+# This file allows them. If Managed robots.txt is re-enabled in the Cloudflare
+# dashboard, its rules are prepended and Baidu may be blocked again.
+# See docs/HANDOFF.md, section on search indexing.
 
 User-agent: *
 Allow: /
@@ -11,7 +15,7 @@ Disallow: /audit
 Disallow: /candidates
 Disallow: /movie_audit
 
-# ---- 搜索引擎：显式放行 ----
+# --- Search engines: explicitly allowed ---
 User-agent: Baiduspider
 Allow: /
 
@@ -24,7 +28,7 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-# ---- AI 训练爬虫：不授权 ----
+# --- AI training crawlers: not authorised ---
 User-agent: GPTBot
 Disallow: /
 
