@@ -1,0 +1,28 @@
+{
+ "meta": {
+  "schema": 1,
+  "note": "原表没有收录、但人工确认要补进天梯的作品。build.py 会把它合并进 works.json 的对应年份，再一起校验。不要在 works.json 里手改，那个文件是 extract_xlsx.py 生成的，会被覆盖。",
+  "source": "人工补录"
+ },
+ "works": [
+  {
+   "year": 2015,
+   "work": {
+    "id": "W2015-025",
+    "title": "战斗王之飓风战魂Ⅲ",
+    "series": "战斗王之飓风战魂",
+    "season": "第三季",
+    "tech": "二维动画",
+    "genre": "原创",
+    "director": "寒竹",
+    "tier": "未评级",
+    "code": "N",
+    "strength": "—",
+    "companies": [
+     "奥飞"
+    ],
+    "note": "原表未收录；2026-12-09 按用户要求补入，导演与播出日期取自 Bangumi 条目 522922（2015-09-03）"
+   }
+  }
+ ]
+}

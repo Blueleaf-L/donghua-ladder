@@ -5733,6 +5733,14 @@
    "name": "中国奇谭",
    "air": "2023-01-01",
    "src": "year"
+  },
+  "W2015-025": {
+   "poster": "https://static.myani.org/subjects/522922/cover/large",
+   "thumb": "https://static.myani.org/subjects/522922/cover/thumb",
+   "sid": 522922,
+   "name": "战斗王之飓风战魂Ⅲ",
+   "air": "2015-09-03",
+   "src": "exact"
   }
  }
 }

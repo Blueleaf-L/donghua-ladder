@@ -34,6 +34,8 @@ EARLY = os.path.join(ROOT, "data", "pre2015.json")
 EARLY_COVERS = os.path.join(ROOT, "data", "pre2015_covers.json")
 EARLY_OUT = os.path.join(ROOT, "data", "pre2015.js")
 
+EXTRA = os.path.join(ROOT, "data", "works_extra.json")
+
 REQUIRED = ["id", "title", "series", "season", "tech", "genre",
             "director", "tier", "code", "strength", "companies", "note"]
 VALID_CODES = {"S", "A", "B", "C", "D", "F", "N"}
@@ -236,11 +238,37 @@ def build_early():
           f"已评级 {rated} 部（{round(rated * 100 / total)}%），封面 {hit} 部")
 
 
+def merge_extra(works):
+    """把 data/works_extra.json 里人工补录的作品并进对应年份。
+
+    为什么不直接改 works.json：那是 extract_xlsx.py 从 xlsx 生成的，一重跑就覆盖。
+    补录单独放一个文件，提取脚本不认识它，构建时才合并，重跑也不会丢。
+    """
+    if not os.path.exists(EXTRA):
+        return works, []
+    payload = json.load(open(EXTRA, encoding="utf-8"))
+    added = payload.get("works", [])
+    if not added:
+        return works, []
+    by_year = {y["year"]: y for y in works["years"]}
+    for item in added:
+        y = item["year"]
+        if y not in by_year:
+            by_year[y] = {"year": y, "works": []}
+            works["years"].append(by_year[y])
+            works["years"].sort(key=lambda g: g["year"])
+        by_year[y]["works"].append(item["work"])
+    return works, added
+
+
 def main():
     works = json.load(open(WORKS, encoding="utf-8"))
     covers = json.load(open(COVERS, encoding="utf-8")) if os.path.exists(COVERS) else {"covers": {}}
 
+    works, extra = merge_extra(works)
     ids = validate(works)
+    for e in extra:
+        print(f"  已补录 {e['work']['id']} {e['work']['title']}（{e['year']}，来自 works_extra.json）")
     stray = set(covers.get("covers", {})) - ids
     if stray:
         print(f"提示：covers.json 里有 {len(stray)} 条作品 ID 不在 works.json 中，已忽略")
