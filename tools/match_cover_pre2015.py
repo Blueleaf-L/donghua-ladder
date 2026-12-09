@@ -66,17 +66,53 @@ def year_of(item):
     return int(air[:4]) if air[:4].isdigit() else None
 
 
-def relax(title):
-    """早期原表的写法清洗：小虎还乡p1 / 老夫子III / 东方神娃1。
+ROMAN = {"Ⅰ": "1", "Ⅱ": "2", "Ⅲ": "3", "Ⅳ": "4", "Ⅴ": "5", "Ⅵ": "6"}
 
-    Bangumi 不用 p1、罗马数字这套，直接拿去比永远不相等。
-    只用于「严格匹配失败后的第二轮」，命中记 src=relaxed。
+
+def roman(s):
+    for k, v in ROMAN.items():
+        s = s.replace(k, v)
+    return s
+
+
+def strip_marks(s):
+    """去掉系列后缀、p1、第N季/部/期、结尾单数字。"""
+    s = roman(s)
+    s = re.sub(r"系列\s*$", "", s)
+    s = re.sub(r"[pP]\s*\d+\s*$", "", s)
+    s = re.sub(r"第\s*[0-9一二三四五六七八九十]+\s*[季部期]", "", s)
+    s = re.sub(r"(?<=[\u4e00-\u9fa5])[1-9]\s*$", "", s)
+    return s
+
+
+def core(s):
+    """比对用的「全名形态」：抹平写法差异，但保留「之」前面的系列名。
+
+    喜羊羊与灰太狼之羊羊运动会 → 喜羊羊与灰太狼羊羊运动会
+    老夫子魔界梦战记         → 老夫子魔界梦战记（和 BGM 的「老夫子之魔界梦战记」对得上）
     """
-    t = title
-    t = t.replace("Ⅲ", "3").replace("Ⅱ", "2").replace("Ⅳ", "4").replace("Ⅰ", "1")
-    t = re.sub(r"\s*[pP]\s*\d+\s*$", "", t)
-    t = re.sub(r"\s*[0-9]+\s*$", "", t)
-    return t.strip()
+    return mc.norm(strip_marks(s).replace("之", ""))
+
+
+def tail(s):
+    """「之字取尾」形态：喜羊羊与灰太狼之羊羊运动会 → 羊羊运动会。
+
+    有些系列在 Bangumi 上只存短名，不带「喜羊羊与灰太狼之」这层前缀。
+    """
+    s = strip_marks(s)
+    if "之" not in s:
+        return ""
+    return mc.norm(s.split("之")[-1])
+
+
+def marks2(s):
+    """季数标记，补上 core() 抹掉的那类：结尾单数字。"""
+    s = roman(s)
+    out = set(mc.marks(s))
+    m = re.search(r"(?<=[\u4e00-\u9fa5])([2-9])\s*$", s)
+    if m:
+        out.add(("S", int(m.group(1))))
+    return out
 
 
 def is_movie(item):
@@ -84,47 +120,26 @@ def is_movie(item):
     return str(d.get("platform") or "") == "3"
 
 
-def match_relaxed(w, year):
-    """严格匹配没结果时的第二轮：用清洗过的名字再搜一次。"""
-    rt = relax(w["title"])
-    if not rt or rt == w["title"]:
-        return None
-    target = mc.norm(rt)
-    for it in mc.search(rt):
-        nm = it.get("nameCn") or it.get("name")
-        if not nm or mc.norm(nm) != target:
-            continue
-        y = year_of(it)
-        if year and y and abs(y - year) > 1:
-            continue
-        if is_movie(it):
-            continue
-        return {"poster": it["imageLarge"], "sid": it["id"], "name": nm,
-                "air": it.get("airDate"), "src": "relaxed"}
-    return None
-
-
 def match_one(w, year):
-    """三段式匹配，顺序不能乱。
+    """四段式匹配，顺序不能乱。
 
-    1. exact  —— 名字完全一致（含季数写法也一致）
-    2. season —— 季数标记一致且主体名一致
-    3. base   —— 去掉季数后一致，且条目**不带任何季数标记**、年份完全相同
+    1. exact    —— 核心名一致 + 季数标记一致 + 年份差 ≤ 1
+    2. base     —— 核心名一致，条目**不带季数标记**，目标带；年份严格相等（条目无日期时放行）
+    3. contains —— 核心名存在后缀包含关系（武侠2008 ⊂ 猪猪侠第二部：武侠2008），年份差 ≤ 1
+    4. none
 
-    第 3 段是早期数据专有的补丁：原表「茶啊二中 第一季」的 series 字段是空的
-    （系列名等于作品名，提取时被置空），而 Bangumi 上只有「茶啊二中」这一条，
-    名字比不相等就永远配不上。但这一条必须收紧，否则「超神学院 第二季」会被
-    配成没有季数标记的第一季 —— 所以要求条目无季数标记 + 年份严格相等。
+    早期原表的写法太杂：同一部作品可能写成「果宝特攻2」「果宝特攻第二部」「果宝特攻 第二部」，
+    Bangumi 又是另一套。core() 负责抹平，marks2() 负责守住「别把第二季配成第一季」。
     """
     t = w["title"]
-    tm = mc.marks(t)
-    tb = mc.base(t)
-    target = mc.norm(t)
+    tm = marks2(t)
+    targets = [x for x in {core(t), tail(t)} if x and len(x) >= 2]
     near = None
 
     queries = [t]
-    if tb and tb != target:
-        queries.append(tb)
+    for q in (core_query(t), t.split("之")[-1] if "之" in t else ""):
+        if q and q != t and q not in queries:
+            queries.append(q)
 
     items = []
     for q in queries:
@@ -136,14 +151,14 @@ def match_one(w, year):
         if not year:
             return True
         if not y:
-            return not strict
+            return not strict          # 严格档不允许「无日期」浑水摸鱼；宽档放行
         return y == year if strict else abs(y - year) <= 1
 
     for it in items:
         nm = it.get("nameCn") or it.get("name")
         if not nm:
             continue
-        if mc.norm(nm) == target:
+        if core(nm) in targets and marks2(nm) == tm:
             if not year_ok(it):
                 near = near or (it, nm, year_of(it))
                 continue
@@ -156,23 +171,51 @@ def match_one(w, year):
         nm = it.get("nameCn") or it.get("name")
         if not nm or not tm:
             continue
-        if mc.marks(nm) == tm and mc.same_subject(tb, mc.base(nm)):
-            if not year_ok(it) or is_movie(it):
+        if core(nm) in targets and not marks2(nm):
+            y = year_of(it)
+            # 条目没有日期时也放行：核心名完全一致、又没有季数标记，基本就是这个系列本体。
+            # 《大头儿子和小头爸爸》《甜心格格》《夺宝幸运星》在 BGM 上都只有无日期的总条目。
+            if year and y and y != year:
+                continue
+            if is_movie(it):
                 continue
             return {"poster": it["imageLarge"], "sid": it["id"], "name": nm,
-                    "air": it.get("airDate"), "src": "season"}, near
+                    "air": it.get("airDate"), "src": "base"}, near
 
     for it in items:
         nm = it.get("nameCn") or it.get("name")
         if not nm:
             continue
-        if mc.marks(nm):
-            continue                      # 带季数标记的交给上面两段
-        if mc.norm(nm) == tb and year_ok(it, strict=True) and not is_movie(it):
-            return {"poster": it["imageLarge"], "sid": it["id"], "name": nm,
-                    "air": it.get("airDate"), "src": "base"}, near
+        nc = core(nm)
+        if len(nc) < 3:
+            continue
+        hit = None
+        for tg in targets:
+            if len(tg) >= 3 and nc != tg and (nc.endswith(tg) or nc.startswith(tg)):
+                hit = tg
+                break
+        if not hit:
+            continue
+        # 季数必须对得上；只有「目标没标季数、条目标了」这一种例外（原表漏标，如武侠2008）
+        if not (marks2(nm) == tm or (not tm and marks2(nm))):
+            continue
+        if not year_ok(it) or is_movie(it):
+            continue
+        return {"poster": it["imageLarge"], "sid": it["id"], "name": nm,
+                "air": it.get("airDate"), "src": "contains"}, near
 
     return {"poster": None, "src": "none"}, near
+
+
+def core_query(title):
+    """给搜索用的清洗版标题：去掉系列前缀和季数，换行搜索召回率更高。"""
+    s = roman(title)
+    s = re.sub(r"系列\s*$", "", s)
+    s = re.sub(r"第\s*[0-9一二三四五六七八九十]+\s*[季部期]", "", s)
+    s = re.sub(r"(?<=[\u4e00-\u9fa5])[2-9]\s*$", "", s)
+    if "之" in s:
+        s = s.split("之")[-1]
+    return s.strip()
 
 
 def main():
@@ -192,11 +235,6 @@ def main():
     near_hits = []
     for i, (w, year, label) in enumerate(todo, 1):
         rec, near = match_one(w, year)
-        if not rec.get("poster"):
-            # 严格规则没配上，试第二轮：清洗 p1 / 罗马数字 / 尾数字
-            relaxed = match_relaxed(w, year)
-            if relaxed:
-                rec = relaxed
         table[w["id"]] = rec
         if near:
             near_hits.append({"id": w["id"], "title": w["title"], "year": year,
@@ -217,7 +255,9 @@ def main():
         print(f"  另有 {len(near_hits)} 部找到同名但年份对不上，未采用：")
         for n in near_hits[:15]:
             print(f"    {n['year']} {n['title']} ↔ {n['cand']}（{n['candYear']}）")
-        json.dump(near_hits, open(os.path.join(ROOT, "_work", "pre2015_year_mismatch.json"),
+        scratch = os.path.join(os.path.dirname(ROOT), "_work")
+        os.makedirs(scratch, exist_ok=True)
+        json.dump(near_hits, open(os.path.join(scratch, "pre2015_year_mismatch.json"),
                                   "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 

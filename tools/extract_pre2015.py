@@ -34,6 +34,13 @@ OUT = os.path.join(ROOT, "data", "pre2015.json")
 NS = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 RNS = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
 
+# 原表把四部作品合并成一行，用户 2026-12-09 确认是合并错误，不能当单部作品收录。
+# 这四部（春日对对碰 / 冬日乐翻天 / 夏日连连看 / 秋日团团转）在天梯里
+# 已经是各自独立的四条记录（2015×2、2016×2），再拆一次会变成跨页重复。
+EXCLUDE = {
+    "W2014-024": "熊出没之春夏秋冬：原表把四部作品合并成一行，四部已在天梯中独立收录",
+}
+
 # 从系列汇总行拆出来的 21 部具体作品（≤2014，已与作品主表比对过去重）
 # (年份, 作品名, 所属系列行, Bangumi 条目 ID)
 SPLIT_ADD = [
@@ -150,7 +157,11 @@ def main():
         series_meta[s["系列名"]] = {"company": s["公司"], "tech": tech}
 
     groups = {}
+    skipped = []
     for w in works:
+        if w["作品ID"] in EXCLUDE:
+            skipped.append((w["作品ID"], w["作品名"], EXCLUDE[w["作品ID"]]))
+            continue
         year_raw = w["年份"]
         if year_raw.isdigit():
             key, label = int(year_raw), None
@@ -231,7 +242,9 @@ def main():
     total = sum(len(g["works"]) for g in years)
     rated = sum(1 for g in years for w in g["works"] if w["code"] != "N")
     print(f"已生成 {OUT}")
-    print(f"  {len(years)} 个年份组，{total} 部（原表 {len(works)} + 拆分补入 {added}）")
+    for wid, title, why in skipped:
+        print(f"  已排除 {wid} {title}：{why}")
+    print(f"  {len(years)} 个年份组，{total} 部（原表 {len(works)} − 排除 {len(skipped)} + 拆分补入 {added}）")
     print(f"  已评级 {rated} 部，未评级 {total - rated} 部")
 
 

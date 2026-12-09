@@ -99,8 +99,11 @@
    "src": "exact"
   },
   "W1995-001": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/4244/cover/thumb",
+   "sid": 4244,
+   "name": "大头儿子和小头爸爸",
+   "air": "",
+   "src": "base"
   },
   "W1995-002": {
    "poster": "https://static.myani.org/subjects/12943/cover/thumb",
@@ -284,8 +287,11 @@
    "src": "exact"
   },
   "W2002-001": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/4244/cover/thumb",
+   "sid": 4244,
+   "name": "大头儿子和小头爸爸",
+   "air": "",
+   "src": "base"
   },
   "W2002-002": {
    "poster": "https://static.myani.org/subjects/47630/cover/thumb",
@@ -457,8 +463,11 @@
    "src": "exact"
   },
   "W2005-005": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/111322/cover/thumb",
+   "sid": 111322,
+   "name": "老夫子之魔界梦战记",
+   "air": "",
+   "src": "exact"
   },
   "W2005-006": {
    "poster": null,
@@ -494,8 +503,11 @@
    "src": "relaxed"
   },
   "W2005-012": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/116148/cover/thumb",
+   "sid": 116148,
+   "name": "夺宝幸运星",
+   "air": "",
+   "src": "base"
   },
   "W2006-001": {
    "poster": "https://static.myani.org/subjects/291654/cover/thumb",
@@ -608,8 +620,11 @@
    "src": "exact"
   },
   "W2007-008": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/229733/cover/thumb",
+   "sid": 229733,
+   "name": "新没头脑和不高兴",
+   "air": "",
+   "src": "contains"
   },
   "W2007-009": {
    "poster": "https://static.myani.org/subjects/116145/cover/thumb",
@@ -633,8 +648,11 @@
    "src": "exact"
   },
   "W2007-012": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/187084/cover/thumb",
+   "sid": 187084,
+   "name": "猪猪侠第二部：武侠2008",
+   "air": "2007-07-26",
+   "src": "contains"
   },
   "W2007-013": {
    "poster": null,
@@ -681,8 +699,11 @@
    "src": "none"
   },
   "W2008-008": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/13132/cover/thumb",
+   "sid": 13132,
+   "name": "羊羊运动会",
+   "air": "2008-10-23",
+   "src": "exact"
   },
   "W2008-009": {
    "poster": "https://static.myani.org/subjects/326828/cover/thumb",
@@ -706,8 +727,11 @@
    "src": "exact"
   },
   "W2008-012": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/103162/cover/thumb",
+   "sid": 103162,
+   "name": "东方神娃第二部",
+   "air": "2008-06-01",
+   "src": "exact"
   },
   "W2008-013": {
    "poster": "https://static.myani.org/subjects/151502/cover/thumb",
@@ -731,8 +755,11 @@
    "src": "exact"
   },
   "W2008-016": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/560035/cover/thumb",
+   "sid": 560035,
+   "name": "鱼缸之城",
+   "air": "",
+   "src": "exact"
   },
   "W2008-017": {
    "poster": "https://static.myani.org/subjects/187162/cover/thumb",
@@ -824,8 +851,11 @@
    "src": "exact"
   },
   "W2009-012": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/116149/cover/thumb",
+   "sid": 116149,
+   "name": "夺宝幸运星2",
+   "air": "",
+   "src": "exact"
   },
   "W2009-013": {
    "poster": "https://static.myani.org/subjects/151503/cover/thumb",
@@ -849,8 +879,11 @@
    "src": "exact"
   },
   "W2009-016": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/208067/cover/thumb",
+   "sid": 208067,
+   "name": "百变猪猪侠",
+   "air": "2009-08-13",
+   "src": "exact"
   },
   "W2009-017": {
    "poster": "https://static.myani.org/subjects/69081/cover/thumb",
@@ -934,12 +967,18 @@
    "src": "exact"
   },
   "W2010-010": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/13133/cover/thumb",
+   "sid": 13133,
+   "name": "羊羊快乐的一年",
+   "air": "2010-05-01",
+   "src": "exact"
   },
   "W2010-011": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/13158/cover/thumb",
+   "sid": 13158,
+   "name": "喜羊羊游世博",
+   "air": "2010-08-01",
+   "src": "exact"
   },
   "W2010-012": {
    "poster": "https://static.myani.org/subjects/259616/cover/thumb",
@@ -1019,8 +1058,11 @@
    "src": "exact"
   },
   "W2010-023": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/208068/cover/thumb",
+   "sid": 208068,
+   "name": "猪猪侠之积木世界的童话故事",
+   "air": "",
+   "src": "contains"
   },
   "W2010-024": {
    "poster": "https://static.myani.org/subjects/3826/cover/thumb",
@@ -1051,8 +1093,11 @@
    "src": "exact"
   },
   "W2011-002": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/39087/cover/thumb",
+   "sid": 39087,
+   "name": "幸福小镇 春岛篇",
+   "air": "2012-05-26",
+   "src": "contains"
   },
   "W2011-003": {
    "poster": "https://static.myani.org/subjects/4884/cover/thumb",
@@ -1087,12 +1132,18 @@
    "src": "exact"
   },
   "W2011-008": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/25587/cover/thumb",
+   "sid": 25587,
+   "name": "甜心格格",
+   "air": "",
+   "src": "base"
   },
   "W2011-009": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/37163/cover/thumb",
+   "sid": 37163,
+   "name": "奇思妙想喜羊羊",
+   "air": "2011-07-01",
+   "src": "exact"
   },
   "W2011-010": {
    "poster": "https://static.myani.org/subjects/37162/cover/thumb",
@@ -1162,8 +1213,11 @@
    "src": "exact"
   },
   "W2011-020": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/216809/cover/thumb",
+   "sid": 216809,
+   "name": "饼干警长",
+   "air": "2011-09-08",
+   "src": "exact"
   },
   "W2011-021": {
    "poster": "https://static.myani.org/subjects/320414/cover/thumb",
@@ -1325,8 +1379,11 @@
    "src": "exact"
   },
   "W2012-023": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/187101/cover/thumb",
+   "sid": 187101,
+   "name": "果宝特攻第二部",
+   "air": "2012-01-31",
+   "src": "exact"
   },
   "W2012-024": {
    "poster": "https://static.myani.org/subjects/41188/cover/thumb",
@@ -1649,8 +1706,11 @@
    "src": "exact"
   },
   "W2014-007": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/97112/cover/thumb",
+   "sid": 97112,
+   "name": "超有病 勇者传说",
+   "air": "2014-02-17",
+   "src": "contains"
   },
   "W2014-008": {
    "poster": "https://static.myani.org/subjects/99658/cover/thumb",
@@ -1674,8 +1734,11 @@
    "src": "exact"
   },
   "W2014-011": {
-   "poster": null,
-   "src": "none"
+   "poster": "https://static.myani.org/subjects/291651/cover/thumb",
+   "sid": 291651,
+   "name": "战斗王之飓风战魂Ⅱ",
+   "air": "2014-02-24",
+   "src": "exact"
   },
   "W2014-012": {
    "poster": "https://static.myani.org/subjects/108918/cover/thumb",
@@ -1754,10 +1817,6 @@
    "name": "梦幻西游之天命之路",
    "air": "2014-12-26",
    "src": "exact"
-  },
-  "W2014-024": {
-   "poster": null,
-   "src": "none"
   },
   "W2014-025": {
    "poster": null,
